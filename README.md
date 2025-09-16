@@ -52,6 +52,28 @@ src/
 
 ## 🎮 Usage
 
+### Option 1: Docker Deployment (Recommended)
+
+```bash
+# Quick start with automated script
+./docker-deploy.sh complete
+
+# Or step by step
+docker build -t emitter-location-enhancement .
+docker run --rm \
+  -v $(pwd)/data:/app/data \
+  -v $(pwd)/outputs:/app/outputs \
+  emitter-location-enhancement
+
+# Start web interface
+docker-compose up -d web-server
+# Access at: http://localhost:8080
+```
+
+See `DOCKER.md` for complete Docker deployment guide.
+
+### Option 2: Direct Python Execution
+
 ### Running the Complete Pipeline
 
 ```bash
@@ -127,7 +149,25 @@ pip install pandas numpy scikit-learn folium geopy lxml
 - Professional styling
 - Comprehensive metadata
 
-## 🚀 Future Enhancements
+## � Docker Deployment
+
+The system includes complete Docker containerization for easy deployment:
+
+- **Dockerfile**: Multi-stage Python 3.12 container with all dependencies
+- **docker-compose.yml**: Orchestrated services for pipeline, visualization, and web serving
+- **Automated Scripts**: `docker-deploy.sh` (Linux/macOS) and `docker-deploy.bat` (Windows)
+- **Web Interface**: Nginx server for viewing results at http://localhost:8080
+
+### Quick Docker Start
+```bash
+# Build and run complete pipeline
+./docker-deploy.sh complete
+
+# Or use Docker Compose
+docker-compose up
+```
+
+See `DOCKER.md` for comprehensive deployment guide.
 
 - Real-time data processing capability
 - Advanced machine learning models

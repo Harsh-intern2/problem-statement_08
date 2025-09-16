@@ -1,0 +1,61 @@
+version: '3.8'
+
+services:
+  emitter-pipeline:
+    build: .
+    container_name: emitter-location-enhancement
+    volumes:
+      # Mount data directory for input data
+      - ./data:/app/data
+      # Mount outputs directory to persist results
+      - ./outputs:/app/outputs
+      # Mount config for customization
+      - ./config.ini:/app/config.ini
+    environment:
+      - PYTHONUNBUFFERED=1
+      - PIPELINE_MODE=full
+    command: python src/run_pipeline.py
+    
+  visualization:
+    build: .
+    container_name: emitter-visualization
+    volumes:
+      - ./outputs:/app/outputs
+    environment:
+      - PYTHONUNBUFFERED=1
+    command: python src/visualization/create_enhanced_ui.py
+    depends_on:
+      - emitter-pipeline
+    
+  kml-generator:
+    build: .
+    container_name: emitter-kml
+    volumes:
+      - ./outputs:/app/outputs
+    environment:
+      - PYTHONUNBUFFERED=1
+    command: python src/visualization/create_emitter_kml.py
+    depends_on:
+      - emitter-pipeline
+      
+  validation:
+    build: .
+    container_name: emitter-validation
+    volumes:
+      - ./outputs:/app/outputs
+    environment:
+      - PYTHONUNBUFFERED=1
+    command: python src/validation/comprehensive_validation.py
+    depends_on:
+      - emitter-pipeline
+      
+  # Optional: Web server for serving HTML outputs
+  web-server:
+    image: nginx:alpine
+    container_name: emitter-web
+    ports:
+      - "8080:80"
+    volumes:
+      - ./outputs:/usr/share/nginx/html:ro
+    depends_on:
+      - visualization
