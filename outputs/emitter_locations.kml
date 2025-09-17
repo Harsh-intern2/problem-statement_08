@@ -4,7 +4,7 @@
     <name>Triangulated Emitter Locations</name>
     <description>
         Enhanced Emitter Detection Results
-        Total Emitters Detected: 14
+        Total Emitters Detected: 10
         Total Observations: 11,033
         Algorithm: DBSCAN + Triangulation
         Date: September 16, 2025
@@ -78,26 +78,26 @@
                     &lt;/tr&gt;
                     &lt;tr&gt;
                         &lt;td style=&quot;padding: 3px;&quot;&gt;Latitude:&lt;/td&gt;
-                        &lt;td style=&quot;padding: 3px;&quot;&gt;&lt;strong&gt;-3.825388°&lt;/strong&gt;&lt;/td&gt;
+                        &lt;td style=&quot;padding: 3px;&quot;&gt;&lt;strong&gt;-3.749935°&lt;/strong&gt;&lt;/td&gt;
                     &lt;/tr&gt;
                     &lt;tr&gt;
                         &lt;td style=&quot;padding: 3px;&quot;&gt;Longitude:&lt;/td&gt;
-                        &lt;td style=&quot;padding: 3px;&quot;&gt;&lt;strong&gt;19.908685°&lt;/strong&gt;&lt;/td&gt;
+                        &lt;td style=&quot;padding: 3px;&quot;&gt;&lt;strong&gt;19.926842°&lt;/strong&gt;&lt;/td&gt;
                     &lt;/tr&gt;
                     &lt;tr style=&quot;background: #f5f5f5;&quot;&gt;
                         &lt;td colspan=&quot;2&quot; style=&quot;padding: 5px; font-weight: bold;&quot;&gt;📡 Signal Parameters&lt;/td&gt;
                     &lt;/tr&gt;
                     &lt;tr&gt;
                         &lt;td style=&quot;padding: 3px;&quot;&gt;Frequency:&lt;/td&gt;
-                        &lt;td style=&quot;padding: 3px;&quot;&gt;&lt;strong&gt;1053.6 ± 21.2 MHz&lt;/strong&gt;&lt;/td&gt;
+                        &lt;td style=&quot;padding: 3px;&quot;&gt;&lt;strong&gt;1055.0 ± 20.7 MHz&lt;/strong&gt;&lt;/td&gt;
                     &lt;/tr&gt;
                     &lt;tr&gt;
                         &lt;td style=&quot;padding: 3px;&quot;&gt;PRI:&lt;/td&gt;
-                        &lt;td style=&quot;padding: 3px;&quot;&gt;&lt;strong&gt;2099.0 ± 2.7 μsec&lt;/strong&gt;&lt;/td&gt;
+                        &lt;td style=&quot;padding: 3px;&quot;&gt;&lt;strong&gt;2099.0 ± 0.0 μsec&lt;/strong&gt;&lt;/td&gt;
                     &lt;/tr&gt;
                     &lt;tr&gt;
                         &lt;td style=&quot;padding: 3px;&quot;&gt;Pulse Width:&lt;/td&gt;
-                        &lt;td style=&quot;padding: 3px;&quot;&gt;&lt;strong&gt;75.0 ± 0.4 μsec&lt;/strong&gt;&lt;/td&gt;
+                        &lt;td style=&quot;padding: 3px;&quot;&gt;&lt;strong&gt;75.0 ± 0.0 μsec&lt;/strong&gt;&lt;/td&gt;
                     &lt;/tr&gt;
                     &lt;tr style=&quot;background: #f5f5f5;&quot;&gt;
                         &lt;td colspan=&quot;2&quot; style=&quot;padding: 5px; font-weight: bold;&quot;&gt;🏷️ Classification&lt;/td&gt;
@@ -108,7 +108,7 @@
                     &lt;/tr&gt;
                     &lt;tr&gt;
                         &lt;td style=&quot;padding: 3px;&quot;&gt;Observations:&lt;/td&gt;
-                        &lt;td style=&quot;padding: 3px;&quot;&gt;&lt;strong&gt;1005&lt;/strong&gt;&lt;/td&gt;
+                        &lt;td style=&quot;padding: 3px;&quot;&gt;&lt;strong&gt;794&lt;/strong&gt;&lt;/td&gt;
                     &lt;/tr&gt;
                     &lt;tr&gt;
                         &lt;td style=&quot;padding: 3px;&quot;&gt;Confidence:&lt;/td&gt;
@@ -124,7 +124,7 @@
             </description>
         <styleUrl>#L-BandStyle</styleUrl>
         <Point>
-          <coordinates>19.908685181821227,-3.825387557602309,0</coordinates>
+          <coordinates>19.92684150966453,-3.749935454562277,0</coordinates>
           <altitudeMode>clampToGround</altitudeMode>
         </Point>
       </Placemark>
@@ -142,41 +142,41 @@
                     &lt;/tr&gt;
                     &lt;tr&gt;
                         &lt;td style=&quot;padding: 3px;&quot;&gt;Latitude:&lt;/td&gt;
-                        &lt;td style=&quot;padding: 3px;&quot;&gt;&lt;strong&gt;-1.293230°&lt;/strong&gt;&lt;/td&gt;
+                        &lt;td style=&quot;padding: 3px;&quot;&gt;&lt;strong&gt;-2.835555°&lt;/strong&gt;&lt;/td&gt;
                     &lt;/tr&gt;
                     &lt;tr&gt;
                         &lt;td style=&quot;padding: 3px;&quot;&gt;Longitude:&lt;/td&gt;
-                        &lt;td style=&quot;padding: 3px;&quot;&gt;&lt;strong&gt;20.052359°&lt;/strong&gt;&lt;/td&gt;
+                        &lt;td style=&quot;padding: 3px;&quot;&gt;&lt;strong&gt;19.211365°&lt;/strong&gt;&lt;/td&gt;
                     &lt;/tr&gt;
                     &lt;tr style=&quot;background: #f5f5f5;&quot;&gt;
                         &lt;td colspan=&quot;2&quot; style=&quot;padding: 5px; font-weight: bold;&quot;&gt;📡 Signal Parameters&lt;/td&gt;
                     &lt;/tr&gt;
                     &lt;tr&gt;
                         &lt;td style=&quot;padding: 3px;&quot;&gt;Frequency:&lt;/td&gt;
-                        &lt;td style=&quot;padding: 3px;&quot;&gt;&lt;strong&gt;3075.4 ± 44.9 MHz&lt;/strong&gt;&lt;/td&gt;
+                        &lt;td style=&quot;padding: 3px;&quot;&gt;&lt;strong&gt;1046.4 ± 13.8 MHz&lt;/strong&gt;&lt;/td&gt;
                     &lt;/tr&gt;
                     &lt;tr&gt;
                         &lt;td style=&quot;padding: 3px;&quot;&gt;PRI:&lt;/td&gt;
-                        &lt;td style=&quot;padding: 3px;&quot;&gt;&lt;strong&gt;2009.7 ± 267.0 μsec&lt;/strong&gt;&lt;/td&gt;
+                        &lt;td style=&quot;padding: 3px;&quot;&gt;&lt;strong&gt;2099.0 ± 0.0 μsec&lt;/strong&gt;&lt;/td&gt;
                     &lt;/tr&gt;
                     &lt;tr&gt;
                         &lt;td style=&quot;padding: 3px;&quot;&gt;Pulse Width:&lt;/td&gt;
-                        &lt;td style=&quot;padding: 3px;&quot;&gt;&lt;strong&gt;9.1 ± 7.3 μsec&lt;/strong&gt;&lt;/td&gt;
+                        &lt;td style=&quot;padding: 3px;&quot;&gt;&lt;strong&gt;75.0 ± 0.0 μsec&lt;/strong&gt;&lt;/td&gt;
                     &lt;/tr&gt;
                     &lt;tr style=&quot;background: #f5f5f5;&quot;&gt;
                         &lt;td colspan=&quot;2&quot; style=&quot;padding: 5px; font-weight: bold;&quot;&gt;🏷️ Classification&lt;/td&gt;
                     &lt;/tr&gt;
                     &lt;tr&gt;
                         &lt;td style=&quot;padding: 3px;&quot;&gt;Type:&lt;/td&gt;
-                        &lt;td style=&quot;padding: 3px;&quot;&gt;&lt;strong&gt;C-Band Radar&lt;/strong&gt;&lt;/td&gt;
+                        &lt;td style=&quot;padding: 3px;&quot;&gt;&lt;strong&gt;L-Band Radar&lt;/strong&gt;&lt;/td&gt;
                     &lt;/tr&gt;
                     &lt;tr&gt;
                         &lt;td style=&quot;padding: 3px;&quot;&gt;Observations:&lt;/td&gt;
-                        &lt;td style=&quot;padding: 3px;&quot;&gt;&lt;strong&gt;3333&lt;/strong&gt;&lt;/td&gt;
+                        &lt;td style=&quot;padding: 3px;&quot;&gt;&lt;strong&gt;31&lt;/strong&gt;&lt;/td&gt;
                     &lt;/tr&gt;
                     &lt;tr&gt;
                         &lt;td style=&quot;padding: 3px;&quot;&gt;Confidence:&lt;/td&gt;
-                        &lt;td style=&quot;padding: 3px;&quot;&gt;&lt;strong&gt;High&lt;/strong&gt;&lt;/td&gt;
+                        &lt;td style=&quot;padding: 3px;&quot;&gt;&lt;strong&gt;Medium&lt;/strong&gt;&lt;/td&gt;
                     &lt;/tr&gt;
                 &lt;/table&gt;
                 &lt;p style=&quot;font-size: 10px; color: #666; margin-top: 10px;&quot;&gt;
@@ -186,9 +186,9 @@
             &lt;/div&gt;
             ]]&gt;
             </description>
-        <styleUrl>#C-BandStyle</styleUrl>
+        <styleUrl>#L-BandStyle</styleUrl>
         <Point>
-          <coordinates>20.05235891491599,-1.29323000281541,0</coordinates>
+          <coordinates>19.211364914440328,-2.835554826435545,0</coordinates>
           <altitudeMode>clampToGround</altitudeMode>
         </Point>
       </Placemark>
@@ -206,26 +206,26 @@
                     &lt;/tr&gt;
                     &lt;tr&gt;
                         &lt;td style=&quot;padding: 3px;&quot;&gt;Latitude:&lt;/td&gt;
-                        &lt;td style=&quot;padding: 3px;&quot;&gt;&lt;strong&gt;-2.364426°&lt;/strong&gt;&lt;/td&gt;
+                        &lt;td style=&quot;padding: 3px;&quot;&gt;&lt;strong&gt;-0.332458°&lt;/strong&gt;&lt;/td&gt;
                     &lt;/tr&gt;
                     &lt;tr&gt;
                         &lt;td style=&quot;padding: 3px;&quot;&gt;Longitude:&lt;/td&gt;
-                        &lt;td style=&quot;padding: 3px;&quot;&gt;&lt;strong&gt;20.127548°&lt;/strong&gt;&lt;/td&gt;
+                        &lt;td style=&quot;padding: 3px;&quot;&gt;&lt;strong&gt;20.700998°&lt;/strong&gt;&lt;/td&gt;
                     &lt;/tr&gt;
                     &lt;tr style=&quot;background: #f5f5f5;&quot;&gt;
                         &lt;td colspan=&quot;2&quot; style=&quot;padding: 5px; font-weight: bold;&quot;&gt;📡 Signal Parameters&lt;/td&gt;
                     &lt;/tr&gt;
                     &lt;tr&gt;
                         &lt;td style=&quot;padding: 3px;&quot;&gt;Frequency:&lt;/td&gt;
-                        &lt;td style=&quot;padding: 3px;&quot;&gt;&lt;strong&gt;3048.2 ± 10.1 MHz&lt;/strong&gt;&lt;/td&gt;
+                        &lt;td style=&quot;padding: 3px;&quot;&gt;&lt;strong&gt;3048.3 ± 8.1 MHz&lt;/strong&gt;&lt;/td&gt;
                     &lt;/tr&gt;
                     &lt;tr&gt;
                         &lt;td style=&quot;padding: 3px;&quot;&gt;PRI:&lt;/td&gt;
-                        &lt;td style=&quot;padding: 3px;&quot;&gt;&lt;strong&gt;3333.4 ± 5.9 μsec&lt;/strong&gt;&lt;/td&gt;
+                        &lt;td style=&quot;padding: 3px;&quot;&gt;&lt;strong&gt;3333.0 ± 0.0 μsec&lt;/strong&gt;&lt;/td&gt;
                     &lt;/tr&gt;
                     &lt;tr&gt;
                         &lt;td style=&quot;padding: 3px;&quot;&gt;Pulse Width:&lt;/td&gt;
-                        &lt;td style=&quot;padding: 3px;&quot;&gt;&lt;strong&gt;2.5 ± 0.7 μsec&lt;/strong&gt;&lt;/td&gt;
+                        &lt;td style=&quot;padding: 3px;&quot;&gt;&lt;strong&gt;2.4 ± 0.0 μsec&lt;/strong&gt;&lt;/td&gt;
                     &lt;/tr&gt;
                     &lt;tr style=&quot;background: #f5f5f5;&quot;&gt;
                         &lt;td colspan=&quot;2&quot; style=&quot;padding: 5px; font-weight: bold;&quot;&gt;🏷️ Classification&lt;/td&gt;
@@ -236,11 +236,11 @@
                     &lt;/tr&gt;
                     &lt;tr&gt;
                         &lt;td style=&quot;padding: 3px;&quot;&gt;Observations:&lt;/td&gt;
-                        &lt;td style=&quot;padding: 3px;&quot;&gt;&lt;strong&gt;326&lt;/strong&gt;&lt;/td&gt;
+                        &lt;td style=&quot;padding: 3px;&quot;&gt;&lt;strong&gt;25&lt;/strong&gt;&lt;/td&gt;
                     &lt;/tr&gt;
                     &lt;tr&gt;
                         &lt;td style=&quot;padding: 3px;&quot;&gt;Confidence:&lt;/td&gt;
-                        &lt;td style=&quot;padding: 3px;&quot;&gt;&lt;strong&gt;High&lt;/strong&gt;&lt;/td&gt;
+                        &lt;td style=&quot;padding: 3px;&quot;&gt;&lt;strong&gt;Medium&lt;/strong&gt;&lt;/td&gt;
                     &lt;/tr&gt;
                 &lt;/table&gt;
                 &lt;p style=&quot;font-size: 10px; color: #666; margin-top: 10px;&quot;&gt;
@@ -252,7 +252,7 @@
             </description>
         <styleUrl>#C-BandStyle</styleUrl>
         <Point>
-          <coordinates>20.127547994309925,-2.364425640308033,0</coordinates>
+          <coordinates>20.700998363933355,-0.3324576671733963,0</coordinates>
           <altitudeMode>clampToGround</altitudeMode>
         </Point>
       </Placemark>
@@ -270,26 +270,26 @@
                     &lt;/tr&gt;
                     &lt;tr&gt;
                         &lt;td style=&quot;padding: 3px;&quot;&gt;Latitude:&lt;/td&gt;
-                        &lt;td style=&quot;padding: 3px;&quot;&gt;&lt;strong&gt;-0.849390°&lt;/strong&gt;&lt;/td&gt;
+                        &lt;td style=&quot;padding: 3px;&quot;&gt;&lt;strong&gt;-2.456403°&lt;/strong&gt;&lt;/td&gt;
                     &lt;/tr&gt;
                     &lt;tr&gt;
                         &lt;td style=&quot;padding: 3px;&quot;&gt;Longitude:&lt;/td&gt;
-                        &lt;td style=&quot;padding: 3px;&quot;&gt;&lt;strong&gt;20.462988°&lt;/strong&gt;&lt;/td&gt;
+                        &lt;td style=&quot;padding: 3px;&quot;&gt;&lt;strong&gt;20.057390°&lt;/strong&gt;&lt;/td&gt;
                     &lt;/tr&gt;
                     &lt;tr style=&quot;background: #f5f5f5;&quot;&gt;
                         &lt;td colspan=&quot;2&quot; style=&quot;padding: 5px; font-weight: bold;&quot;&gt;📡 Signal Parameters&lt;/td&gt;
                     &lt;/tr&gt;
                     &lt;tr&gt;
                         &lt;td style=&quot;padding: 3px;&quot;&gt;Frequency:&lt;/td&gt;
-                        &lt;td style=&quot;padding: 3px;&quot;&gt;&lt;strong&gt;3139.6 ± 32.6 MHz&lt;/strong&gt;&lt;/td&gt;
+                        &lt;td style=&quot;padding: 3px;&quot;&gt;&lt;strong&gt;3047.4 ± 7.6 MHz&lt;/strong&gt;&lt;/td&gt;
                     &lt;/tr&gt;
                     &lt;tr&gt;
                         &lt;td style=&quot;padding: 3px;&quot;&gt;PRI:&lt;/td&gt;
-                        &lt;td style=&quot;padding: 3px;&quot;&gt;&lt;strong&gt;1848.3 ± 38.4 μsec&lt;/strong&gt;&lt;/td&gt;
+                        &lt;td style=&quot;padding: 3px;&quot;&gt;&lt;strong&gt;1666.0 ± 0.0 μsec&lt;/strong&gt;&lt;/td&gt;
                     &lt;/tr&gt;
                     &lt;tr&gt;
                         &lt;td style=&quot;padding: 3px;&quot;&gt;Pulse Width:&lt;/td&gt;
-                        &lt;td style=&quot;padding: 3px;&quot;&gt;&lt;strong&gt;15.1 ± 5.0 μsec&lt;/strong&gt;&lt;/td&gt;
+                        &lt;td style=&quot;padding: 3px;&quot;&gt;&lt;strong&gt;2.4 ± 0.0 μsec&lt;/strong&gt;&lt;/td&gt;
                     &lt;/tr&gt;
                     &lt;tr style=&quot;background: #f5f5f5;&quot;&gt;
                         &lt;td colspan=&quot;2&quot; style=&quot;padding: 5px; font-weight: bold;&quot;&gt;🏷️ Classification&lt;/td&gt;
@@ -300,7 +300,7 @@
                     &lt;/tr&gt;
                     &lt;tr&gt;
                         &lt;td style=&quot;padding: 3px;&quot;&gt;Observations:&lt;/td&gt;
-                        &lt;td style=&quot;padding: 3px;&quot;&gt;&lt;strong&gt;38&lt;/strong&gt;&lt;/td&gt;
+                        &lt;td style=&quot;padding: 3px;&quot;&gt;&lt;strong&gt;29&lt;/strong&gt;&lt;/td&gt;
                     &lt;/tr&gt;
                     &lt;tr&gt;
                         &lt;td style=&quot;padding: 3px;&quot;&gt;Confidence:&lt;/td&gt;
@@ -316,7 +316,7 @@
             </description>
         <styleUrl>#C-BandStyle</styleUrl>
         <Point>
-          <coordinates>20.46298774941979,-0.8493900980917299,0</coordinates>
+          <coordinates>20.057389821768677,-2.4564026758347213,0</coordinates>
           <altitudeMode>clampToGround</altitudeMode>
         </Point>
       </Placemark>
@@ -334,26 +334,26 @@
                     &lt;/tr&gt;
                     &lt;tr&gt;
                         &lt;td style=&quot;padding: 3px;&quot;&gt;Latitude:&lt;/td&gt;
-                        &lt;td style=&quot;padding: 3px;&quot;&gt;&lt;strong&gt;-0.706412°&lt;/strong&gt;&lt;/td&gt;
+                        &lt;td style=&quot;padding: 3px;&quot;&gt;&lt;strong&gt;-2.623287°&lt;/strong&gt;&lt;/td&gt;
                     &lt;/tr&gt;
                     &lt;tr&gt;
                         &lt;td style=&quot;padding: 3px;&quot;&gt;Longitude:&lt;/td&gt;
-                        &lt;td style=&quot;padding: 3px;&quot;&gt;&lt;strong&gt;22.901150°&lt;/strong&gt;&lt;/td&gt;
+                        &lt;td style=&quot;padding: 3px;&quot;&gt;&lt;strong&gt;19.999797°&lt;/strong&gt;&lt;/td&gt;
                     &lt;/tr&gt;
                     &lt;tr style=&quot;background: #f5f5f5;&quot;&gt;
                         &lt;td colspan=&quot;2&quot; style=&quot;padding: 5px; font-weight: bold;&quot;&gt;📡 Signal Parameters&lt;/td&gt;
                     &lt;/tr&gt;
                     &lt;tr&gt;
                         &lt;td style=&quot;padding: 3px;&quot;&gt;Frequency:&lt;/td&gt;
-                        &lt;td style=&quot;padding: 3px;&quot;&gt;&lt;strong&gt;3087.0 ± 29.0 MHz&lt;/strong&gt;&lt;/td&gt;
+                        &lt;td style=&quot;padding: 3px;&quot;&gt;&lt;strong&gt;3048.5 ± 8.2 MHz&lt;/strong&gt;&lt;/td&gt;
                     &lt;/tr&gt;
                     &lt;tr&gt;
                         &lt;td style=&quot;padding: 3px;&quot;&gt;PRI:&lt;/td&gt;
-                        &lt;td style=&quot;padding: 3px;&quot;&gt;&lt;strong&gt;2107.6 ± 25.2 μsec&lt;/strong&gt;&lt;/td&gt;
+                        &lt;td style=&quot;padding: 3px;&quot;&gt;&lt;strong&gt;1666.0 ± 0.0 μsec&lt;/strong&gt;&lt;/td&gt;
                     &lt;/tr&gt;
                     &lt;tr&gt;
                         &lt;td style=&quot;padding: 3px;&quot;&gt;Pulse Width:&lt;/td&gt;
-                        &lt;td style=&quot;padding: 3px;&quot;&gt;&lt;strong&gt;14.5 ± 6.4 μsec&lt;/strong&gt;&lt;/td&gt;
+                        &lt;td style=&quot;padding: 3px;&quot;&gt;&lt;strong&gt;2.4 ± 0.0 μsec&lt;/strong&gt;&lt;/td&gt;
                     &lt;/tr&gt;
                     &lt;tr style=&quot;background: #f5f5f5;&quot;&gt;
                         &lt;td colspan=&quot;2&quot; style=&quot;padding: 5px; font-weight: bold;&quot;&gt;🏷️ Classification&lt;/td&gt;
@@ -364,11 +364,11 @@
                     &lt;/tr&gt;
                     &lt;tr&gt;
                         &lt;td style=&quot;padding: 3px;&quot;&gt;Observations:&lt;/td&gt;
-                        &lt;td style=&quot;padding: 3px;&quot;&gt;&lt;strong&gt;18&lt;/strong&gt;&lt;/td&gt;
+                        &lt;td style=&quot;padding: 3px;&quot;&gt;&lt;strong&gt;25&lt;/strong&gt;&lt;/td&gt;
                     &lt;/tr&gt;
                     &lt;tr&gt;
                         &lt;td style=&quot;padding: 3px;&quot;&gt;Confidence:&lt;/td&gt;
-                        &lt;td style=&quot;padding: 3px;&quot;&gt;&lt;strong&gt;Low&lt;/strong&gt;&lt;/td&gt;
+                        &lt;td style=&quot;padding: 3px;&quot;&gt;&lt;strong&gt;Medium&lt;/strong&gt;&lt;/td&gt;
                     &lt;/tr&gt;
                 &lt;/table&gt;
                 &lt;p style=&quot;font-size: 10px; color: #666; margin-top: 10px;&quot;&gt;
@@ -380,7 +380,7 @@
             </description>
         <styleUrl>#C-BandStyle</styleUrl>
         <Point>
-          <coordinates>22.9011498425857,-0.7064124471683777,0</coordinates>
+          <coordinates>19.999797028964235,-2.6232865876534115,0</coordinates>
           <altitudeMode>clampToGround</altitudeMode>
         </Point>
       </Placemark>
@@ -398,26 +398,26 @@
                     &lt;/tr&gt;
                     &lt;tr&gt;
                         &lt;td style=&quot;padding: 3px;&quot;&gt;Latitude:&lt;/td&gt;
-                        &lt;td style=&quot;padding: 3px;&quot;&gt;&lt;strong&gt;0.405763°&lt;/strong&gt;&lt;/td&gt;
+                        &lt;td style=&quot;padding: 3px;&quot;&gt;&lt;strong&gt;-3.018646°&lt;/strong&gt;&lt;/td&gt;
                     &lt;/tr&gt;
                     &lt;tr&gt;
                         &lt;td style=&quot;padding: 3px;&quot;&gt;Longitude:&lt;/td&gt;
-                        &lt;td style=&quot;padding: 3px;&quot;&gt;&lt;strong&gt;20.404373°&lt;/strong&gt;&lt;/td&gt;
+                        &lt;td style=&quot;padding: 3px;&quot;&gt;&lt;strong&gt;20.079579°&lt;/strong&gt;&lt;/td&gt;
                     &lt;/tr&gt;
                     &lt;tr style=&quot;background: #f5f5f5;&quot;&gt;
                         &lt;td colspan=&quot;2&quot; style=&quot;padding: 5px; font-weight: bold;&quot;&gt;📡 Signal Parameters&lt;/td&gt;
                     &lt;/tr&gt;
                     &lt;tr&gt;
                         &lt;td style=&quot;padding: 3px;&quot;&gt;Frequency:&lt;/td&gt;
-                        &lt;td style=&quot;padding: 3px;&quot;&gt;&lt;strong&gt;3072.5 ± 19.5 MHz&lt;/strong&gt;&lt;/td&gt;
+                        &lt;td style=&quot;padding: 3px;&quot;&gt;&lt;strong&gt;3046.4 ± 6.9 MHz&lt;/strong&gt;&lt;/td&gt;
                     &lt;/tr&gt;
                     &lt;tr&gt;
                         &lt;td style=&quot;padding: 3px;&quot;&gt;PRI:&lt;/td&gt;
-                        &lt;td style=&quot;padding: 3px;&quot;&gt;&lt;strong&gt;2201.8 ± 29.0 μsec&lt;/strong&gt;&lt;/td&gt;
+                        &lt;td style=&quot;padding: 3px;&quot;&gt;&lt;strong&gt;2222.0 ± 0.0 μsec&lt;/strong&gt;&lt;/td&gt;
                     &lt;/tr&gt;
                     &lt;tr&gt;
                         &lt;td style=&quot;padding: 3px;&quot;&gt;Pulse Width:&lt;/td&gt;
-                        &lt;td style=&quot;padding: 3px;&quot;&gt;&lt;strong&gt;12.8 ± 4.9 μsec&lt;/strong&gt;&lt;/td&gt;
+                        &lt;td style=&quot;padding: 3px;&quot;&gt;&lt;strong&gt;2.4 ± 0.0 μsec&lt;/strong&gt;&lt;/td&gt;
                     &lt;/tr&gt;
                     &lt;tr style=&quot;background: #f5f5f5;&quot;&gt;
                         &lt;td colspan=&quot;2&quot; style=&quot;padding: 5px; font-weight: bold;&quot;&gt;🏷️ Classification&lt;/td&gt;
@@ -428,11 +428,11 @@
                     &lt;/tr&gt;
                     &lt;tr&gt;
                         &lt;td style=&quot;padding: 3px;&quot;&gt;Observations:&lt;/td&gt;
-                        &lt;td style=&quot;padding: 3px;&quot;&gt;&lt;strong&gt;12&lt;/strong&gt;&lt;/td&gt;
+                        &lt;td style=&quot;padding: 3px;&quot;&gt;&lt;strong&gt;25&lt;/strong&gt;&lt;/td&gt;
                     &lt;/tr&gt;
                     &lt;tr&gt;
                         &lt;td style=&quot;padding: 3px;&quot;&gt;Confidence:&lt;/td&gt;
-                        &lt;td style=&quot;padding: 3px;&quot;&gt;&lt;strong&gt;Low&lt;/strong&gt;&lt;/td&gt;
+                        &lt;td style=&quot;padding: 3px;&quot;&gt;&lt;strong&gt;Medium&lt;/strong&gt;&lt;/td&gt;
                     &lt;/tr&gt;
                 &lt;/table&gt;
                 &lt;p style=&quot;font-size: 10px; color: #666; margin-top: 10px;&quot;&gt;
@@ -444,7 +444,7 @@
             </description>
         <styleUrl>#C-BandStyle</styleUrl>
         <Point>
-          <coordinates>20.404373444339637,0.4057629096082582,0</coordinates>
+          <coordinates>20.07957885050497,-3.0186461472479658,0</coordinates>
           <altitudeMode>clampToGround</altitudeMode>
         </Point>
       </Placemark>
@@ -462,26 +462,26 @@
                     &lt;/tr&gt;
                     &lt;tr&gt;
                         &lt;td style=&quot;padding: 3px;&quot;&gt;Latitude:&lt;/td&gt;
-                        &lt;td style=&quot;padding: 3px;&quot;&gt;&lt;strong&gt;-1.073089°&lt;/strong&gt;&lt;/td&gt;
+                        &lt;td style=&quot;padding: 3px;&quot;&gt;&lt;strong&gt;-1.353574°&lt;/strong&gt;&lt;/td&gt;
                     &lt;/tr&gt;
                     &lt;tr&gt;
                         &lt;td style=&quot;padding: 3px;&quot;&gt;Longitude:&lt;/td&gt;
-                        &lt;td style=&quot;padding: 3px;&quot;&gt;&lt;strong&gt;20.956145°&lt;/strong&gt;&lt;/td&gt;
+                        &lt;td style=&quot;padding: 3px;&quot;&gt;&lt;strong&gt;19.929162°&lt;/strong&gt;&lt;/td&gt;
                     &lt;/tr&gt;
                     &lt;tr style=&quot;background: #f5f5f5;&quot;&gt;
                         &lt;td colspan=&quot;2&quot; style=&quot;padding: 5px; font-weight: bold;&quot;&gt;📡 Signal Parameters&lt;/td&gt;
                     &lt;/tr&gt;
                     &lt;tr&gt;
                         &lt;td style=&quot;padding: 3px;&quot;&gt;Frequency:&lt;/td&gt;
-                        &lt;td style=&quot;padding: 3px;&quot;&gt;&lt;strong&gt;3133.7 ± 33.9 MHz&lt;/strong&gt;&lt;/td&gt;
+                        &lt;td style=&quot;padding: 3px;&quot;&gt;&lt;strong&gt;3048.4 ± 7.3 MHz&lt;/strong&gt;&lt;/td&gt;
                     &lt;/tr&gt;
                     &lt;tr&gt;
                         &lt;td style=&quot;padding: 3px;&quot;&gt;PRI:&lt;/td&gt;
-                        &lt;td style=&quot;padding: 3px;&quot;&gt;&lt;strong&gt;1745.5 ± 35.0 μsec&lt;/strong&gt;&lt;/td&gt;
+                        &lt;td style=&quot;padding: 3px;&quot;&gt;&lt;strong&gt;1666.0 ± 0.0 μsec&lt;/strong&gt;&lt;/td&gt;
                     &lt;/tr&gt;
                     &lt;tr&gt;
                         &lt;td style=&quot;padding: 3px;&quot;&gt;Pulse Width:&lt;/td&gt;
-                        &lt;td style=&quot;padding: 3px;&quot;&gt;&lt;strong&gt;15.6 ± 5.7 μsec&lt;/strong&gt;&lt;/td&gt;
+                        &lt;td style=&quot;padding: 3px;&quot;&gt;&lt;strong&gt;2.4 ± 0.0 μsec&lt;/strong&gt;&lt;/td&gt;
                     &lt;/tr&gt;
                     &lt;tr style=&quot;background: #f5f5f5;&quot;&gt;
                         &lt;td colspan=&quot;2&quot; style=&quot;padding: 5px; font-weight: bold;&quot;&gt;🏷️ Classification&lt;/td&gt;
@@ -492,7 +492,7 @@
                     &lt;/tr&gt;
                     &lt;tr&gt;
                         &lt;td style=&quot;padding: 3px;&quot;&gt;Observations:&lt;/td&gt;
-                        &lt;td style=&quot;padding: 3px;&quot;&gt;&lt;strong&gt;44&lt;/strong&gt;&lt;/td&gt;
+                        &lt;td style=&quot;padding: 3px;&quot;&gt;&lt;strong&gt;79&lt;/strong&gt;&lt;/td&gt;
                     &lt;/tr&gt;
                     &lt;tr&gt;
                         &lt;td style=&quot;padding: 3px;&quot;&gt;Confidence:&lt;/td&gt;
@@ -508,7 +508,7 @@
             </description>
         <styleUrl>#C-BandStyle</styleUrl>
         <Point>
-          <coordinates>20.956144899757184,-1.0730890025634707,0</coordinates>
+          <coordinates>19.92916166391897,-1.3535740323111118,0</coordinates>
           <altitudeMode>clampToGround</altitudeMode>
         </Point>
       </Placemark>
@@ -526,26 +526,26 @@
                     &lt;/tr&gt;
                     &lt;tr&gt;
                         &lt;td style=&quot;padding: 3px;&quot;&gt;Latitude:&lt;/td&gt;
-                        &lt;td style=&quot;padding: 3px;&quot;&gt;&lt;strong&gt;-1.574089°&lt;/strong&gt;&lt;/td&gt;
+                        &lt;td style=&quot;padding: 3px;&quot;&gt;&lt;strong&gt;-2.098455°&lt;/strong&gt;&lt;/td&gt;
                     &lt;/tr&gt;
                     &lt;tr&gt;
                         &lt;td style=&quot;padding: 3px;&quot;&gt;Longitude:&lt;/td&gt;
-                        &lt;td style=&quot;padding: 3px;&quot;&gt;&lt;strong&gt;21.182774°&lt;/strong&gt;&lt;/td&gt;
+                        &lt;td style=&quot;padding: 3px;&quot;&gt;&lt;strong&gt;19.123652°&lt;/strong&gt;&lt;/td&gt;
                     &lt;/tr&gt;
                     &lt;tr style=&quot;background: #f5f5f5;&quot;&gt;
                         &lt;td colspan=&quot;2&quot; style=&quot;padding: 5px; font-weight: bold;&quot;&gt;📡 Signal Parameters&lt;/td&gt;
                     &lt;/tr&gt;
                     &lt;tr&gt;
                         &lt;td style=&quot;padding: 3px;&quot;&gt;Frequency:&lt;/td&gt;
-                        &lt;td style=&quot;padding: 3px;&quot;&gt;&lt;strong&gt;3020.7 ± 19.3 MHz&lt;/strong&gt;&lt;/td&gt;
+                        &lt;td style=&quot;padding: 3px;&quot;&gt;&lt;strong&gt;3060.3 ± 8.8 MHz&lt;/strong&gt;&lt;/td&gt;
                     &lt;/tr&gt;
                     &lt;tr&gt;
                         &lt;td style=&quot;padding: 3px;&quot;&gt;PRI:&lt;/td&gt;
-                        &lt;td style=&quot;padding: 3px;&quot;&gt;&lt;strong&gt;2328.7 ± 19.1 μsec&lt;/strong&gt;&lt;/td&gt;
+                        &lt;td style=&quot;padding: 3px;&quot;&gt;&lt;strong&gt;1642.0 ± 0.0 μsec&lt;/strong&gt;&lt;/td&gt;
                     &lt;/tr&gt;
                     &lt;tr&gt;
                         &lt;td style=&quot;padding: 3px;&quot;&gt;Pulse Width:&lt;/td&gt;
-                        &lt;td style=&quot;padding: 3px;&quot;&gt;&lt;strong&gt;16.2 ± 6.4 μsec&lt;/strong&gt;&lt;/td&gt;
+                        &lt;td style=&quot;padding: 3px;&quot;&gt;&lt;strong&gt;3.9 ± 1.5 μsec&lt;/strong&gt;&lt;/td&gt;
                     &lt;/tr&gt;
                     &lt;tr style=&quot;background: #f5f5f5;&quot;&gt;
                         &lt;td colspan=&quot;2&quot; style=&quot;padding: 5px; font-weight: bold;&quot;&gt;🏷️ Classification&lt;/td&gt;
@@ -556,11 +556,11 @@
                     &lt;/tr&gt;
                     &lt;tr&gt;
                         &lt;td style=&quot;padding: 3px;&quot;&gt;Observations:&lt;/td&gt;
-                        &lt;td style=&quot;padding: 3px;&quot;&gt;&lt;strong&gt;13&lt;/strong&gt;&lt;/td&gt;
+                        &lt;td style=&quot;padding: 3px;&quot;&gt;&lt;strong&gt;35&lt;/strong&gt;&lt;/td&gt;
                     &lt;/tr&gt;
                     &lt;tr&gt;
                         &lt;td style=&quot;padding: 3px;&quot;&gt;Confidence:&lt;/td&gt;
-                        &lt;td style=&quot;padding: 3px;&quot;&gt;&lt;strong&gt;Low&lt;/strong&gt;&lt;/td&gt;
+                        &lt;td style=&quot;padding: 3px;&quot;&gt;&lt;strong&gt;Medium&lt;/strong&gt;&lt;/td&gt;
                     &lt;/tr&gt;
                 &lt;/table&gt;
                 &lt;p style=&quot;font-size: 10px; color: #666; margin-top: 10px;&quot;&gt;
@@ -572,7 +572,7 @@
             </description>
         <styleUrl>#C-BandStyle</styleUrl>
         <Point>
-          <coordinates>21.182773793796745,-1.5740893300210543,0</coordinates>
+          <coordinates>19.12365151746758,-2.0984550751228785,0</coordinates>
           <altitudeMode>clampToGround</altitudeMode>
         </Point>
       </Placemark>
@@ -590,26 +590,26 @@
                     &lt;/tr&gt;
                     &lt;tr&gt;
                         &lt;td style=&quot;padding: 3px;&quot;&gt;Latitude:&lt;/td&gt;
-                        &lt;td style=&quot;padding: 3px;&quot;&gt;&lt;strong&gt;-1.567613°&lt;/strong&gt;&lt;/td&gt;
+                        &lt;td style=&quot;padding: 3px;&quot;&gt;&lt;strong&gt;-0.042127°&lt;/strong&gt;&lt;/td&gt;
                     &lt;/tr&gt;
                     &lt;tr&gt;
                         &lt;td style=&quot;padding: 3px;&quot;&gt;Longitude:&lt;/td&gt;
-                        &lt;td style=&quot;padding: 3px;&quot;&gt;&lt;strong&gt;16.954696°&lt;/strong&gt;&lt;/td&gt;
+                        &lt;td style=&quot;padding: 3px;&quot;&gt;&lt;strong&gt;20.255699°&lt;/strong&gt;&lt;/td&gt;
                     &lt;/tr&gt;
                     &lt;tr style=&quot;background: #f5f5f5;&quot;&gt;
                         &lt;td colspan=&quot;2&quot; style=&quot;padding: 5px; font-weight: bold;&quot;&gt;📡 Signal Parameters&lt;/td&gt;
                     &lt;/tr&gt;
                     &lt;tr&gt;
                         &lt;td style=&quot;padding: 3px;&quot;&gt;Frequency:&lt;/td&gt;
-                        &lt;td style=&quot;padding: 3px;&quot;&gt;&lt;strong&gt;3145.2 ± 31.4 MHz&lt;/strong&gt;&lt;/td&gt;
+                        &lt;td style=&quot;padding: 3px;&quot;&gt;&lt;strong&gt;3062.3 ± 8.9 MHz&lt;/strong&gt;&lt;/td&gt;
                     &lt;/tr&gt;
                     &lt;tr&gt;
                         &lt;td style=&quot;padding: 3px;&quot;&gt;PRI:&lt;/td&gt;
-                        &lt;td style=&quot;padding: 3px;&quot;&gt;&lt;strong&gt;2340.7 ± 33.3 μsec&lt;/strong&gt;&lt;/td&gt;
+                        &lt;td style=&quot;padding: 3px;&quot;&gt;&lt;strong&gt;2399.9 ± 0.9 μsec&lt;/strong&gt;&lt;/td&gt;
                     &lt;/tr&gt;
                     &lt;tr&gt;
                         &lt;td style=&quot;padding: 3px;&quot;&gt;Pulse Width:&lt;/td&gt;
-                        &lt;td style=&quot;padding: 3px;&quot;&gt;&lt;strong&gt;14.6 ± 5.8 μsec&lt;/strong&gt;&lt;/td&gt;
+                        &lt;td style=&quot;padding: 3px;&quot;&gt;&lt;strong&gt;3.5 ± 1.5 μsec&lt;/strong&gt;&lt;/td&gt;
                     &lt;/tr&gt;
                     &lt;tr style=&quot;background: #f5f5f5;&quot;&gt;
                         &lt;td colspan=&quot;2&quot; style=&quot;padding: 5px; font-weight: bold;&quot;&gt;🏷️ Classification&lt;/td&gt;
@@ -620,7 +620,7 @@
                     &lt;/tr&gt;
                     &lt;tr&gt;
                         &lt;td style=&quot;padding: 3px;&quot;&gt;Observations:&lt;/td&gt;
-                        &lt;td style=&quot;padding: 3px;&quot;&gt;&lt;strong&gt;27&lt;/strong&gt;&lt;/td&gt;
+                        &lt;td style=&quot;padding: 3px;&quot;&gt;&lt;strong&gt;34&lt;/strong&gt;&lt;/td&gt;
                     &lt;/tr&gt;
                     &lt;tr&gt;
                         &lt;td style=&quot;padding: 3px;&quot;&gt;Confidence:&lt;/td&gt;
@@ -636,7 +636,7 @@
             </description>
         <styleUrl>#C-BandStyle</styleUrl>
         <Point>
-          <coordinates>16.954695896290737,-1.5676132226671058,0</coordinates>
+          <coordinates>20.255699437161823,-0.0421269363416323,0</coordinates>
           <altitudeMode>clampToGround</altitudeMode>
         </Point>
       </Placemark>
@@ -654,26 +654,26 @@
                     &lt;/tr&gt;
                     &lt;tr&gt;
                         &lt;td style=&quot;padding: 3px;&quot;&gt;Latitude:&lt;/td&gt;
-                        &lt;td style=&quot;padding: 3px;&quot;&gt;&lt;strong&gt;-1.470508°&lt;/strong&gt;&lt;/td&gt;
+                        &lt;td style=&quot;padding: 3px;&quot;&gt;&lt;strong&gt;1.847872°&lt;/strong&gt;&lt;/td&gt;
                     &lt;/tr&gt;
                     &lt;tr&gt;
                         &lt;td style=&quot;padding: 3px;&quot;&gt;Longitude:&lt;/td&gt;
-                        &lt;td style=&quot;padding: 3px;&quot;&gt;&lt;strong&gt;19.931882°&lt;/strong&gt;&lt;/td&gt;
+                        &lt;td style=&quot;padding: 3px;&quot;&gt;&lt;strong&gt;18.064140°&lt;/strong&gt;&lt;/td&gt;
                     &lt;/tr&gt;
                     &lt;tr style=&quot;background: #f5f5f5;&quot;&gt;
                         &lt;td colspan=&quot;2&quot; style=&quot;padding: 5px; font-weight: bold;&quot;&gt;📡 Signal Parameters&lt;/td&gt;
                     &lt;/tr&gt;
                     &lt;tr&gt;
                         &lt;td style=&quot;padding: 3px;&quot;&gt;Frequency:&lt;/td&gt;
-                        &lt;td style=&quot;padding: 3px;&quot;&gt;&lt;strong&gt;3030.4 ± 23.5 MHz&lt;/strong&gt;&lt;/td&gt;
+                        &lt;td style=&quot;padding: 3px;&quot;&gt;&lt;strong&gt;3049.7 ± 6.6 MHz&lt;/strong&gt;&lt;/td&gt;
                     &lt;/tr&gt;
                     &lt;tr&gt;
                         &lt;td style=&quot;padding: 3px;&quot;&gt;PRI:&lt;/td&gt;
-                        &lt;td style=&quot;padding: 3px;&quot;&gt;&lt;strong&gt;2108.7 ± 15.5 μsec&lt;/strong&gt;&lt;/td&gt;
+                        &lt;td style=&quot;padding: 3px;&quot;&gt;&lt;strong&gt;3333.0 ± 0.0 μsec&lt;/strong&gt;&lt;/td&gt;
                     &lt;/tr&gt;
                     &lt;tr&gt;
                         &lt;td style=&quot;padding: 3px;&quot;&gt;Pulse Width:&lt;/td&gt;
-                        &lt;td style=&quot;padding: 3px;&quot;&gt;&lt;strong&gt;11.9 ± 5.7 μsec&lt;/strong&gt;&lt;/td&gt;
+                        &lt;td style=&quot;padding: 3px;&quot;&gt;&lt;strong&gt;2.4 ± 0.0 μsec&lt;/strong&gt;&lt;/td&gt;
                     &lt;/tr&gt;
                     &lt;tr style=&quot;background: #f5f5f5;&quot;&gt;
                         &lt;td colspan=&quot;2&quot; style=&quot;padding: 5px; font-weight: bold;&quot;&gt;🏷️ Classification&lt;/td&gt;
@@ -684,71 +684,7 @@
                     &lt;/tr&gt;
                     &lt;tr&gt;
                         &lt;td style=&quot;padding: 3px;&quot;&gt;Observations:&lt;/td&gt;
-                        &lt;td style=&quot;padding: 3px;&quot;&gt;&lt;strong&gt;15&lt;/strong&gt;&lt;/td&gt;
-                    &lt;/tr&gt;
-                    &lt;tr&gt;
-                        &lt;td style=&quot;padding: 3px;&quot;&gt;Confidence:&lt;/td&gt;
-                        &lt;td style=&quot;padding: 3px;&quot;&gt;&lt;strong&gt;Low&lt;/strong&gt;&lt;/td&gt;
-                    &lt;/tr&gt;
-                &lt;/table&gt;
-                &lt;p style=&quot;font-size: 10px; color: #666; margin-top: 10px;&quot;&gt;
-                    Algorithm: DBSCAN + Triangulation&lt;br&gt;
-                    Generated: September 16, 2025
-                &lt;/p&gt;
-            &lt;/div&gt;
-            ]]&gt;
-            </description>
-        <styleUrl>#C-BandStyle</styleUrl>
-        <Point>
-          <coordinates>19.931882056130235,-1.4705084979149872,0</coordinates>
-          <altitudeMode>clampToGround</altitudeMode>
-        </Point>
-      </Placemark>
-      <Placemark>
-        <name>Emitter 10</name>
-        <description>
-            &lt;![CDATA[
-            &lt;div style=&quot;font-family: Arial, sans-serif; width: 300px;&quot;&gt;
-                &lt;h3 style=&quot;color: #333; margin: 0 0 10px 0; border-bottom: 2px solid #ddd; padding-bottom: 5px;&quot;&gt;
-                    🎯 Triangulated Emitter 10
-                &lt;/h3&gt;
-                &lt;table style=&quot;width: 100%; font-size: 12px;&quot;&gt;
-                    &lt;tr style=&quot;background: #f5f5f5;&quot;&gt;
-                        &lt;td colspan=&quot;2&quot; style=&quot;padding: 5px; font-weight: bold;&quot;&gt;📍 Location&lt;/td&gt;
-                    &lt;/tr&gt;
-                    &lt;tr&gt;
-                        &lt;td style=&quot;padding: 3px;&quot;&gt;Latitude:&lt;/td&gt;
-                        &lt;td style=&quot;padding: 3px;&quot;&gt;&lt;strong&gt;0.319875°&lt;/strong&gt;&lt;/td&gt;
-                    &lt;/tr&gt;
-                    &lt;tr&gt;
-                        &lt;td style=&quot;padding: 3px;&quot;&gt;Longitude:&lt;/td&gt;
-                        &lt;td style=&quot;padding: 3px;&quot;&gt;&lt;strong&gt;19.439394°&lt;/strong&gt;&lt;/td&gt;
-                    &lt;/tr&gt;
-                    &lt;tr style=&quot;background: #f5f5f5;&quot;&gt;
-                        &lt;td colspan=&quot;2&quot; style=&quot;padding: 5px; font-weight: bold;&quot;&gt;📡 Signal Parameters&lt;/td&gt;
-                    &lt;/tr&gt;
-                    &lt;tr&gt;
-                        &lt;td style=&quot;padding: 3px;&quot;&gt;Frequency:&lt;/td&gt;
-                        &lt;td style=&quot;padding: 3px;&quot;&gt;&lt;strong&gt;3042.2 ± 23.1 MHz&lt;/strong&gt;&lt;/td&gt;
-                    &lt;/tr&gt;
-                    &lt;tr&gt;
-                        &lt;td style=&quot;padding: 3px;&quot;&gt;PRI:&lt;/td&gt;
-                        &lt;td style=&quot;padding: 3px;&quot;&gt;&lt;strong&gt;1773.5 ± 51.3 μsec&lt;/strong&gt;&lt;/td&gt;
-                    &lt;/tr&gt;
-                    &lt;tr&gt;
-                        &lt;td style=&quot;padding: 3px;&quot;&gt;Pulse Width:&lt;/td&gt;
-                        &lt;td style=&quot;padding: 3px;&quot;&gt;&lt;strong&gt;14.9 ± 5.0 μsec&lt;/strong&gt;&lt;/td&gt;
-                    &lt;/tr&gt;
-                    &lt;tr style=&quot;background: #f5f5f5;&quot;&gt;
-                        &lt;td colspan=&quot;2&quot; style=&quot;padding: 5px; font-weight: bold;&quot;&gt;🏷️ Classification&lt;/td&gt;
-                    &lt;/tr&gt;
-                    &lt;tr&gt;
-                        &lt;td style=&quot;padding: 3px;&quot;&gt;Type:&lt;/td&gt;
-                        &lt;td style=&quot;padding: 3px;&quot;&gt;&lt;strong&gt;C-Band Radar&lt;/strong&gt;&lt;/td&gt;
-                    &lt;/tr&gt;
-                    &lt;tr&gt;
-                        &lt;td style=&quot;padding: 3px;&quot;&gt;Observations:&lt;/td&gt;
-                        &lt;td style=&quot;padding: 3px;&quot;&gt;&lt;strong&gt;27&lt;/strong&gt;&lt;/td&gt;
+                        &lt;td style=&quot;padding: 3px;&quot;&gt;&lt;strong&gt;25&lt;/strong&gt;&lt;/td&gt;
                     &lt;/tr&gt;
                     &lt;tr&gt;
                         &lt;td style=&quot;padding: 3px;&quot;&gt;Confidence:&lt;/td&gt;
@@ -764,199 +700,7 @@
             </description>
         <styleUrl>#C-BandStyle</styleUrl>
         <Point>
-          <coordinates>19.43939379514844,0.3198747718988257,0</coordinates>
-          <altitudeMode>clampToGround</altitudeMode>
-        </Point>
-      </Placemark>
-      <Placemark>
-        <name>Emitter 11</name>
-        <description>
-            &lt;![CDATA[
-            &lt;div style=&quot;font-family: Arial, sans-serif; width: 300px;&quot;&gt;
-                &lt;h3 style=&quot;color: #333; margin: 0 0 10px 0; border-bottom: 2px solid #ddd; padding-bottom: 5px;&quot;&gt;
-                    🎯 Triangulated Emitter 11
-                &lt;/h3&gt;
-                &lt;table style=&quot;width: 100%; font-size: 12px;&quot;&gt;
-                    &lt;tr style=&quot;background: #f5f5f5;&quot;&gt;
-                        &lt;td colspan=&quot;2&quot; style=&quot;padding: 5px; font-weight: bold;&quot;&gt;📍 Location&lt;/td&gt;
-                    &lt;/tr&gt;
-                    &lt;tr&gt;
-                        &lt;td style=&quot;padding: 3px;&quot;&gt;Latitude:&lt;/td&gt;
-                        &lt;td style=&quot;padding: 3px;&quot;&gt;&lt;strong&gt;0.795775°&lt;/strong&gt;&lt;/td&gt;
-                    &lt;/tr&gt;
-                    &lt;tr&gt;
-                        &lt;td style=&quot;padding: 3px;&quot;&gt;Longitude:&lt;/td&gt;
-                        &lt;td style=&quot;padding: 3px;&quot;&gt;&lt;strong&gt;15.150791°&lt;/strong&gt;&lt;/td&gt;
-                    &lt;/tr&gt;
-                    &lt;tr style=&quot;background: #f5f5f5;&quot;&gt;
-                        &lt;td colspan=&quot;2&quot; style=&quot;padding: 5px; font-weight: bold;&quot;&gt;📡 Signal Parameters&lt;/td&gt;
-                    &lt;/tr&gt;
-                    &lt;tr&gt;
-                        &lt;td style=&quot;padding: 3px;&quot;&gt;Frequency:&lt;/td&gt;
-                        &lt;td style=&quot;padding: 3px;&quot;&gt;&lt;strong&gt;3046.2 ± 28.3 MHz&lt;/strong&gt;&lt;/td&gt;
-                    &lt;/tr&gt;
-                    &lt;tr&gt;
-                        &lt;td style=&quot;padding: 3px;&quot;&gt;PRI:&lt;/td&gt;
-                        &lt;td style=&quot;padding: 3px;&quot;&gt;&lt;strong&gt;2222.2 ± 28.5 μsec&lt;/strong&gt;&lt;/td&gt;
-                    &lt;/tr&gt;
-                    &lt;tr&gt;
-                        &lt;td style=&quot;padding: 3px;&quot;&gt;Pulse Width:&lt;/td&gt;
-                        &lt;td style=&quot;padding: 3px;&quot;&gt;&lt;strong&gt;14.0 ± 7.3 μsec&lt;/strong&gt;&lt;/td&gt;
-                    &lt;/tr&gt;
-                    &lt;tr style=&quot;background: #f5f5f5;&quot;&gt;
-                        &lt;td colspan=&quot;2&quot; style=&quot;padding: 5px; font-weight: bold;&quot;&gt;🏷️ Classification&lt;/td&gt;
-                    &lt;/tr&gt;
-                    &lt;tr&gt;
-                        &lt;td style=&quot;padding: 3px;&quot;&gt;Type:&lt;/td&gt;
-                        &lt;td style=&quot;padding: 3px;&quot;&gt;&lt;strong&gt;C-Band Radar&lt;/strong&gt;&lt;/td&gt;
-                    &lt;/tr&gt;
-                    &lt;tr&gt;
-                        &lt;td style=&quot;padding: 3px;&quot;&gt;Observations:&lt;/td&gt;
-                        &lt;td style=&quot;padding: 3px;&quot;&gt;&lt;strong&gt;18&lt;/strong&gt;&lt;/td&gt;
-                    &lt;/tr&gt;
-                    &lt;tr&gt;
-                        &lt;td style=&quot;padding: 3px;&quot;&gt;Confidence:&lt;/td&gt;
-                        &lt;td style=&quot;padding: 3px;&quot;&gt;&lt;strong&gt;Low&lt;/strong&gt;&lt;/td&gt;
-                    &lt;/tr&gt;
-                &lt;/table&gt;
-                &lt;p style=&quot;font-size: 10px; color: #666; margin-top: 10px;&quot;&gt;
-                    Algorithm: DBSCAN + Triangulation&lt;br&gt;
-                    Generated: September 16, 2025
-                &lt;/p&gt;
-            &lt;/div&gt;
-            ]]&gt;
-            </description>
-        <styleUrl>#C-BandStyle</styleUrl>
-        <Point>
-          <coordinates>15.150790634419426,0.7957752150707309,0</coordinates>
-          <altitudeMode>clampToGround</altitudeMode>
-        </Point>
-      </Placemark>
-      <Placemark>
-        <name>Emitter 12</name>
-        <description>
-            &lt;![CDATA[
-            &lt;div style=&quot;font-family: Arial, sans-serif; width: 300px;&quot;&gt;
-                &lt;h3 style=&quot;color: #333; margin: 0 0 10px 0; border-bottom: 2px solid #ddd; padding-bottom: 5px;&quot;&gt;
-                    🎯 Triangulated Emitter 12
-                &lt;/h3&gt;
-                &lt;table style=&quot;width: 100%; font-size: 12px;&quot;&gt;
-                    &lt;tr style=&quot;background: #f5f5f5;&quot;&gt;
-                        &lt;td colspan=&quot;2&quot; style=&quot;padding: 5px; font-weight: bold;&quot;&gt;📍 Location&lt;/td&gt;
-                    &lt;/tr&gt;
-                    &lt;tr&gt;
-                        &lt;td style=&quot;padding: 3px;&quot;&gt;Latitude:&lt;/td&gt;
-                        &lt;td style=&quot;padding: 3px;&quot;&gt;&lt;strong&gt;-3.933780°&lt;/strong&gt;&lt;/td&gt;
-                    &lt;/tr&gt;
-                    &lt;tr&gt;
-                        &lt;td style=&quot;padding: 3px;&quot;&gt;Longitude:&lt;/td&gt;
-                        &lt;td style=&quot;padding: 3px;&quot;&gt;&lt;strong&gt;21.555203°&lt;/strong&gt;&lt;/td&gt;
-                    &lt;/tr&gt;
-                    &lt;tr style=&quot;background: #f5f5f5;&quot;&gt;
-                        &lt;td colspan=&quot;2&quot; style=&quot;padding: 5px; font-weight: bold;&quot;&gt;📡 Signal Parameters&lt;/td&gt;
-                    &lt;/tr&gt;
-                    &lt;tr&gt;
-                        &lt;td style=&quot;padding: 3px;&quot;&gt;Frequency:&lt;/td&gt;
-                        &lt;td style=&quot;padding: 3px;&quot;&gt;&lt;strong&gt;3149.9 ± 29.3 MHz&lt;/strong&gt;&lt;/td&gt;
-                    &lt;/tr&gt;
-                    &lt;tr&gt;
-                        &lt;td style=&quot;padding: 3px;&quot;&gt;PRI:&lt;/td&gt;
-                        &lt;td style=&quot;padding: 3px;&quot;&gt;&lt;strong&gt;2179.6 ± 31.9 μsec&lt;/strong&gt;&lt;/td&gt;
-                    &lt;/tr&gt;
-                    &lt;tr&gt;
-                        &lt;td style=&quot;padding: 3px;&quot;&gt;Pulse Width:&lt;/td&gt;
-                        &lt;td style=&quot;padding: 3px;&quot;&gt;&lt;strong&gt;15.4 ± 6.2 μsec&lt;/strong&gt;&lt;/td&gt;
-                    &lt;/tr&gt;
-                    &lt;tr style=&quot;background: #f5f5f5;&quot;&gt;
-                        &lt;td colspan=&quot;2&quot; style=&quot;padding: 5px; font-weight: bold;&quot;&gt;🏷️ Classification&lt;/td&gt;
-                    &lt;/tr&gt;
-                    &lt;tr&gt;
-                        &lt;td style=&quot;padding: 3px;&quot;&gt;Type:&lt;/td&gt;
-                        &lt;td style=&quot;padding: 3px;&quot;&gt;&lt;strong&gt;C-Band Radar&lt;/strong&gt;&lt;/td&gt;
-                    &lt;/tr&gt;
-                    &lt;tr&gt;
-                        &lt;td style=&quot;padding: 3px;&quot;&gt;Observations:&lt;/td&gt;
-                        &lt;td style=&quot;padding: 3px;&quot;&gt;&lt;strong&gt;14&lt;/strong&gt;&lt;/td&gt;
-                    &lt;/tr&gt;
-                    &lt;tr&gt;
-                        &lt;td style=&quot;padding: 3px;&quot;&gt;Confidence:&lt;/td&gt;
-                        &lt;td style=&quot;padding: 3px;&quot;&gt;&lt;strong&gt;Low&lt;/strong&gt;&lt;/td&gt;
-                    &lt;/tr&gt;
-                &lt;/table&gt;
-                &lt;p style=&quot;font-size: 10px; color: #666; margin-top: 10px;&quot;&gt;
-                    Algorithm: DBSCAN + Triangulation&lt;br&gt;
-                    Generated: September 16, 2025
-                &lt;/p&gt;
-            &lt;/div&gt;
-            ]]&gt;
-            </description>
-        <styleUrl>#C-BandStyle</styleUrl>
-        <Point>
-          <coordinates>21.55520290420283,-3.933780492110001,0</coordinates>
-          <altitudeMode>clampToGround</altitudeMode>
-        </Point>
-      </Placemark>
-      <Placemark>
-        <name>Emitter 13</name>
-        <description>
-            &lt;![CDATA[
-            &lt;div style=&quot;font-family: Arial, sans-serif; width: 300px;&quot;&gt;
-                &lt;h3 style=&quot;color: #333; margin: 0 0 10px 0; border-bottom: 2px solid #ddd; padding-bottom: 5px;&quot;&gt;
-                    🎯 Triangulated Emitter 13
-                &lt;/h3&gt;
-                &lt;table style=&quot;width: 100%; font-size: 12px;&quot;&gt;
-                    &lt;tr style=&quot;background: #f5f5f5;&quot;&gt;
-                        &lt;td colspan=&quot;2&quot; style=&quot;padding: 5px; font-weight: bold;&quot;&gt;📍 Location&lt;/td&gt;
-                    &lt;/tr&gt;
-                    &lt;tr&gt;
-                        &lt;td style=&quot;padding: 3px;&quot;&gt;Latitude:&lt;/td&gt;
-                        &lt;td style=&quot;padding: 3px;&quot;&gt;&lt;strong&gt;-0.988353°&lt;/strong&gt;&lt;/td&gt;
-                    &lt;/tr&gt;
-                    &lt;tr&gt;
-                        &lt;td style=&quot;padding: 3px;&quot;&gt;Longitude:&lt;/td&gt;
-                        &lt;td style=&quot;padding: 3px;&quot;&gt;&lt;strong&gt;21.456975°&lt;/strong&gt;&lt;/td&gt;
-                    &lt;/tr&gt;
-                    &lt;tr style=&quot;background: #f5f5f5;&quot;&gt;
-                        &lt;td colspan=&quot;2&quot; style=&quot;padding: 5px; font-weight: bold;&quot;&gt;📡 Signal Parameters&lt;/td&gt;
-                    &lt;/tr&gt;
-                    &lt;tr&gt;
-                        &lt;td style=&quot;padding: 3px;&quot;&gt;Frequency:&lt;/td&gt;
-                        &lt;td style=&quot;padding: 3px;&quot;&gt;&lt;strong&gt;3162.3 ± 22.9 MHz&lt;/strong&gt;&lt;/td&gt;
-                    &lt;/tr&gt;
-                    &lt;tr&gt;
-                        &lt;td style=&quot;padding: 3px;&quot;&gt;PRI:&lt;/td&gt;
-                        &lt;td style=&quot;padding: 3px;&quot;&gt;&lt;strong&gt;2361.6 ± 20.9 μsec&lt;/strong&gt;&lt;/td&gt;
-                    &lt;/tr&gt;
-                    &lt;tr&gt;
-                        &lt;td style=&quot;padding: 3px;&quot;&gt;Pulse Width:&lt;/td&gt;
-                        &lt;td style=&quot;padding: 3px;&quot;&gt;&lt;strong&gt;13.2 ± 6.9 μsec&lt;/strong&gt;&lt;/td&gt;
-                    &lt;/tr&gt;
-                    &lt;tr style=&quot;background: #f5f5f5;&quot;&gt;
-                        &lt;td colspan=&quot;2&quot; style=&quot;padding: 5px; font-weight: bold;&quot;&gt;🏷️ Classification&lt;/td&gt;
-                    &lt;/tr&gt;
-                    &lt;tr&gt;
-                        &lt;td style=&quot;padding: 3px;&quot;&gt;Type:&lt;/td&gt;
-                        &lt;td style=&quot;padding: 3px;&quot;&gt;&lt;strong&gt;C-Band Radar&lt;/strong&gt;&lt;/td&gt;
-                    &lt;/tr&gt;
-                    &lt;tr&gt;
-                        &lt;td style=&quot;padding: 3px;&quot;&gt;Observations:&lt;/td&gt;
-                        &lt;td style=&quot;padding: 3px;&quot;&gt;&lt;strong&gt;13&lt;/strong&gt;&lt;/td&gt;
-                    &lt;/tr&gt;
-                    &lt;tr&gt;
-                        &lt;td style=&quot;padding: 3px;&quot;&gt;Confidence:&lt;/td&gt;
-                        &lt;td style=&quot;padding: 3px;&quot;&gt;&lt;strong&gt;Low&lt;/strong&gt;&lt;/td&gt;
-                    &lt;/tr&gt;
-                &lt;/table&gt;
-                &lt;p style=&quot;font-size: 10px; color: #666; margin-top: 10px;&quot;&gt;
-                    Algorithm: DBSCAN + Triangulation&lt;br&gt;
-                    Generated: September 16, 2025
-                &lt;/p&gt;
-            &lt;/div&gt;
-            ]]&gt;
-            </description>
-        <styleUrl>#C-BandStyle</styleUrl>
-        <Point>
-          <coordinates>21.456975468045663,-0.9883528162891232,0</coordinates>
+          <coordinates>18.06413968421701,1.8478721543660228,0</coordinates>
           <altitudeMode>clampToGround</altitudeMode>
         </Point>
       </Placemark>
@@ -969,7 +713,7 @@
         <Polygon>
           <outerBoundaryIs>
             <LinearRing>
-              <coordinates>19.908685181821227,-3.816404445852399,0 19.910248566019163,-3.8165409195048223,0 19.911764447579355,-3.816946193779223,0 19.91318676720767,-3.817607954621852,0 19.91447230844193,-3.8185060947643734,0 19.915582010762247,-3.819613324673037,0 19.916482156425154,-3.8208960017273537,0 19.917145394960183,-3.822315152434094,0 19.917551574200058,-3.8238276566171585,0 19.917688352594112,-3.825387557602309,0 19.917551574200058,-3.826947458587459,0 19.917145394960183,-3.828459962770524,0 19.916482156425154,-3.829879113477264,0 19.915582010762247,-3.831161790531581,0 19.91447230844193,-3.8322690204402443,0 19.91318676720767,-3.8331671605827657,0 19.911764447579355,-3.8338289214253947,0 19.910248566019163,-3.8342341956997954,0 19.908685181821227,-3.834370669352219,0 19.90712179762329,-3.8342341956997954,0 19.9056059160631,-3.8338289214253947,0 19.904183596434784,-3.8331671605827657,0 19.902898055200524,-3.8322690204402443,0 19.901788352880207,-3.831161790531581,0 19.9008882072173,-3.829879113477264,0 19.90022496868227,-3.828459962770524,0 19.899818789442396,-3.826947458587459,0 19.89968201104834,-3.825387557602309,0 19.899818789442396,-3.8238276566171585,0 19.90022496868227,-3.822315152434094,0 19.9008882072173,-3.8208960017273537,0 19.901788352880207,-3.819613324673037,0 19.902898055200524,-3.8185060947643734,0 19.904183596434784,-3.817607954621852,0 19.9056059160631,-3.816946193779223,0 19.90712179762329,-3.8165409195048223,0 19.908685181821227,-3.816404445852399,0</coordinates>
+              <coordinates>19.92684150966453,-3.740952342812367,0 19.928404757568263,-3.7410888164647904,0 19.92992050697548,-3.741494090739191,0 19.931342702607456,-3.74215585158182,0 19.932628131769572,-3.7430539917243415,0 19.933737737347197,-3.744161221633005,0 19.934637804536347,-3.7454438986873217,0 19.93530098525093,-3.746863049394062,0 19.935707129080523,-3.7483755535771266,0 19.93584389555038,-3.749935454562277,0 19.935707129080523,-3.7514953555474273,0 19.93530098525093,-3.753007859730492,0 19.934637804536347,-3.754427010437232,0 19.933737737347197,-3.755709687491549,0 19.932628131769572,-3.7568169174002124,0 19.931342702607456,-3.757715057542734,0 19.92992050697548,-3.7583768183853627,0 19.928404757568263,-3.7587820926597635,0 19.92684150966453,-3.758918566312187,0 19.9252782617608,-3.7587820926597635,0 19.92376251235358,-3.7583768183853627,0 19.922340316721606,-3.757715057542734,0 19.92105488755949,-3.7568169174002124,0 19.919945281981864,-3.755709687491549,0 19.919045214792714,-3.754427010437232,0 19.91838203407813,-3.753007859730492,0 19.917975890248538,-3.7514953555474273,0 19.91783912377868,-3.749935454562277,0 19.917975890248538,-3.7483755535771266,0 19.91838203407813,-3.746863049394062,0 19.919045214792714,-3.7454438986873217,0 19.919945281981864,-3.744161221633005,0 19.92105488755949,-3.7430539917243415,0 19.922340316721606,-3.74215585158182,0 19.92376251235358,-3.741494090739191,0 19.9252782617608,-3.7410888164647904,0 19.92684150966453,-3.740952342812367,0</coordinates>
             </LinearRing>
           </outerBoundaryIs>
         </Polygon>
@@ -991,7 +735,7 @@
         <Polygon>
           <outerBoundaryIs>
             <LinearRing>
-              <coordinates>20.05235891491599,-1.2842468910654998,0 20.053919213335597,-1.2843833647179235,0 20.05543210287727,-1.2847886389923242,0 20.056851615157846,-1.2854503998349534,0 20.058134619014993,-1.2863485399774746,0 20.059242131025737,-1.2874557698861382,0 20.060140499998063,-1.288738446940455,0 20.060802429445342,-1.2901575976471953,0 20.06120780697627,-1.2916701018302597,0 20.061344315399705,-1.29323000281541,0 20.06120780697627,-1.2947899038005604,0 20.060802429445342,-1.2963024079836247,0 20.060140499998063,-1.297721558690365,0 20.059242131025737,-1.2990042357446818,0 20.058134619014993,-1.3001114656533455,0 20.056851615157846,-1.3010096057958667,0 20.05543210287727,-1.3016713666384958,0 20.053919213335597,-1.3020766409128965,0 20.05235891491599,-1.3022131145653202,0 20.050798616496387,-1.3020766409128965,0 20.049285726954714,-1.3016713666384958,0 20.047866214674137,-1.3010096057958667,0 20.04658321081699,-1.3001114656533455,0 20.045475698806246,-1.2990042357446818,0 20.04457732983392,-1.2977215586903652,0 20.04391540038664,-1.2963024079836247,0 20.043510022855713,-1.2947899038005604,0 20.04337351443228,-1.29323000281541,0 20.043510022855713,-1.2916701018302597,0 20.04391540038664,-1.2901575976471953,0 20.04457732983392,-1.288738446940455,0 20.045475698806246,-1.2874557698861382,0 20.04658321081699,-1.2863485399774746,0 20.047866214674137,-1.2854503998349534,0 20.049285726954714,-1.2847886389923242,0 20.050798616496387,-1.2843833647179235,0 20.05235891491599,-1.2842468910654998,0</coordinates>
+              <coordinates>19.211364914440328,-2.826571714685635,0 19.212926727660594,-2.8267081883380585,0 19.21444108597648,-2.827113462612459,0 19.215861976376857,-2.827775223455088,0 19.217146225825914,-2.8286733635976096,0 19.218254813054006,-2.829780593506273,0 19.21915405419918,-2.83106327056059,0 19.219816626274273,-2.83248242126733,0 19.220222397362065,-2.8339949254503947,0 19.220359038313386,-2.835554826435545,0 19.220222397362065,-2.8371147274206954,0 19.219816626274273,-2.83862723160376,0 19.21915405419918,-2.8400463823105,0 19.218254813054006,-2.841329059364817,0 19.217146225825914,-2.8424362892734805,0 19.215861976376857,-2.843334429416002,0 19.21444108597648,-2.843996190258631,0 19.212926727660594,-2.8444014645330316,0 19.211364914440328,-2.844537938185455,0 19.20980310122006,-2.8444014645330316,0 19.208288742904177,-2.843996190258631,0 19.206867852503798,-2.843334429416002,0 19.20558360305474,-2.8424362892734805,0 19.20447501582665,-2.841329059364817,0 19.203575774681475,-2.8400463823105,0 19.202913202606382,-2.83862723160376,0 19.20250743151859,-2.8371147274206954,0 19.20237079056727,-2.835554826435545,0 19.20250743151859,-2.8339949254503947,0 19.202913202606382,-2.83248242126733,0 19.203575774681475,-2.83106327056059,0 19.20447501582665,-2.829780593506273,0 19.20558360305474,-2.8286733635976096,0 19.206867852503798,-2.827775223455088,0 19.208288742904177,-2.827113462612459,0 19.20980310122006,-2.8267081883380585,0 19.211364914440328,-2.826571714685635,0</coordinates>
             </LinearRing>
           </outerBoundaryIs>
         </Polygon>
@@ -1013,7 +757,7 @@
         <Polygon>
           <outerBoundaryIs>
             <LinearRing>
-              <coordinates>20.127547994309925,-2.355442528558123,0 20.12910922446761,-2.3555790022105465,0 20.130623017436974,-2.3559842764849472,0 20.132043377384658,-2.356646037327576,0 20.133327147392393,-2.3575441774700976,0 20.134435320758108,-2.358651407378761,0 20.13533422619485,-2.359934084433078,0 20.13599655091579,-2.361353235139818,0 20.136402170519442,-2.3628657393228827,0 20.136538760459395,-2.364425640308033,0 20.136402170519442,-2.3659855412931834,0 20.13599655091579,-2.367498045476248,0 20.13533422619485,-2.3689171961829882,0 20.134435320758108,-2.370199873237305,0 20.133327147392393,-2.3713071031459685,0 20.132043377384658,-2.37220524328849,0 20.130623017436974,-2.372867004131119,0 20.12910922446761,-2.3732722784055196,0 20.127547994309925,-2.373408752057943,0 20.12598676415224,-2.3732722784055196,0 20.124472971182875,-2.372867004131119,0 20.12305261123519,-2.37220524328849,0 20.121768841227457,-2.3713071031459685,0 20.120660667861742,-2.370199873237305,0 20.119761762425,-2.3689171961829882,0 20.119099437704058,-2.367498045476248,0 20.118693818100407,-2.3659855412931834,0 20.118557228160455,-2.364425640308033,0 20.118693818100407,-2.3628657393228827,0 20.119099437704058,-2.361353235139818,0 20.119761762425,-2.359934084433078,0 20.120660667861742,-2.358651407378761,0 20.121768841227457,-2.3575441774700976,0 20.12305261123519,-2.356646037327576,0 20.124472971182875,-2.3559842764849472,0 20.12598676415224,-2.3555790022105465,0 20.127547994309925,-2.355442528558123,0</coordinates>
+              <coordinates>20.700998363933355,-0.32347455542348613,0 20.70255829117886,-0.3236110290759097,0 20.70407082082437,-0.3240163033503105,0 20.705489995421985,-0.3246780641929396,0 20.70677269406969,-0.3255762043354608,0 20.70787994261816,-0.3266834342441245,0 20.708778097880536,-0.3279661112984412,0 20.709439869863665,-0.32938526200518153,0 20.709845150960707,-0.330897766188246,0 20.709981626910615,-0.3324576671733963,0 20.709845150960707,-0.3340175681585466,0 20.709439869863665,-0.3355300723416111,0 20.708778097880536,-0.3369492230483514,0 20.70787994261816,-0.3382319001026681,0 20.70677269406969,-0.3393391300113318,0 20.705489995421985,-0.340237270153853,0 20.70407082082437,-0.3408990309964821,0 20.70255829117886,-0.3413043052708829,0 20.700998363933355,-0.3414407789233065,0 20.69943843668785,-0.3413043052708829,0 20.69792590704234,-0.3408990309964821,0 20.696506732444725,-0.340237270153853,0 20.695224033797018,-0.3393391300113318,0 20.69411678524855,-0.3382319001026681,0 20.693218629986173,-0.3369492230483514,0 20.692556858003044,-0.3355300723416111,0 20.692151576906003,-0.3340175681585466,0 20.692015100956095,-0.3324576671733963,0 20.692151576906003,-0.330897766188246,0 20.692556858003044,-0.32938526200518153,0 20.693218629986173,-0.3279661112984412,0 20.69411678524855,-0.3266834342441245,0 20.695224033797018,-0.3255762043354608,0 20.696506732444725,-0.3246780641929396,0 20.69792590704234,-0.3240163033503105,0 20.69943843668785,-0.3236110290759097,0 20.700998363933355,-0.32347455542348613,0</coordinates>
             </LinearRing>
           </outerBoundaryIs>
         </Polygon>
@@ -1035,7 +779,7 @@
         <Polygon>
           <outerBoundaryIs>
             <LinearRing>
-              <coordinates>20.46298774941979,-0.8404069863418198,0 20.46454782183064,-0.8405434599942433,0 20.466060492230717,-0.8409487342686441,0 20.467479798895372,-0.8416104951112733,0 20.468762616909796,-0.8425086352537945,0 20.46986996849776,-0.8436158651624581,0 20.470768207341614,-0.8448985422167749,0 20.47143004090861,-0.8463176929235152,0 20.47183535972073,-0.8478301971065797,0 20.471971848370956,-0.8493900980917299,0 20.47183535972073,-0.8509499990768802,0 20.47143004090861,-0.8524625032599447,0 20.470768207341614,-0.853881653966685,0 20.46986996849776,-0.8551643310210018,0 20.468762616909796,-0.8562715609296654,0 20.467479798895372,-0.8571697010721866,0 20.466060492230717,-0.8578314619148157,0 20.46454782183064,-0.8582367361892166,0 20.46298774941979,-0.8583732098416401,0 20.46142767700894,-0.8582367361892166,0 20.45991500660886,-0.8578314619148157,0 20.458495699944205,-0.8571697010721866,0 20.45721288192978,-0.8562715609296654,0 20.456105530341816,-0.8551643310210018,0 20.455207291497963,-0.853881653966685,0 20.454545457930966,-0.8524625032599448,0 20.45414013911885,-0.8509499990768802,0 20.45400365046862,-0.8493900980917299,0 20.45414013911885,-0.8478301971065797,0 20.454545457930966,-0.8463176929235152,0 20.455207291497963,-0.8448985422167749,0 20.456105530341816,-0.8436158651624581,0 20.45721288192978,-0.8425086352537945,0 20.458495699944205,-0.8416104951112733,0 20.45991500660886,-0.8409487342686441,0 20.46142767700894,-0.8405434599942433,0 20.46298774941979,-0.8404069863418198,0</coordinates>
+              <coordinates>20.057389821768677,-2.4474195640848113,0 20.058951157429124,-2.4475560377372347,0 20.0604650526956,-2.4479613120116355,0 20.061885508626506,-2.4486230728542644,0 20.063169365387164,-2.449521212996786,0 20.064277613639565,-2.4506284429054492,0 20.065176579821358,-2.451911119959766,0 20.065838949300012,-2.4533302706665063,0 20.06624459631409,-2.454842774849571,0 20.06638119548434,-2.4564026758347213,0 20.06624459631409,-2.4579625768198716,0 20.065838949300012,-2.459475081002936,0 20.065176579821358,-2.4608942317096765,0 20.064277613639565,-2.4621769087639933,0 20.063169365387164,-2.4632841386726567,0 20.061885508626506,-2.464182278815178,0 20.0604650526956,-2.464844039657807,0 20.058951157429124,-2.465249313932208,0 20.057389821768677,-2.4653857875846312,0 20.05582848610823,-2.465249313932208,0 20.054314590841752,-2.464844039657807,0 20.052894134910847,-2.464182278815178,0 20.05161027815019,-2.4632841386726567,0 20.05050202989779,-2.4621769087639933,0 20.049603063715995,-2.4608942317096765,0 20.04894069423734,-2.459475081002936,0 20.048535047223265,-2.4579625768198716,0 20.048398448053014,-2.4564026758347213,0 20.048535047223265,-2.454842774849571,0 20.04894069423734,-2.4533302706665063,0 20.049603063715995,-2.451911119959766,0 20.05050202989779,-2.4506284429054492,0 20.05161027815019,-2.449521212996786,0 20.052894134910847,-2.4486230728542644,0 20.054314590841752,-2.4479613120116355,0 20.05582848610823,-2.4475560377372347,0 20.057389821768677,-2.4474195640848113,0</coordinates>
             </LinearRing>
           </outerBoundaryIs>
         </Polygon>
@@ -1057,7 +801,7 @@
         <Polygon>
           <outerBoundaryIs>
             <LinearRing>
-              <coordinates>22.9011498425857,-0.6974293354184675,0 22.902709862138433,-0.697565809070891,0 22.904222481286464,-0.6979710833452919,0 22.905641739862403,-0.698632844187921,0 22.906924514412598,-0.6995309843304423,0 22.90803182848146,-0.7006382142391059,0 22.908930036891327,-0.7019208912934226,0 22.909591848034193,-0.703340042000163,0 22.909997153113363,-0.7048525461832275,0 22.910133637139104,-0.7064124471683777,0 22.909997153113363,-0.7079723481535279,0 22.909591848034193,-0.7094848523365924,0 22.908930036891327,-0.7109040030433328,0 22.90803182848146,-0.7121866800976495,0 22.906924514412598,-0.7132939100063131,0 22.905641739862403,-0.7141920501488344,0 22.904222481286464,-0.7148538109914635,0 22.902709862138433,-0.7152590852658643,0 22.9011498425857,-0.7153955589182879,0 22.899589823032965,-0.7152590852658643,0 22.898077203884935,-0.7148538109914635,0 22.896657945308995,-0.7141920501488344,0 22.8953751707588,-0.7132939100063131,0 22.89426785668994,-0.7121866800976495,0 22.89336964828007,-0.7109040030433328,0 22.892707837137205,-0.7094848523365925,0 22.892302532058036,-0.7079723481535279,0 22.892166048032294,-0.7064124471683777,0 22.892302532058036,-0.7048525461832275,0 22.892707837137205,-0.703340042000163,0 22.89336964828007,-0.7019208912934226,0 22.89426785668994,-0.7006382142391059,0 22.8953751707588,-0.6995309843304423,0 22.896657945308995,-0.698632844187921,0 22.898077203884935,-0.6979710833452919,0 22.899589823032965,-0.697565809070891,0 22.9011498425857,-0.6974293354184675,0</coordinates>
+              <coordinates>19.999797028964235,-2.6143034759035015,0 20.0013585663617,-2.614439949555925,0 20.002872657235518,-2.6148452238303257,0 20.00429329670066,-2.6155069846729546,0 20.005577319345846,-2.616405124815476,0 20.00668571079276,-2.6175123547241395,0 20.007584793128153,-2.6187950317784563,0 20.008247248190223,-2.6202141824851966,0 20.00865294761713,-2.621726686668261,0 20.00878956443708,-2.6232865876534115,0 20.00865294761713,-2.624846488638562,0 20.008247248190223,-2.6263589928216264,0 20.007584793128153,-2.6277781435283667,0 20.00668571079276,-2.6290608205826835,0 20.005577319345846,-2.630168050491347,0 20.00429329670066,-2.6310661906338684,0 20.002872657235518,-2.6317279514764973,0 20.0013585663617,-2.632133225750898,0 19.999797028964235,-2.6322696994033215,0 19.99823549156677,-2.632133225750898,0 19.99672140069295,-2.6317279514764973,0 19.99530076122781,-2.6310661906338684,0 19.994016738582623,-2.630168050491347,0 19.99290834713571,-2.6290608205826835,0 19.992009264800316,-2.6277781435283667,0 19.991346809738246,-2.6263589928216264,0 19.99094111031134,-2.624846488638562,0 19.99080449349139,-2.6232865876534115,0 19.99094111031134,-2.621726686668261,0 19.991346809738246,-2.6202141824851966,0 19.992009264800316,-2.6187950317784563,0 19.99290834713571,-2.6175123547241395,0 19.994016738582623,-2.616405124815476,0 19.99530076122781,-2.6155069846729546,0 19.99672140069295,-2.6148452238303257,0 19.99823549156677,-2.614439949555925,0 19.999797028964235,-2.6143034759035015,0</coordinates>
             </LinearRing>
           </outerBoundaryIs>
         </Polygon>
@@ -1079,7 +823,7 @@
         <Polygon>
           <outerBoundaryIs>
             <LinearRing>
-              <coordinates>20.404373444339637,0.4147460213581684,0 20.405933384442687,0.4146095477057448,0 20.407445926555074,0.41420427343134403,0 20.408865112850098,0.41354251258871494,0 20.410147822070325,0.41264437244619373,0 20.411255079745178,0.41153714253753004,0 20.41215324241051,0.4102544654832133,0 20.41281501984823,0.408835314776473,0 20.413220304285762,0.4073228105934085,0 20.41335678136056,0.4057629096082582,0 20.413220304285762,0.40420300862310793,0 20.41281501984823,0.40269050444004345,0 20.41215324241051,0.40127135373330314,0 20.411255079745178,0.3999886766789864,0 20.410147822070325,0.3988814467703227,0 20.408865112850098,0.3979833066278015,0 20.407445926555074,0.3973215457851724,0 20.405933384442687,0.39691627151077163,0 20.404373444339637,0.39677979785834805,0 20.402813504236587,0.39691627151077163,0 20.4013009621242,0.3973215457851724,0 20.399881775829176,0.3979833066278015,0 20.39859906660895,0.3988814467703227,0 20.397491808934095,0.3999886766789864,0 20.396593646268762,0.40127135373330314,0 20.395931868831042,0.40269050444004345,0 20.39552658439351,0.40420300862310793,0 20.395390107318715,0.4057629096082582,0 20.39552658439351,0.4073228105934085,0 20.395931868831042,0.408835314776473,0 20.396593646268762,0.4102544654832133,0 20.397491808934095,0.41153714253753004,0 20.39859906660895,0.41264437244619373,0 20.399881775829176,0.41354251258871494,0 20.4013009621242,0.41420427343134403,0 20.402813504236587,0.4146095477057448,0 20.404373444339637,0.4147460213581684,0</coordinates>
+              <coordinates>20.07957885050497,-3.009663035498056,0 20.081140918938434,-3.0097995091504792,0 20.08265552471299,-3.01020478342488,0 20.084076647298613,-3.010866544267509,0 20.08536110660465,-3.0117646844100303,0 20.086469874985067,-3.0128719143186937,0 20.08736926307368,-3.0141545913730106,0 20.08803194341853,-3.015573742079751,0 20.088437780812676,-3.0170862462628154,0 20.088574444092256,-3.0186461472479658,0 20.088437780812676,-3.020206048233116,0 20.08803194341853,-3.0217185524161807,0 20.08736926307368,-3.023137703122921,0 20.086469874985067,-3.024420380177238,0 20.08536110660465,-3.025527610085901,0 20.084076647298613,-3.0264257502284226,0 20.08265552471299,-3.0270875110710516,0 20.081140918938434,-3.0274927853454523,0 20.07957885050497,-3.0276292589978757,0 20.078016782071504,-3.0274927853454523,0 20.076502176296948,-3.0270875110710516,0 20.075081053711326,-3.0264257502284226,0 20.073796594405287,-3.025527610085901,0 20.072687826024872,-3.024420380177238,0 20.07178843793626,-3.023137703122921,0 20.071125757591407,-3.0217185524161807,0 20.070719920197263,-3.020206048233116,0 20.070583256917683,-3.0186461472479658,0 20.070719920197263,-3.0170862462628154,0 20.071125757591407,-3.015573742079751,0 20.07178843793626,-3.0141545913730106,0 20.072687826024872,-3.0128719143186937,0 20.073796594405287,-3.0117646844100303,0 20.075081053711326,-3.010866544267509,0 20.076502176296948,-3.01020478342488,0 20.078016782071504,-3.0097995091504792,0 20.07957885050497,-3.009663035498056,0</coordinates>
             </LinearRing>
           </outerBoundaryIs>
         </Polygon>
@@ -1101,7 +845,7 @@
         <Polygon>
           <outerBoundaryIs>
             <LinearRing>
-              <coordinates>20.956144899757184,-1.0641058908135606,0 20.957705074367944,-1.0642423644659842,0 20.95921784386264,-1.064647638740385,0 20.960637243505676,-1.065309399583014,0 20.96192014555715,-1.0662075397255353,0 20.96302756968741,-1.067314769634199,0 20.963925867374634,-1.0685974466885158,0 20.964587744298168,-1.070016597395256,0 20.964993089662606,-1.0715291015783204,0 20.965129587254168,-1.0730890025634707,0 20.964993089662606,-1.074648903548621,0 20.964587744298168,-1.0761614077316854,0 20.963925867374634,-1.0775805584384257,0 20.96302756968741,-1.0788632354927425,0 20.96192014555715,-1.0799704654014062,0 20.960637243505676,-1.0808686055439274,0 20.95921784386264,-1.0815303663865565,0 20.957705074367944,-1.0819356406609573,0 20.956144899757184,-1.082072114313381,0 20.954584725146425,-1.0819356406609573,0 20.95307195565173,-1.0815303663865565,0 20.951652556008693,-1.0808686055439274,0 20.950369653957218,-1.0799704654014062,0 20.94926222982696,-1.0788632354927425,0 20.948363932139735,-1.077580558438426,0 20.9477020552162,-1.0761614077316854,0 20.947296709851763,-1.074648903548621,0 20.9471602122602,-1.0730890025634707,0 20.947296709851763,-1.0715291015783204,0 20.9477020552162,-1.070016597395256,0 20.948363932139735,-1.0685974466885158,0 20.94926222982696,-1.067314769634199,0 20.950369653957218,-1.0662075397255353,0 20.951652556008693,-1.065309399583014,0 20.95307195565173,-1.064647638740385,0 20.954584725146425,-1.0642423644659842,0 20.956144899757184,-1.0641058908135606,0</coordinates>
+              <coordinates>19.92916166391897,-1.3445909205612017,0 19.930722000302495,-1.3447273942136253,0 19.932234926654576,-1.345132668488026,0 19.93365447347358,-1.3457944293306552,0 19.93493750854774,-1.3466925694731764,0 19.936045047505573,-1.34779979938184,0 19.936943438336286,-1.3490824764361569,0 19.9376053838891,-1.3505016271428971,0 19.938010771283345,-1.3520141313259615,0 19.93814728302819,-1.3535740323111118,0 19.938010771283345,-1.3551339332962622,0 19.9376053838891,-1.3566464374793266,0 19.936943438336286,-1.3580655881860668,0 19.936045047505573,-1.3593482652403837,0 19.93493750854774,-1.3604554951490473,0 19.93365447347358,-1.3613536352915685,0 19.932234926654576,-1.3620153961341976,0 19.930722000302495,-1.3624206704085984,0 19.92916166391897,-1.362557144061022,0 19.92760132753544,-1.3624206704085984,0 19.92608840118336,-1.3620153961341976,0 19.924668854364356,-1.3613536352915685,0 19.923385819290196,-1.3604554951490473,0 19.922278280332364,-1.3593482652403837,0 19.92137988950165,-1.3580655881860668,0 19.920717943948837,-1.3566464374793266,0 19.92031255655459,-1.3551339332962622,0 19.920176044809747,-1.3535740323111118,0 19.92031255655459,-1.3520141313259615,0 19.920717943948837,-1.3505016271428971,0 19.92137988950165,-1.3490824764361569,0 19.922278280332364,-1.34779979938184,0 19.923385819290196,-1.3466925694731764,0 19.924668854364356,-1.3457944293306552,0 19.92608840118336,-1.345132668488026,0 19.92760132753544,-1.3447273942136253,0 19.92916166391897,-1.3445909205612017,0</coordinates>
             </LinearRing>
           </outerBoundaryIs>
         </Polygon>
@@ -1123,7 +867,7 @@
         <Polygon>
           <outerBoundaryIs>
             <LinearRing>
-              <coordinates>21.182773793796745,-1.5651062182711442,0 21.184334283648766,-1.5652426919235678,0 21.18584735880628,-1.5656479661979685,0 21.18726704524628,-1.5663097270405977,0 21.188550206514677,-1.5672078671831189,0 21.18965785440565,-1.5683150970917825,0 21.19055633359852,-1.5695977741460994,0 21.19121834425767,-1.5710169248528396,0 21.191623771524213,-1.572529429035904,0 21.19176029669581,-1.5740893300210543,0 21.191623771524213,-1.5756492310062047,0 21.19121834425767,-1.577161735189269,0 21.19055633359852,-1.5785808858960093,0 21.18965785440565,-1.5798635629503262,0 21.188550206514677,-1.5809707928589898,0 21.18726704524628,-1.581868933001511,0 21.18584735880628,-1.5825306938441401,0 21.184334283648766,-1.5829359681185409,0 21.182773793796745,-1.5830724417709645,0 21.181213303944723,-1.5829359681185409,0 21.17970022878721,-1.5825306938441401,0 21.17828054234721,-1.581868933001511,0 21.176997381078813,-1.5809707928589898,0 21.17588973318784,-1.5798635629503262,0 21.17499125399497,-1.5785808858960095,0 21.17432924333582,-1.577161735189269,0 21.173923816069276,-1.5756492310062047,0 21.17378729089768,-1.5740893300210543,0 21.173923816069276,-1.572529429035904,0 21.17432924333582,-1.5710169248528396,0 21.17499125399497,-1.5695977741460994,0 21.17588973318784,-1.5683150970917825,0 21.176997381078813,-1.5672078671831189,0 21.17828054234721,-1.5663097270405977,0 21.17970022878721,-1.5656479661979685,0 21.181213303944723,-1.5652426919235678,0 21.182773793796745,-1.5651062182711442,0</coordinates>
+              <coordinates>19.12365151746758,-2.0894719633729686,0 19.125212465253227,-2.089608437025392,0 19.126725984430287,-2.0900137112997927,0 19.12814608748444,-2.0906754721424217,0 19.12942962530299,-2.091573612284943,0 19.130537598238828,-2.0926808421936065,0 19.131436341094957,-2.0939635192479233,0 19.132098546024476,-2.0953826699546636,0 19.132504092265698,-2.096895174137728,0 19.132640657501298,-2.0984550751228785,0 19.132504092265698,-2.100014976108029,0 19.132098546024476,-2.1015274802910935,0 19.131436341094957,-2.1029466309978337,0 19.130537598238828,-2.1042293080521506,0 19.12942962530299,-2.105336537960814,0 19.12814608748444,-2.1062346781033354,0 19.126725984430287,-2.1068964389459643,0 19.125212465253227,-2.107301713220365,0 19.12365151746758,-2.1074381868727885,0 19.12209056968193,-2.107301713220365,0 19.12057705050487,-2.1068964389459643,0 19.11915694745072,-2.1062346781033354,0 19.117873409632168,-2.105336537960814,0 19.11676543669633,-2.1042293080521506,0 19.1158666938402,-2.1029466309978337,0 19.11520448891068,-2.1015274802910935,0 19.11479894266946,-2.100014976108029,0 19.11466237743386,-2.0984550751228785,0 19.11479894266946,-2.096895174137728,0 19.11520448891068,-2.0953826699546636,0 19.1158666938402,-2.0939635192479233,0 19.11676543669633,-2.0926808421936065,0 19.117873409632168,-2.091573612284943,0 19.11915694745072,-2.0906754721424217,0 19.12057705050487,-2.0900137112997927,0 19.12209056968193,-2.089608437025392,0 19.12365151746758,-2.0894719633729686,0</coordinates>
             </LinearRing>
           </outerBoundaryIs>
         </Polygon>
@@ -1145,7 +889,7 @@
         <Polygon>
           <outerBoundaryIs>
             <LinearRing>
-              <coordinates>16.954695896290737,-1.5586301109171956,0 16.956256381305792,-1.5587665845696193,0 16.95776945177331,-1.55917185884402,0 16.959189133812785,-1.5598336196866491,0 16.960472291103837,-1.5607317598291703,0 16.961579935561492,-1.561838989737834,0 16.962478411969396,-1.5631216667921508,0 16.96314042057655,-1.564540817498891,0 16.963545846586413,-1.5660533216819554,0 16.963682371334833,-1.5676132226671058,0 16.963545846586413,-1.5691731236522561,0 16.96314042057655,-1.5706856278353205,0 16.962478411969396,-1.5721047785420608,0 16.961579935561492,-1.5733874555963776,0 16.960472291103837,-1.5744946855050412,0 16.959189133812785,-1.5753928256475624,0 16.95776945177331,-1.5760545864901916,0 16.956256381305792,-1.5764598607645923,0 16.954695896290737,-1.576596334417016,0 16.95313541127568,-1.5764598607645923,0 16.951622340808164,-1.5760545864901916,0 16.95020265876869,-1.5753928256475624,0 16.948919501477636,-1.5744946855050412,0 16.947811857019982,-1.5733874555963776,0 16.946913380612077,-1.572104778542061,0 16.946251372004923,-1.5706856278353205,0 16.94584594599506,-1.5691731236522561,0 16.94570942124664,-1.5676132226671058,0 16.94584594599506,-1.5660533216819554,0 16.946251372004923,-1.564540817498891,0 16.946913380612077,-1.5631216667921508,0 16.947811857019982,-1.561838989737834,0 16.948919501477636,-1.5607317598291703,0 16.95020265876869,-1.5598336196866491,0 16.951622340808164,-1.55917185884402,0 16.95313541127568,-1.5587665845696193,0 16.954695896290737,-1.5586301109171956,0</coordinates>
+              <coordinates>20.255699437161823,-0.03314382459172213,0 20.257259338568613,-0.033280298244145703,0 20.258771843160506,-0.03368557251854653,0 20.26019099425084,-0.03434733336117561,0 20.261473671651864,-0.03524547350369682,0 20.262580901859813,-0.03635270341236048,0 20.2634790422451,-0.03763538046667722,0 20.264140803266603,-0.03905453117341753,0 20.264546077650547,-0.04056703535648201,0 20.26468255133986,-0.0421269363416323,0 20.264546077650547,-0.04368683732678259,0 20.264140803266603,-0.04519934150984708,0 20.2634790422451,-0.046618492216587384,0 20.262580901859813,-0.047901169270904126,0 20.261473671651864,-0.049008399179567785,0 20.26019099425084,-0.049906539322088994,0 20.258771843160506,-0.050568300164718076,0 20.257259338568613,-0.0509735744391189,0 20.255699437161823,-0.05111004809154247,0 20.254139535755034,-0.0509735744391189,0 20.25262703116314,-0.050568300164718076,0 20.251207880072805,-0.049906539322088994,0 20.249925202671783,-0.049008399179567785,0 20.248817972463833,-0.047901169270904126,0 20.247919832078548,-0.04661849221658739,0 20.247258071057043,-0.045199341509847085,0 20.2468527966731,-0.04368683732678259,0 20.246716322983787,-0.0421269363416323,0 20.2468527966731,-0.04056703535648201,0 20.247258071057043,-0.039054531173417534,0 20.247919832078548,-0.03763538046667722,0 20.248817972463833,-0.03635270341236048,0 20.249925202671783,-0.03524547350369682,0 20.251207880072805,-0.03434733336117562,0 20.25262703116314,-0.03368557251854653,0 20.254139535755034,-0.033280298244145703,0 20.255699437161823,-0.03314382459172213,0</coordinates>
             </LinearRing>
           </outerBoundaryIs>
         </Polygon>
@@ -1167,95 +911,7 @@
         <Polygon>
           <outerBoundaryIs>
             <LinearRing>
-              <coordinates>19.931882056130235,-1.461525386165077,0 19.93344247101236,-1.4616618598175006,0 19.9349554734779,-1.4620671340919014,0 19.936375091712556,-1.4627288949345305,0 19.937658191334627,-1.4636270350770517,0 19.938765786011377,-1.4647342649857154,0 19.939664222039028,-1.4660169420400322,0 19.9403262008935,-1.4674360927467724,0 19.94073160868229,-1.4689485969298368,0 19.940868127294873,-1.4705084979149872,0 19.94073160868229,-1.4720683989001375,0 19.9403262008935,-1.4735809030832019,0 19.939664222039028,-1.4750000537899421,0 19.938765786011377,-1.476282730844259,0 19.937658191334627,-1.4773899607529226,0 19.936375091712556,-1.4782881008954438,0 19.9349554734779,-1.478949861738073,0 19.93344247101236,-1.4793551360124737,0 19.931882056130235,-1.4794916096648973,0 19.93032164124811,-1.4793551360124737,0 19.92880863878257,-1.478949861738073,0 19.927389020547913,-1.4782881008954438,0 19.926105920925842,-1.4773899607529226,0 19.924998326249092,-1.476282730844259,0 19.92409989022144,-1.4750000537899424,0 19.923437911366968,-1.4735809030832019,0 19.923032503578177,-1.4720683989001375,0 19.922895984965596,-1.4705084979149872,0 19.923032503578177,-1.4689485969298368,0 19.923437911366968,-1.4674360927467724,0 19.92409989022144,-1.4660169420400322,0 19.924998326249092,-1.4647342649857154,0 19.926105920925842,-1.4636270350770517,0 19.927389020547913,-1.4627288949345305,0 19.92880863878257,-1.4620671340919014,0 19.93032164124811,-1.4616618598175006,0 19.931882056130235,-1.461525386165077,0</coordinates>
-            </LinearRing>
-          </outerBoundaryIs>
-        </Polygon>
-        <Style>
-          <PolyStyle>
-            <color>4d0000ff</color>
-            <fill>1</fill>
-            <outline>1</outline>
-          </PolyStyle>
-          <LineStyle>
-            <color>ff0000ff</color>
-            <width>2</width>
-          </LineStyle>
-        </Style>
-      </Placemark>
-      <Placemark>
-        <name>Emitter 10 - Uncertainty Zone</name>
-        <description>1km uncertainty radius around Emitter 10</description>
-        <Polygon>
-          <outerBoundaryIs>
-            <LinearRing>
-              <coordinates>19.43939379514844,0.32885788364873586,0 19.440953720443726,0.3287214099963123,0 19.442466248198276,0.3283161357219115,0 19.443885421021644,0.3276543748792824,0 19.445168118065723,0.3267562347367612,0 19.446275365229912,0.3256490048280975,0 19.447173519369418,0.32436632777378077,0 19.447835290525198,0.32294717706704046,0 19.44824057111556,0.321434672883976,0 19.448377046894844,0.3198747718988257,0 19.44824057111556,0.3183148709136754,0 19.447835290525198,0.3168023667306109,0 19.447173519369418,0.3153832160238706,0 19.446275365229912,0.31410053896955387,0 19.445168118065723,0.3129933090608902,0 19.443885421021644,0.31209516891836897,0 19.442466248198276,0.31143340807573994,0 19.440953720443726,0.3110281338013391,0 19.43939379514844,0.3108916601489155,0 19.437833869853154,0.3110281338013391,0 19.436321342098605,0.3114334080757399,0 19.434902169275237,0.31209516891836897,0 19.433619472231157,0.3129933090608902,0 19.43251222506697,0.31410053896955387,0 19.431614070927463,0.3153832160238706,0 19.430952299771683,0.3168023667306109,0 19.430547019181322,0.3183148709136754,0 19.430410543402036,0.3198747718988257,0 19.430547019181322,0.321434672883976,0 19.430952299771683,0.32294717706704046,0 19.431614070927463,0.32436632777378077,0 19.43251222506697,0.3256490048280975,0 19.433619472231157,0.3267562347367612,0 19.434902169275237,0.3276543748792824,0 19.436321342098605,0.3283161357219115,0 19.437833869853154,0.3287214099963123,0 19.43939379514844,0.32885788364873586,0</coordinates>
-            </LinearRing>
-          </outerBoundaryIs>
-        </Polygon>
-        <Style>
-          <PolyStyle>
-            <color>4d0000ff</color>
-            <fill>1</fill>
-            <outline>1</outline>
-          </PolyStyle>
-          <LineStyle>
-            <color>ff0000ff</color>
-            <width>2</width>
-          </LineStyle>
-        </Style>
-      </Placemark>
-      <Placemark>
-        <name>Emitter 11 - Uncertainty Zone</name>
-        <description>1km uncertainty radius around Emitter 11</description>
-        <Polygon>
-          <outerBoundaryIs>
-            <LinearRing>
-              <coordinates>15.150790634419426,0.8047583268206411,0 15.152350685870273,0.8046218531682175,0 15.153863335947207,0.8042165788938167,0 15.155282623543084,0.8035548180511876,0 15.156565424322494,0.8026566779086663,0 15.157672761032885,0.8015494480000027,0 15.158570987808648,0.800266770945686,0 15.159232812483731,0.7988476202389456,0 15.159638125850277,0.7973351160558811,0 15.159774612666743,0.7957752150707309,0 15.159638125850277,0.7942153140855807,0 15.159232812483731,0.7927028099025162,0 15.158570987808648,0.7912836591957758,0 15.157672761032885,0.7900009821414591,0 15.156565424322494,0.7888937522327955,0 15.155282623543084,0.7879956120902742,0 15.153863335947207,0.7873338512476451,0 15.152350685870273,0.7869285769732443,0 15.150790634419426,0.7867921033208207,0 15.14923058296858,0.7869285769732443,0 15.147717932891645,0.7873338512476451,0 15.146298645295769,0.7879956120902742,0 15.145015844516358,0.7888937522327955,0 15.143908507805968,0.7900009821414591,0 15.143010281030204,0.7912836591957758,0 15.142348456355121,0.7927028099025161,0 15.141943142988575,0.7942153140855807,0 15.14180665617211,0.7957752150707309,0 15.141943142988575,0.7973351160558811,0 15.142348456355121,0.7988476202389456,0 15.143010281030204,0.800266770945686,0 15.143908507805968,0.8015494480000027,0 15.145015844516358,0.8026566779086663,0 15.146298645295769,0.8035548180511876,0 15.147717932891645,0.8042165788938167,0 15.14923058296858,0.8046218531682175,0 15.150790634419426,0.8047583268206411,0</coordinates>
-            </LinearRing>
-          </outerBoundaryIs>
-        </Polygon>
-        <Style>
-          <PolyStyle>
-            <color>4d0000ff</color>
-            <fill>1</fill>
-            <outline>1</outline>
-          </PolyStyle>
-          <LineStyle>
-            <color>ff0000ff</color>
-            <width>2</width>
-          </LineStyle>
-        </Style>
-      </Placemark>
-      <Placemark>
-        <name>Emitter 12 - Uncertainty Zone</name>
-        <description>1km uncertainty radius around Emitter 12</description>
-        <Polygon>
-          <outerBoundaryIs>
-            <LinearRing>
-              <coordinates>21.55520290420283,-3.924797380360091,0 21.556766488986025,-3.9249338540125143,0 21.558282565036794,-3.925339128286915,0 21.55970506715151,-3.926000889129544,0 21.56099077332323,-3.9268990292720654,0 21.56210061802053,-3.9280062591807288,0 21.563000879173895,-3.9292889362350456,0 21.563664202803725,-3.930708086941786,0 21.564070434157195,-3.9322205911248505,0 21.564207230100184,-3.933780492110001,0 21.564070434157195,-3.935340393095151,0 21.563664202803725,-3.9368528972782157,0 21.563000879173895,-3.938272047984956,0 21.56210061802053,-3.939554725039273,0 21.56099077332323,-3.9406619549479363,0 21.55970506715151,-3.9415600950904577,0 21.558282565036794,-3.9422218559330866,0 21.556766488986025,-3.9426271302074873,0 21.55520290420283,-3.9427636038599108,0 21.553639319419634,-3.9426271302074873,0 21.552123243368865,-3.9422218559330866,0 21.55070074125415,-3.9415600950904577,0 21.54941503508243,-3.9406619549479363,0 21.54830519038513,-3.939554725039273,0 21.547404929231764,-3.938272047984956,0 21.546741605601934,-3.9368528972782157,0 21.546335374248464,-3.935340393095151,0 21.546198578305475,-3.933780492110001,0 21.546335374248464,-3.9322205911248505,0 21.546741605601934,-3.930708086941786,0 21.547404929231764,-3.9292889362350456,0 21.54830519038513,-3.9280062591807288,0 21.54941503508243,-3.9268990292720654,0 21.55070074125415,-3.926000889129544,0 21.552123243368865,-3.925339128286915,0 21.553639319419634,-3.9249338540125143,0 21.55520290420283,-3.924797380360091,0</coordinates>
-            </LinearRing>
-          </outerBoundaryIs>
-        </Polygon>
-        <Style>
-          <PolyStyle>
-            <color>4d0000ff</color>
-            <fill>1</fill>
-            <outline>1</outline>
-          </PolyStyle>
-          <LineStyle>
-            <color>ff0000ff</color>
-            <width>2</width>
-          </LineStyle>
-        </Style>
-      </Placemark>
-      <Placemark>
-        <name>Emitter 13 - Uncertainty Zone</name>
-        <description>1km uncertainty radius around Emitter 13</description>
-        <Polygon>
-          <outerBoundaryIs>
-            <LinearRing>
-              <coordinates>21.456975468045663,-0.979369704539213,0 21.4585356011439,-0.9795061781916365,0 21.460048330387416,-0.9799114524660374,0 21.461467692263618,-0.9805732133086665,0 21.462750560180133,-0.9814713534511877,0 21.463857954844478,-0.9825785833598514,0 21.46475622863015,-0.9838612604141681,0 21.46541808794272,-0.9852804111209084,0 21.465823422521883,-0.986792915303973,0 21.465959916481573,-0.9883528162891232,0 21.465823422521883,-0.9899127172742734,0 21.46541808794272,-0.9914252214573379,0 21.46475622863015,-0.9928443721640783,0 21.463857954844478,-0.994127049218395,0 21.462750560180133,-0.9952342791270586,0 21.461467692263618,-0.9961324192695798,0 21.460048330387416,-0.996794180112209,0 21.4585356011439,-0.9971994543866098,0 21.456975468045663,-0.9973359280390334,0 21.455415334947425,-0.9971994543866098,0 21.45390260570391,-0.996794180112209,0 21.452483243827707,-0.9961324192695798,0 21.451200375911192,-0.9952342791270586,0 21.450092981246847,-0.994127049218395,0 21.449194707461174,-0.9928443721640783,0 21.448532848148606,-0.991425221457338,0 21.448127513569442,-0.9899127172742734,0 21.447991019609752,-0.9883528162891232,0 21.448127513569442,-0.986792915303973,0 21.448532848148606,-0.9852804111209085,0 21.449194707461174,-0.9838612604141681,0 21.450092981246847,-0.9825785833598514,0 21.451200375911192,-0.9814713534511877,0 21.452483243827707,-0.9805732133086665,0 21.45390260570391,-0.9799114524660374,0 21.455415334947425,-0.9795061781916365,0 21.456975468045663,-0.979369704539213,0</coordinates>
+              <coordinates>18.06413968421701,1.856855266115933,0 18.065700396824283,1.8567187924635093,0 18.067213687968742,1.8563135181891086,0 18.068633577064723,1.8556517573464795,0 18.06991692150055,1.8547536172039583,0 18.071024727504938,1.8536463872952946,0 18.07192333495302,1.8523637102409778,0 18.072585440112206,1.8509445595342375,0 18.072990925252277,1.8494320553511732,0 18.073127469912436,1.8478721543660228,0 18.072990925252277,1.8463122533808725,0 18.072585440112206,1.844799749197808,0 18.07192333495302,1.8433805984910678,0 18.071024727504938,1.842097921436751,0 18.06991692150055,1.8409906915280874,0 18.068633577064723,1.8400925513855662,0 18.067213687968742,1.839430790542937,0 18.065700396824283,1.8390255162685363,0 18.06413968421701,1.8388890426161126,0 18.06257897160974,1.8390255162685363,0 18.06106568046528,1.839430790542937,0 18.0596457913693,1.8400925513855662,0 18.058362446933472,1.8409906915280874,0 18.057254640929084,1.842097921436751,0 18.056356033481002,1.8433805984910676,0 18.055693928321816,1.844799749197808,0 18.055288443181745,1.8463122533808725,0 18.055151898521586,1.8478721543660228,0 18.055288443181745,1.8494320553511732,0 18.055693928321816,1.8509445595342375,0 18.056356033481002,1.8523637102409778,0 18.057254640929084,1.8536463872952946,0 18.058362446933472,1.8547536172039583,0 18.0596457913693,1.8556517573464795,0 18.06106568046528,1.8563135181891086,0 18.06257897160974,1.8567187924635093,0 18.06413968421701,1.856855266115933,0</coordinates>
             </LinearRing>
           </outerBoundaryIs>
         </Polygon>
@@ -1278,7 +934,61 @@
         <name>Aircraft Obs - E0</name>
         <description>
                 Aircraft Observation for Emitter 0
-                Bearing: -105.2°
+                Bearing: -93.9°
+                Frequency: 1070.0 MHz
+                Quality: 8
+                </description>
+        <Style>
+          <IconStyle>
+            <color>ff00ffff</color>
+            <scale>0.5</scale>
+          </IconStyle>
+        </Style>
+        <Point>
+          <coordinates>20,-3.1492,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Aircraft Obs - E0</name>
+        <description>
+                Aircraft Observation for Emitter 0
+                Bearing: -106.5°
+                Frequency: 1087.0 MHz
+                Quality: 4
+                </description>
+        <Style>
+          <IconStyle>
+            <color>ff00ffff</color>
+            <scale>0.5</scale>
+          </IconStyle>
+        </Style>
+        <Point>
+          <coordinates>20,-3.03,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Aircraft Obs - E0</name>
+        <description>
+                Aircraft Observation for Emitter 0
+                Bearing: -59.7°
+                Frequency: 1027.0 MHz
+                Quality: 7
+                </description>
+        <Style>
+          <IconStyle>
+            <color>ff00ffff</color>
+            <scale>0.5</scale>
+          </IconStyle>
+        </Style>
+        <Point>
+          <coordinates>20,-4.4102,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Aircraft Obs - E0</name>
+        <description>
+                Aircraft Observation for Emitter 0
+                Bearing: -99.3°
                 Frequency: 1048.0 MHz
                 Quality: 3
                 </description>
@@ -1289,51 +999,123 @@
           </IconStyle>
         </Style>
         <Point>
-          <coordinates>20,-3.0853,0</coordinates>
+          <coordinates>20,-3.3342,0</coordinates>
         </Point>
       </Placemark>
       <Placemark>
         <name>Aircraft Obs - E0</name>
         <description>
                 Aircraft Observation for Emitter 0
-                Bearing: -114.1°
-                Frequency: 1081.0 MHz
-                Quality: 4
-                </description>
-        <Style>
-          <IconStyle>
-            <color>ff00ffff</color>
-            <scale>0.5</scale>
-          </IconStyle>
-        </Style>
-        <Point>
-          <coordinates>20,-3.3753,0</coordinates>
-        </Point>
-      </Placemark>
-      <Placemark>
-        <name>Aircraft Obs - E0</name>
-        <description>
-                Aircraft Observation for Emitter 0
-                Bearing: -81.6°
-                Frequency: 1061.0 MHz
-                Quality: 7
-                </description>
-        <Style>
-          <IconStyle>
-            <color>ff00ffff</color>
-            <scale>0.5</scale>
-          </IconStyle>
-        </Style>
-        <Point>
-          <coordinates>20,-3.3182,0</coordinates>
-        </Point>
-      </Placemark>
-      <Placemark>
-        <name>Aircraft Obs - E0</name>
-        <description>
-                Aircraft Observation for Emitter 0
-                Bearing: -48.6°
+                Bearing: -70.0°
                 Frequency: 1027.0 MHz
+                Quality: 5
+                </description>
+        <Style>
+          <IconStyle>
+            <color>ff00ffff</color>
+            <scale>0.5</scale>
+          </IconStyle>
+        </Style>
+        <Point>
+          <coordinates>20,-4.3951,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Aircraft Obs - E0</name>
+        <description>
+                Aircraft Observation for Emitter 0
+                Bearing: -67.5°
+                Frequency: 1048.0 MHz
+                Quality: 10
+                </description>
+        <Style>
+          <IconStyle>
+            <color>ff00ffff</color>
+            <scale>0.5</scale>
+          </IconStyle>
+        </Style>
+        <Point>
+          <coordinates>20,-3.0745,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Aircraft Obs - E0</name>
+        <description>
+                Aircraft Observation for Emitter 0
+                Bearing: -91.5°
+                Frequency: 1070.0 MHz
+                Quality: 9
+                </description>
+        <Style>
+          <IconStyle>
+            <color>ff00ffff</color>
+            <scale>0.5</scale>
+          </IconStyle>
+        </Style>
+        <Point>
+          <coordinates>20,-4.0108,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Aircraft Obs - E0</name>
+        <description>
+                Aircraft Observation for Emitter 0
+                Bearing: -99.8°
+                Frequency: 1087.0 MHz
+                Quality: 5
+                </description>
+        <Style>
+          <IconStyle>
+            <color>ff00ffff</color>
+            <scale>0.5</scale>
+          </IconStyle>
+        </Style>
+        <Point>
+          <coordinates>20,-3.1595,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Aircraft Obs - E0</name>
+        <description>
+                Aircraft Observation for Emitter 0
+                Bearing: -101.4°
+                Frequency: 1032.0 MHz
+                Quality: 3
+                </description>
+        <Style>
+          <IconStyle>
+            <color>ff00ffff</color>
+            <scale>0.5</scale>
+          </IconStyle>
+        </Style>
+        <Point>
+          <coordinates>20,-3.3078,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Aircraft Obs - E0</name>
+        <description>
+                Aircraft Observation for Emitter 0
+                Bearing: -92.9°
+                Frequency: 1087.0 MHz
+                Quality: 9
+                </description>
+        <Style>
+          <IconStyle>
+            <color>ff00ffff</color>
+            <scale>0.5</scale>
+          </IconStyle>
+        </Style>
+        <Point>
+          <coordinates>20,-3.2423,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Aircraft Obs - E1</name>
+        <description>
+                Aircraft Observation for Emitter 1
+                Bearing: -53.9°
+                Frequency: 1032.0 MHz
                 Quality: 8
                 </description>
         <Style>
@@ -1343,16 +1125,16 @@
           </IconStyle>
         </Style>
         <Point>
-          <coordinates>20,-3.4854,0</coordinates>
+          <coordinates>20,-3.1585,0</coordinates>
         </Point>
       </Placemark>
       <Placemark>
-        <name>Aircraft Obs - E0</name>
+        <name>Aircraft Obs - E1</name>
         <description>
-                Aircraft Observation for Emitter 0
-                Bearing: -46.9°
-                Frequency: 1061.0 MHz
-                Quality: 9
+                Aircraft Observation for Emitter 1
+                Bearing: -54.5°
+                Frequency: 1048.0 MHz
+                Quality: 8
                 </description>
         <Style>
           <IconStyle>
@@ -1361,51 +1143,15 @@
           </IconStyle>
         </Style>
         <Point>
-          <coordinates>20,-4.1491,0</coordinates>
+          <coordinates>20,-4.1206,0</coordinates>
         </Point>
       </Placemark>
       <Placemark>
-        <name>Aircraft Obs - E0</name>
+        <name>Aircraft Obs - E1</name>
         <description>
-                Aircraft Observation for Emitter 0
-                Bearing: -90.8°
-                Frequency: 1081.0 MHz
-                Quality: 9
-                </description>
-        <Style>
-          <IconStyle>
-            <color>ff00ffff</color>
-            <scale>0.5</scale>
-          </IconStyle>
-        </Style>
-        <Point>
-          <coordinates>20,-3.3502,0</coordinates>
-        </Point>
-      </Placemark>
-      <Placemark>
-        <name>Aircraft Obs - E0</name>
-        <description>
-                Aircraft Observation for Emitter 0
-                Bearing: -113.2°
+                Aircraft Observation for Emitter 1
+                Bearing: -50.2°
                 Frequency: 1059.0 MHz
-                Quality: 9
-                </description>
-        <Style>
-          <IconStyle>
-            <color>ff00ffff</color>
-            <scale>0.5</scale>
-          </IconStyle>
-        </Style>
-        <Point>
-          <coordinates>20,-3.3478,0</coordinates>
-        </Point>
-      </Placemark>
-      <Placemark>
-        <name>Aircraft Obs - E0</name>
-        <description>
-                Aircraft Observation for Emitter 0
-                Bearing: -47.1°
-                Frequency: 1081.0 MHz
                 Quality: 10
                 </description>
         <Style>
@@ -1415,52 +1161,16 @@
           </IconStyle>
         </Style>
         <Point>
-          <coordinates>20,-3.4696,0</coordinates>
-        </Point>
-      </Placemark>
-      <Placemark>
-        <name>Aircraft Obs - E0</name>
-        <description>
-                Aircraft Observation for Emitter 0
-                Bearing: -78.8°
-                Frequency: 1055.0 MHz
-                Quality: 6
-                </description>
-        <Style>
-          <IconStyle>
-            <color>ff00ffff</color>
-            <scale>0.5</scale>
-          </IconStyle>
-        </Style>
-        <Point>
-          <coordinates>20,-4.1905,0</coordinates>
-        </Point>
-      </Placemark>
-      <Placemark>
-        <name>Aircraft Obs - E0</name>
-        <description>
-                Aircraft Observation for Emitter 0
-                Bearing: -74.1°
-                Frequency: 1055.0 MHz
-                Quality: 4
-                </description>
-        <Style>
-          <IconStyle>
-            <color>ff00ffff</color>
-            <scale>0.5</scale>
-          </IconStyle>
-        </Style>
-        <Point>
-          <coordinates>20,-4.4235,0</coordinates>
+          <coordinates>20,-3.4612,0</coordinates>
         </Point>
       </Placemark>
       <Placemark>
         <name>Aircraft Obs - E1</name>
         <description>
                 Aircraft Observation for Emitter 1
-                Bearing: 53.6°
-                Frequency: 3159.0 MHz
-                Quality: 6
+                Bearing: -53.7°
+                Frequency: 1032.0 MHz
+                Quality: 9
                 </description>
         <Style>
           <IconStyle>
@@ -1469,33 +1179,15 @@
           </IconStyle>
         </Style>
         <Point>
-          <coordinates>20,-2.961,0</coordinates>
+          <coordinates>20,-4.0902,0</coordinates>
         </Point>
       </Placemark>
       <Placemark>
         <name>Aircraft Obs - E1</name>
         <description>
                 Aircraft Observation for Emitter 1
-                Bearing: 98.2°
-                Frequency: 3066.0 MHz
-                Quality: 4
-                </description>
-        <Style>
-          <IconStyle>
-            <color>ff00ffff</color>
-            <scale>0.5</scale>
-          </IconStyle>
-        </Style>
-        <Point>
-          <coordinates>20,-0.7164,0</coordinates>
-        </Point>
-      </Placemark>
-      <Placemark>
-        <name>Aircraft Obs - E1</name>
-        <description>
-                Aircraft Observation for Emitter 1
-                Bearing: 136.2°
-                Frequency: 3041.0 MHz
+                Bearing: -54.4°
+                Frequency: 1032.0 MHz
                 Quality: 7
                 </description>
         <Style>
@@ -1505,51 +1197,15 @@
           </IconStyle>
         </Style>
         <Point>
-          <coordinates>20,-2.2234,0</coordinates>
+          <coordinates>20,-4.3723,0</coordinates>
         </Point>
       </Placemark>
       <Placemark>
         <name>Aircraft Obs - E1</name>
         <description>
                 Aircraft Observation for Emitter 1
-                Bearing: 73.7°
-                Frequency: 3072.0 MHz
-                Quality: 9
-                </description>
-        <Style>
-          <IconStyle>
-            <color>ff00ffff</color>
-            <scale>0.5</scale>
-          </IconStyle>
-        </Style>
-        <Point>
-          <coordinates>20,-1.6007,0</coordinates>
-        </Point>
-      </Placemark>
-      <Placemark>
-        <name>Aircraft Obs - E1</name>
-        <description>
-                Aircraft Observation for Emitter 1
-                Bearing: 68.4°
-                Frequency: 3070.0 MHz
-                Quality: 10
-                </description>
-        <Style>
-          <IconStyle>
-            <color>ff00ffff</color>
-            <scale>0.5</scale>
-          </IconStyle>
-        </Style>
-        <Point>
-          <coordinates>20,-1.3925,0</coordinates>
-        </Point>
-      </Placemark>
-      <Placemark>
-        <name>Aircraft Obs - E1</name>
-        <description>
-                Aircraft Observation for Emitter 1
-                Bearing: 100.8°
-                Frequency: 3070.0 MHz
+                Bearing: -52.9°
+                Frequency: 1055.0 MHz
                 Quality: 4
                 </description>
         <Style>
@@ -1559,16 +1215,16 @@
           </IconStyle>
         </Style>
         <Point>
-          <coordinates>20,-0.225300000000001,0</coordinates>
+          <coordinates>20,-4.2814,0</coordinates>
         </Point>
       </Placemark>
       <Placemark>
         <name>Aircraft Obs - E1</name>
         <description>
                 Aircraft Observation for Emitter 1
-                Bearing: 69.2°
-                Frequency: 3070.0 MHz
-                Quality: 6
+                Bearing: -51.7°
+                Frequency: 1032.0 MHz
+                Quality: 9
                 </description>
         <Style>
           <IconStyle>
@@ -1577,33 +1233,69 @@
           </IconStyle>
         </Style>
         <Point>
-          <coordinates>20,-1.8023,0</coordinates>
+          <coordinates>20,-3.1101,0</coordinates>
         </Point>
       </Placemark>
       <Placemark>
         <name>Aircraft Obs - E1</name>
         <description>
                 Aircraft Observation for Emitter 1
-                Bearing: 119.3°
+                Bearing: -50.0°
+                Frequency: 1048.0 MHz
+                Quality: 10
+                </description>
+        <Style>
+          <IconStyle>
+            <color>ff00ffff</color>
+            <scale>0.5</scale>
+          </IconStyle>
+        </Style>
+        <Point>
+          <coordinates>20,-3.436,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Aircraft Obs - E1</name>
+        <description>
+                Aircraft Observation for Emitter 1
+                Bearing: -51.2°
+                Frequency: 1027.0 MHz
+                Quality: 10
+                </description>
+        <Style>
+          <IconStyle>
+            <color>ff00ffff</color>
+            <scale>0.5</scale>
+          </IconStyle>
+        </Style>
+        <Point>
+          <coordinates>20,-4.192,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Aircraft Obs - E1</name>
+        <description>
+                Aircraft Observation for Emitter 1
+                Bearing: -52.1°
+                Frequency: 1027.0 MHz
+                Quality: 4
+                </description>
+        <Style>
+          <IconStyle>
+            <color>ff00ffff</color>
+            <scale>0.5</scale>
+          </IconStyle>
+        </Style>
+        <Point>
+          <coordinates>20,-4.4953,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Aircraft Obs - E2</name>
+        <description>
+                Aircraft Observation for Emitter 2
+                Bearing: 77.0°
                 Frequency: 3055.0 MHz
-                Quality: 9
-                </description>
-        <Style>
-          <IconStyle>
-            <color>ff00ffff</color>
-            <scale>0.5</scale>
-          </IconStyle>
-        </Style>
-        <Point>
-          <coordinates>20,-3.1899,0</coordinates>
-        </Point>
-      </Placemark>
-      <Placemark>
-        <name>Aircraft Obs - E1</name>
-        <description>
-                Aircraft Observation for Emitter 1
-                Bearing: 119.3°
-                Frequency: 3060.0 MHz
                 Quality: 3
                 </description>
         <Style>
@@ -1613,87 +1305,33 @@
           </IconStyle>
         </Style>
         <Point>
-          <coordinates>20,-0.2529,0</coordinates>
-        </Point>
-      </Placemark>
-      <Placemark>
-        <name>Aircraft Obs - E1</name>
-        <description>
-                Aircraft Observation for Emitter 1
-                Bearing: 59.8°
-                Frequency: 3063.0 MHz
-                Quality: 9
-                </description>
-        <Style>
-          <IconStyle>
-            <color>ff00ffff</color>
-            <scale>0.5</scale>
-          </IconStyle>
-        </Style>
-        <Point>
-          <coordinates>20,-1.2658,0</coordinates>
+          <coordinates>20,-3.87,0</coordinates>
         </Point>
       </Placemark>
       <Placemark>
         <name>Aircraft Obs - E2</name>
         <description>
                 Aircraft Observation for Emitter 2
-                Bearing: 122.0°
-                Frequency: 3052.0 MHz
-                Quality: 5
-                </description>
-        <Style>
-          <IconStyle>
-            <color>ff00ffff</color>
-            <scale>0.5</scale>
-          </IconStyle>
-        </Style>
-        <Point>
-          <coordinates>20,-2.5723,0</coordinates>
-        </Point>
-      </Placemark>
-      <Placemark>
-        <name>Aircraft Obs - E2</name>
-        <description>
-                Aircraft Observation for Emitter 2
-                Bearing: 101.6°
-                Frequency: 3039.0 MHz
-                Quality: 3
-                </description>
-        <Style>
-          <IconStyle>
-            <color>ff00ffff</color>
-            <scale>0.5</scale>
-          </IconStyle>
-        </Style>
-        <Point>
-          <coordinates>20,-3.3819,0</coordinates>
-        </Point>
-      </Placemark>
-      <Placemark>
-        <name>Aircraft Obs - E2</name>
-        <description>
-                Aircraft Observation for Emitter 2
-                Bearing: 124.8°
-                Frequency: 3049.0 MHz
-                Quality: 5
-                </description>
-        <Style>
-          <IconStyle>
-            <color>ff00ffff</color>
-            <scale>0.5</scale>
-          </IconStyle>
-        </Style>
-        <Point>
-          <coordinates>20,-2.4849,0</coordinates>
-        </Point>
-      </Placemark>
-      <Placemark>
-        <name>Aircraft Obs - E2</name>
-        <description>
-                Aircraft Observation for Emitter 2
-                Bearing: 83.0°
+                Bearing: 74.8°
                 Frequency: 3057.0 MHz
+                Quality: 7
+                </description>
+        <Style>
+          <IconStyle>
+            <color>ff00ffff</color>
+            <scale>0.5</scale>
+          </IconStyle>
+        </Style>
+        <Point>
+          <coordinates>20,-3.506,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Aircraft Obs - E2</name>
+        <description>
+                Aircraft Observation for Emitter 2
+                Bearing: 74.8°
+                Frequency: 3050.0 MHz
                 Quality: 6
                 </description>
         <Style>
@@ -1703,16 +1341,16 @@
           </IconStyle>
         </Style>
         <Point>
-          <coordinates>20,-3.9695,0</coordinates>
+          <coordinates>20,-3.9962,0</coordinates>
         </Point>
       </Placemark>
       <Placemark>
         <name>Aircraft Obs - E2</name>
         <description>
                 Aircraft Observation for Emitter 2
-                Bearing: 99.4°
-                Frequency: 3037.0 MHz
-                Quality: 9
+                Bearing: 76.6°
+                Frequency: 3038.0 MHz
+                Quality: 10
                 </description>
         <Style>
           <IconStyle>
@@ -1721,16 +1359,16 @@
           </IconStyle>
         </Style>
         <Point>
-          <coordinates>20,-3.4806,0</coordinates>
+          <coordinates>20,-2.3759,0</coordinates>
         </Point>
       </Placemark>
       <Placemark>
         <name>Aircraft Obs - E2</name>
         <description>
                 Aircraft Observation for Emitter 2
-                Bearing: 95.4°
-                Frequency: 3042.0 MHz
-                Quality: 9
+                Bearing: 76.5°
+                Frequency: 3045.0 MHz
+                Quality: 4
                 </description>
         <Style>
           <IconStyle>
@@ -1739,15 +1377,51 @@
           </IconStyle>
         </Style>
         <Point>
-          <coordinates>20,-2.666,0</coordinates>
+          <coordinates>20,-3.8058,0</coordinates>
         </Point>
       </Placemark>
       <Placemark>
         <name>Aircraft Obs - E2</name>
         <description>
                 Aircraft Observation for Emitter 2
-                Bearing: 130.4°
+                Bearing: 74.8°
                 Frequency: 3041.0 MHz
+                Quality: 10
+                </description>
+        <Style>
+          <IconStyle>
+            <color>ff00ffff</color>
+            <scale>0.5</scale>
+          </IconStyle>
+        </Style>
+        <Point>
+          <coordinates>20,-3.8641,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Aircraft Obs - E2</name>
+        <description>
+                Aircraft Observation for Emitter 2
+                Bearing: 75.8°
+                Frequency: 3052.0 MHz
+                Quality: 8
+                </description>
+        <Style>
+          <IconStyle>
+            <color>ff00ffff</color>
+            <scale>0.5</scale>
+          </IconStyle>
+        </Style>
+        <Point>
+          <coordinates>20,-3.7451,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Aircraft Obs - E2</name>
+        <description>
+                Aircraft Observation for Emitter 2
+                Bearing: 75.7°
+                Frequency: 3060.0 MHz
                 Quality: 6
                 </description>
         <Style>
@@ -1757,16 +1431,16 @@
           </IconStyle>
         </Style>
         <Point>
-          <coordinates>20,-2.2929,0</coordinates>
+          <coordinates>20,-3.9952,0</coordinates>
         </Point>
       </Placemark>
       <Placemark>
         <name>Aircraft Obs - E2</name>
         <description>
                 Aircraft Observation for Emitter 2
-                Bearing: 119.4°
-                Frequency: 3048.0 MHz
-                Quality: 9
+                Bearing: 74.0°
+                Frequency: 3046.0 MHz
+                Quality: 8
                 </description>
         <Style>
           <IconStyle>
@@ -1775,16 +1449,16 @@
           </IconStyle>
         </Style>
         <Point>
-          <coordinates>20,-2.7974,0</coordinates>
+          <coordinates>20,-2.705,0</coordinates>
         </Point>
       </Placemark>
       <Placemark>
         <name>Aircraft Obs - E2</name>
         <description>
                 Aircraft Observation for Emitter 2
-                Bearing: 72.8°
-                Frequency: 3058.0 MHz
-                Quality: 10
+                Bearing: 73.0°
+                Frequency: 3054.0 MHz
+                Quality: 3
                 </description>
         <Style>
           <IconStyle>
@@ -1793,25 +1467,7 @@
           </IconStyle>
         </Style>
         <Point>
-          <coordinates>20,-2.7837,0</coordinates>
-        </Point>
-      </Placemark>
-      <Placemark>
-        <name>Aircraft Obs - E2</name>
-        <description>
-                Aircraft Observation for Emitter 2
-                Bearing: 83.2°
-                Frequency: 3051.0 MHz
-                Quality: 10
-                </description>
-        <Style>
-          <IconStyle>
-            <color>ff00ffff</color>
-            <scale>0.5</scale>
-          </IconStyle>
-        </Style>
-        <Point>
-          <coordinates>20,-3.4215,0</coordinates>
+          <coordinates>20,-3.9619,0</coordinates>
         </Point>
       </Placemark>
     </Folder>
