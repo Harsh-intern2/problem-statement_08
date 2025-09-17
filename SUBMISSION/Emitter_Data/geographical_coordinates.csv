@@ -1,0 +1,15 @@
+Emitter_ID,Latitude,Longitude,Frequency_Band,Coordinate_Format,Datum,Uncertainty_Radius_km
+1.0,-3.825388,19.908685,L-Band,Decimal Degrees,WGS84,1.0
+2.0,-1.29323,20.052359,S-Band,Decimal Degrees,WGS84,1.0
+3.0,-2.364426,20.127548,S-Band,Decimal Degrees,WGS84,1.0
+4.0,-0.84939,20.462988,S-Band,Decimal Degrees,WGS84,1.0
+5.0,-0.706412,22.90115,S-Band,Decimal Degrees,WGS84,1.0
+6.0,0.405763,20.404373,S-Band,Decimal Degrees,WGS84,1.0
+7.0,-1.073089,20.956145,S-Band,Decimal Degrees,WGS84,1.0
+8.0,-1.574089,21.182774,S-Band,Decimal Degrees,WGS84,1.0
+9.0,-1.567613,16.954696,S-Band,Decimal Degrees,WGS84,1.0
+10.0,-1.470508,19.931882,S-Band,Decimal Degrees,WGS84,1.0
+11.0,0.319875,19.439394,S-Band,Decimal Degrees,WGS84,1.0
+12.0,0.795775,15.150791,S-Band,Decimal Degrees,WGS84,1.0
+13.0,-3.93378,21.555203,S-Band,Decimal Degrees,WGS84,1.0
+14.0,-0.988353,21.456975,S-Band,Decimal Degrees,WGS84,1.0

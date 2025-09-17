@@ -1,0 +1,27 @@
+Shapefile Components Information
+================================
+
+Files provided:
+- probable_areas.prj: Projection information (WGS84)
+- probable_areas_attributes.csv: Attribute data for GIS import
+
+To create complete shapefile:
+1. Import the KML or GeoJSON file into your GIS software
+2. Use the .prj file for projection reference
+3. Join attribute data from the CSV file
+
+Coordinate System: WGS84 (EPSG:4326)
+Geometry Type: Point and Polygon
+Units: Decimal Degrees
+
+Field Descriptions:
+- EMITTER_ID: Unique identifier for each emitter
+- FREQ_BAND: Frequency band classification (L/S/C-Band)
+- FREQUENCY: Center frequency in MHz
+- PULSE_W_US: Pulse width in microseconds
+- LATITUDE: Emitter latitude in decimal degrees
+- LONGITUDE: Emitter longitude in decimal degrees  
+- OBS_COUNT: Number of observations used for detection
+- AREA_KM2: Probable area size in square kilometers
+- RADIUS_KM: Uncertainty radius in kilometers
+- CONFIDENCE: Confidence level (95%)

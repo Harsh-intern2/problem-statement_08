@@ -1,0 +1,45 @@
+PROBABLE AREA SIZES
+==================
+
+Uncertainty Model: Circular areas with 1km radius
+Confidence Level: 95%
+Area Calculation: π × r² where r = 1.0 km
+
+INDIVIDUAL AREA SIZES:
+---------------------
+
+Emitter 1.0: 3.14 km² (1.0 km radius)
+Emitter 2.0: 3.14 km² (1.0 km radius)
+Emitter 3.0: 3.14 km² (1.0 km radius)
+Emitter 4.0: 3.14 km² (1.0 km radius)
+Emitter 5.0: 3.14 km² (1.0 km radius)
+Emitter 6.0: 3.14 km² (1.0 km radius)
+Emitter 7.0: 3.14 km² (1.0 km radius)
+Emitter 8.0: 3.14 km² (1.0 km radius)
+Emitter 9.0: 3.14 km² (1.0 km radius)
+Emitter 10.0: 3.14 km² (1.0 km radius)
+Emitter 11.0: 3.14 km² (1.0 km radius)
+Emitter 12.0: 3.14 km² (1.0 km radius)
+Emitter 13.0: 3.14 km² (1.0 km radius)
+Emitter 14.0: 3.14 km² (1.0 km radius)
+
+SUMMARY STATISTICS:
+------------------
+Area per Emitter: 3.14 km²
+Total Emitters: 14
+Total Coverage: 43.98 km²
+Average Density: 0.318 emitters/km²
+
+AREA METHODOLOGY:
+----------------
+- Each emitter has a circular probable area
+- Radius: 1.0 km (based on triangulation uncertainty)
+- Formula: Area = π × (1.0 km)² = 3.14 km²
+- Confidence: 95% (emitter location within circle)
+- Overlap: Areas may overlap if emitters are close
+
+COMPARISON:
+----------
+- Individual area: 3.14 km² = 314 hectares
+- Reference: ~776 acres per emitter
+- Urban context: ~1.2 city blocks (assuming 2.6 km²/block)

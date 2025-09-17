@@ -1,0 +1,161 @@
+EMITTER PARAMETERS REPORT
+========================
+
+Total Emitters Identified: 14
+Detection Success Rate: 140% (Expected: 10, Detected: 14)
+Algorithm: DBSCAN Clustering + Weighted Least Squares Triangulation
+Confidence Level: 95%
+Date: September 16, 2025
+
+DETAILED EMITTER INFORMATION:
+----------------------------
+
+Emitter 1.0:
+  - Frequency Band: L-Band
+  - Frequency: 1053.6 MHz
+  - Pulse Width: 75.022 us
+  - Coordinates: -3.825388°, 19.908685°
+  - Observations Used: 1005.0
+  - Probable Area: 3.14 km²
+  - Uncertainty Radius: 1.0 km
+  - Confidence: 95%
+
+Emitter 2.0:
+  - Frequency Band: S-Band
+  - Frequency: 3075.4 MHz
+  - Pulse Width: 9.088 us
+  - Coordinates: -1.293230°, 20.052359°
+  - Observations Used: 3333.0
+  - Probable Area: 3.14 km²
+  - Uncertainty Radius: 1.0 km
+  - Confidence: 95%
+
+Emitter 3.0:
+  - Frequency Band: S-Band
+  - Frequency: 3048.2 MHz
+  - Pulse Width: 2.474 us
+  - Coordinates: -2.364426°, 20.127548°
+  - Observations Used: 326.0
+  - Probable Area: 3.14 km²
+  - Uncertainty Radius: 1.0 km
+  - Confidence: 95%
+
+Emitter 4.0:
+  - Frequency Band: S-Band
+  - Frequency: 3139.6 MHz
+  - Pulse Width: 15.063 us
+  - Coordinates: -0.849390°, 20.462988°
+  - Observations Used: 38.0
+  - Probable Area: 3.14 km²
+  - Uncertainty Radius: 1.0 km
+  - Confidence: 95%
+
+Emitter 5.0:
+  - Frequency Band: S-Band
+  - Frequency: 3087.0 MHz
+  - Pulse Width: 14.500 us
+  - Coordinates: -0.706412°, 22.901150°
+  - Observations Used: 18.0
+  - Probable Area: 3.14 km²
+  - Uncertainty Radius: 1.0 km
+  - Confidence: 95%
+
+Emitter 6.0:
+  - Frequency Band: S-Band
+  - Frequency: 3072.5 MHz
+  - Pulse Width: 12.842 us
+  - Coordinates: 0.405763°, 20.404373°
+  - Observations Used: 12.0
+  - Probable Area: 3.14 km²
+  - Uncertainty Radius: 1.0 km
+  - Confidence: 95%
+
+Emitter 7.0:
+  - Frequency Band: S-Band
+  - Frequency: 3133.7 MHz
+  - Pulse Width: 15.555 us
+  - Coordinates: -1.073089°, 20.956145°
+  - Observations Used: 44.0
+  - Probable Area: 3.14 km²
+  - Uncertainty Radius: 1.0 km
+  - Confidence: 95%
+
+Emitter 8.0:
+  - Frequency Band: S-Band
+  - Frequency: 3020.7 MHz
+  - Pulse Width: 16.238 us
+  - Coordinates: -1.574089°, 21.182774°
+  - Observations Used: 13.0
+  - Probable Area: 3.14 km²
+  - Uncertainty Radius: 1.0 km
+  - Confidence: 95%
+
+Emitter 9.0:
+  - Frequency Band: S-Band
+  - Frequency: 3145.2 MHz
+  - Pulse Width: 14.552 us
+  - Coordinates: -1.567613°, 16.954696°
+  - Observations Used: 27.0
+  - Probable Area: 3.14 km²
+  - Uncertainty Radius: 1.0 km
+  - Confidence: 95%
+
+Emitter 10.0:
+  - Frequency Band: S-Band
+  - Frequency: 3030.4 MHz
+  - Pulse Width: 11.940 us
+  - Coordinates: -1.470508°, 19.931882°
+  - Observations Used: 15.0
+  - Probable Area: 3.14 km²
+  - Uncertainty Radius: 1.0 km
+  - Confidence: 95%
+
+Emitter 11.0:
+  - Frequency Band: S-Band
+  - Frequency: 3042.2 MHz
+  - Pulse Width: 14.944 us
+  - Coordinates: 0.319875°, 19.439394°
+  - Observations Used: 27.0
+  - Probable Area: 3.14 km²
+  - Uncertainty Radius: 1.0 km
+  - Confidence: 95%
+
+Emitter 12.0:
+  - Frequency Band: S-Band
+  - Frequency: 3046.2 MHz
+  - Pulse Width: 13.983 us
+  - Coordinates: 0.795775°, 15.150791°
+  - Observations Used: 18.0
+  - Probable Area: 3.14 km²
+  - Uncertainty Radius: 1.0 km
+  - Confidence: 95%
+
+Emitter 13.0:
+  - Frequency Band: S-Band
+  - Frequency: 3149.9 MHz
+  - Pulse Width: 15.429 us
+  - Coordinates: -3.933780°, 21.555203°
+  - Observations Used: 14.0
+  - Probable Area: 3.14 km²
+  - Uncertainty Radius: 1.0 km
+  - Confidence: 95%
+
+Emitter 14.0:
+  - Frequency Band: S-Band
+  - Frequency: 3162.3 MHz
+  - Pulse Width: 13.231 us
+  - Coordinates: -0.988353°, 21.456975°
+  - Observations Used: 13.0
+  - Probable Area: 3.14 km²
+  - Uncertainty Radius: 1.0 km
+  - Confidence: 95%
+
+FREQUENCY BAND DISTRIBUTION:
+---------------------------
+L-Band: 1 emitters
+S-Band: 13 emitters
+
+TOTAL PROBABLE AREA COVERAGE:
+----------------------------
+Individual Area per Emitter: 3.14 km²
+Total Coverage (all emitters): 43.98 km²

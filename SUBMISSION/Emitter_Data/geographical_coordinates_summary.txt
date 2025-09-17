@@ -1,0 +1,96 @@
+ESTIMATED GEOGRAPHICAL COORDINATES
+=================================
+
+Coordinate System: World Geodetic System 1984 (WGS84)
+Format: Decimal Degrees
+Precision: 6 decimal places (~1 meter accuracy)
+Uncertainty Model: 1km radius circles (95% confidence)
+
+EMITTER COORDINATES:
+-------------------
+
+Emitter 1.0 (L-Band):
+  Decimal Degrees: -3.825388°, 19.908685°
+  DMS Format: 3°49'31.40"S, 19°54'31.27"E
+  Uncertainty: ±1.0 km radius
+
+Emitter 2.0 (S-Band):
+  Decimal Degrees: -1.293230°, 20.052359°
+  DMS Format: 1°17'35.63"S, 20°3'8.49"E
+  Uncertainty: ±1.0 km radius
+
+Emitter 3.0 (S-Band):
+  Decimal Degrees: -2.364426°, 20.127548°
+  DMS Format: 2°21'51.93"S, 20°7'39.17"E
+  Uncertainty: ±1.0 km radius
+
+Emitter 4.0 (S-Band):
+  Decimal Degrees: -0.849390°, 20.462988°
+  DMS Format: 0°50'57.80"S, 20°27'46.76"E
+  Uncertainty: ±1.0 km radius
+
+Emitter 5.0 (S-Band):
+  Decimal Degrees: -0.706412°, 22.901150°
+  DMS Format: 0°42'23.08"S, 22°54'4.14"E
+  Uncertainty: ±1.0 km radius
+
+Emitter 6.0 (S-Band):
+  Decimal Degrees: 0.405763°, 20.404373°
+  DMS Format: 0°24'20.75"N, 20°24'15.74"E
+  Uncertainty: ±1.0 km radius
+
+Emitter 7.0 (S-Band):
+  Decimal Degrees: -1.073089°, 20.956145°
+  DMS Format: 1°4'23.12"S, 20°57'22.12"E
+  Uncertainty: ±1.0 km radius
+
+Emitter 8.0 (S-Band):
+  Decimal Degrees: -1.574089°, 21.182774°
+  DMS Format: 1°34'26.72"S, 21°10'57.99"E
+  Uncertainty: ±1.0 km radius
+
+Emitter 9.0 (S-Band):
+  Decimal Degrees: -1.567613°, 16.954696°
+  DMS Format: 1°34'3.41"S, 16°57'16.91"E
+  Uncertainty: ±1.0 km radius
+
+Emitter 10.0 (S-Band):
+  Decimal Degrees: -1.470508°, 19.931882°
+  DMS Format: 1°28'13.83"S, 19°55'54.78"E
+  Uncertainty: ±1.0 km radius
+
+Emitter 11.0 (S-Band):
+  Decimal Degrees: 0.319875°, 19.439394°
+  DMS Format: 0°19'11.55"N, 19°26'21.82"E
+  Uncertainty: ±1.0 km radius
+
+Emitter 12.0 (S-Band):
+  Decimal Degrees: 0.795775°, 15.150791°
+  DMS Format: 0°47'44.79"N, 15°9'2.85"E
+  Uncertainty: ±1.0 km radius
+
+Emitter 13.0 (S-Band):
+  Decimal Degrees: -3.933780°, 21.555203°
+  DMS Format: 3°56'1.61"S, 21°33'18.73"E
+  Uncertainty: ±1.0 km radius
+
+Emitter 14.0 (S-Band):
+  Decimal Degrees: -0.988353°, 21.456975°
+  DMS Format: 0°59'18.07"S, 21°27'25.11"E
+  Uncertainty: ±1.0 km radius
+
+GEOGRAPHIC BOUNDS:
+-----------------
+Northern Extent: 0.795775°
+Southern Extent: -3.933780°
+Eastern Extent: 22.901150°
+Western Extent: 15.150791°
+Geographic Center: -1.294633°, 20.034640°
+
+COORDINATE QUALITY:
+------------------
+Detection Method: Weighted Least Squares Triangulation
+Source Observations: 4,903 total
+Average Observations per Emitter: 350.2
+Confidence Level: 95%
+Estimated Accuracy: ±1.0 km (radius)

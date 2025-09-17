@@ -1,0 +1,612 @@
+<?xml version="1.0" ?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>Emitter Probable Areas - Submission</name>
+    <description>
+    GIS Layer: Probable Areas for 14 Detected Emitters
+    Contents:
+    - Emitter locations (precise coordinates)
+    - Probable areas (1km radius uncertainty circles)
+    - Size: 3.14 km² per emitter
+    - Total coverage: 43.98 km²
+    Algorithm: DBSCAN Clustering + Weighted Least Squares Triangulation
+    Confidence Level: 95%
+    Date: September 16, 2025
+    </description>
+    <Style id="L-BandPointStyle">
+      <IconStyle>
+        <color>ff0000ff</color>
+        <scale>1.5</scale>
+        <Icon>
+          <href>http://maps.google.com/mapfiles/kml/shapes/target.png</href>
+        </Icon>
+      </IconStyle>
+    </Style>
+    <Style id="L-BandPolyStyle">
+      <PolyStyle>
+        <color>4d0000ff</color>
+        <fill>1</fill>
+      </PolyStyle>
+      <LineStyle>
+        <color>ff0000ff</color>
+        <width>2</width>
+      </LineStyle>
+    </Style>
+    <Style id="S-BandPointStyle">
+      <IconStyle>
+        <color>ff00ff00</color>
+        <scale>1.5</scale>
+        <Icon>
+          <href>http://maps.google.com/mapfiles/kml/shapes/target.png</href>
+        </Icon>
+      </IconStyle>
+    </Style>
+    <Style id="S-BandPolyStyle">
+      <PolyStyle>
+        <color>4d00ff00</color>
+        <fill>1</fill>
+      </PolyStyle>
+      <LineStyle>
+        <color>ff00ff00</color>
+        <width>2</width>
+      </LineStyle>
+    </Style>
+    <Style id="C-BandPointStyle">
+      <IconStyle>
+        <color>ffff0000</color>
+        <scale>1.5</scale>
+        <Icon>
+          <href>http://maps.google.com/mapfiles/kml/shapes/target.png</href>
+        </Icon>
+      </IconStyle>
+    </Style>
+    <Style id="C-BandPolyStyle">
+      <PolyStyle>
+        <color>4dff0000</color>
+        <fill>1</fill>
+      </PolyStyle>
+      <LineStyle>
+        <color>ffff0000</color>
+        <width>2</width>
+      </LineStyle>
+    </Style>
+    <Folder>
+      <name>Emitter Locations</name>
+      <Placemark>
+        <name>Emitter 1.0</name>
+        <description>
+        &lt;h3&gt;Emitter 1.0 Details&lt;/h3&gt;
+        &lt;table border=&quot;1&quot;&gt;
+        &lt;tr&gt;&lt;td&gt;&lt;b&gt;Frequency Band&lt;/b&gt;&lt;/td&gt;&lt;td&gt;L-Band&lt;/td&gt;&lt;/tr&gt;
+        &lt;tr&gt;&lt;td&gt;&lt;b&gt;Frequency&lt;/b&gt;&lt;/td&gt;&lt;td&gt;1053.6 MHz&lt;/td&gt;&lt;/tr&gt;
+        &lt;tr&gt;&lt;td&gt;&lt;b&gt;Pulse Width&lt;/b&gt;&lt;/td&gt;&lt;td&gt;75.022 μs&lt;/td&gt;&lt;/tr&gt;
+        &lt;tr&gt;&lt;td&gt;&lt;b&gt;Latitude&lt;/b&gt;&lt;/td&gt;&lt;td&gt;-3.825388°&lt;/td&gt;&lt;/tr&gt;
+        &lt;tr&gt;&lt;td&gt;&lt;b&gt;Longitude&lt;/b&gt;&lt;/td&gt;&lt;td&gt;19.908685°&lt;/td&gt;&lt;/tr&gt;
+        &lt;tr&gt;&lt;td&gt;&lt;b&gt;Observations&lt;/b&gt;&lt;/td&gt;&lt;td&gt;1005.0&lt;/td&gt;&lt;/tr&gt;
+        &lt;tr&gt;&lt;td&gt;&lt;b&gt;Probable Area&lt;/b&gt;&lt;/td&gt;&lt;td&gt;3.14 km²&lt;/td&gt;&lt;/tr&gt;
+        &lt;/table&gt;
+        </description>
+        <styleUrl>#L-BandPointStyle</styleUrl>
+        <Point>
+          <coordinates>19.908685,-3.825388,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Emitter 2.0</name>
+        <description>
+        &lt;h3&gt;Emitter 2.0 Details&lt;/h3&gt;
+        &lt;table border=&quot;1&quot;&gt;
+        &lt;tr&gt;&lt;td&gt;&lt;b&gt;Frequency Band&lt;/b&gt;&lt;/td&gt;&lt;td&gt;S-Band&lt;/td&gt;&lt;/tr&gt;
+        &lt;tr&gt;&lt;td&gt;&lt;b&gt;Frequency&lt;/b&gt;&lt;/td&gt;&lt;td&gt;3075.4 MHz&lt;/td&gt;&lt;/tr&gt;
+        &lt;tr&gt;&lt;td&gt;&lt;b&gt;Pulse Width&lt;/b&gt;&lt;/td&gt;&lt;td&gt;9.088 μs&lt;/td&gt;&lt;/tr&gt;
+        &lt;tr&gt;&lt;td&gt;&lt;b&gt;Latitude&lt;/b&gt;&lt;/td&gt;&lt;td&gt;-1.293230°&lt;/td&gt;&lt;/tr&gt;
+        &lt;tr&gt;&lt;td&gt;&lt;b&gt;Longitude&lt;/b&gt;&lt;/td&gt;&lt;td&gt;20.052359°&lt;/td&gt;&lt;/tr&gt;
+        &lt;tr&gt;&lt;td&gt;&lt;b&gt;Observations&lt;/b&gt;&lt;/td&gt;&lt;td&gt;3333.0&lt;/td&gt;&lt;/tr&gt;
+        &lt;tr&gt;&lt;td&gt;&lt;b&gt;Probable Area&lt;/b&gt;&lt;/td&gt;&lt;td&gt;3.14 km²&lt;/td&gt;&lt;/tr&gt;
+        &lt;/table&gt;
+        </description>
+        <styleUrl>#S-BandPointStyle</styleUrl>
+        <Point>
+          <coordinates>20.052359,-1.29323,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Emitter 3.0</name>
+        <description>
+        &lt;h3&gt;Emitter 3.0 Details&lt;/h3&gt;
+        &lt;table border=&quot;1&quot;&gt;
+        &lt;tr&gt;&lt;td&gt;&lt;b&gt;Frequency Band&lt;/b&gt;&lt;/td&gt;&lt;td&gt;S-Band&lt;/td&gt;&lt;/tr&gt;
+        &lt;tr&gt;&lt;td&gt;&lt;b&gt;Frequency&lt;/b&gt;&lt;/td&gt;&lt;td&gt;3048.2 MHz&lt;/td&gt;&lt;/tr&gt;
+        &lt;tr&gt;&lt;td&gt;&lt;b&gt;Pulse Width&lt;/b&gt;&lt;/td&gt;&lt;td&gt;2.474 μs&lt;/td&gt;&lt;/tr&gt;
+        &lt;tr&gt;&lt;td&gt;&lt;b&gt;Latitude&lt;/b&gt;&lt;/td&gt;&lt;td&gt;-2.364426°&lt;/td&gt;&lt;/tr&gt;
+        &lt;tr&gt;&lt;td&gt;&lt;b&gt;Longitude&lt;/b&gt;&lt;/td&gt;&lt;td&gt;20.127548°&lt;/td&gt;&lt;/tr&gt;
+        &lt;tr&gt;&lt;td&gt;&lt;b&gt;Observations&lt;/b&gt;&lt;/td&gt;&lt;td&gt;326.0&lt;/td&gt;&lt;/tr&gt;
+        &lt;tr&gt;&lt;td&gt;&lt;b&gt;Probable Area&lt;/b&gt;&lt;/td&gt;&lt;td&gt;3.14 km²&lt;/td&gt;&lt;/tr&gt;
+        &lt;/table&gt;
+        </description>
+        <styleUrl>#S-BandPointStyle</styleUrl>
+        <Point>
+          <coordinates>20.127548,-2.364426,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Emitter 4.0</name>
+        <description>
+        &lt;h3&gt;Emitter 4.0 Details&lt;/h3&gt;
+        &lt;table border=&quot;1&quot;&gt;
+        &lt;tr&gt;&lt;td&gt;&lt;b&gt;Frequency Band&lt;/b&gt;&lt;/td&gt;&lt;td&gt;S-Band&lt;/td&gt;&lt;/tr&gt;
+        &lt;tr&gt;&lt;td&gt;&lt;b&gt;Frequency&lt;/b&gt;&lt;/td&gt;&lt;td&gt;3139.6 MHz&lt;/td&gt;&lt;/tr&gt;
+        &lt;tr&gt;&lt;td&gt;&lt;b&gt;Pulse Width&lt;/b&gt;&lt;/td&gt;&lt;td&gt;15.063 μs&lt;/td&gt;&lt;/tr&gt;
+        &lt;tr&gt;&lt;td&gt;&lt;b&gt;Latitude&lt;/b&gt;&lt;/td&gt;&lt;td&gt;-0.849390°&lt;/td&gt;&lt;/tr&gt;
+        &lt;tr&gt;&lt;td&gt;&lt;b&gt;Longitude&lt;/b&gt;&lt;/td&gt;&lt;td&gt;20.462988°&lt;/td&gt;&lt;/tr&gt;
+        &lt;tr&gt;&lt;td&gt;&lt;b&gt;Observations&lt;/b&gt;&lt;/td&gt;&lt;td&gt;38.0&lt;/td&gt;&lt;/tr&gt;
+        &lt;tr&gt;&lt;td&gt;&lt;b&gt;Probable Area&lt;/b&gt;&lt;/td&gt;&lt;td&gt;3.14 km²&lt;/td&gt;&lt;/tr&gt;
+        &lt;/table&gt;
+        </description>
+        <styleUrl>#S-BandPointStyle</styleUrl>
+        <Point>
+          <coordinates>20.462988,-0.84939,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Emitter 5.0</name>
+        <description>
+        &lt;h3&gt;Emitter 5.0 Details&lt;/h3&gt;
+        &lt;table border=&quot;1&quot;&gt;
+        &lt;tr&gt;&lt;td&gt;&lt;b&gt;Frequency Band&lt;/b&gt;&lt;/td&gt;&lt;td&gt;S-Band&lt;/td&gt;&lt;/tr&gt;
+        &lt;tr&gt;&lt;td&gt;&lt;b&gt;Frequency&lt;/b&gt;&lt;/td&gt;&lt;td&gt;3087.0 MHz&lt;/td&gt;&lt;/tr&gt;
+        &lt;tr&gt;&lt;td&gt;&lt;b&gt;Pulse Width&lt;/b&gt;&lt;/td&gt;&lt;td&gt;14.500 μs&lt;/td&gt;&lt;/tr&gt;
+        &lt;tr&gt;&lt;td&gt;&lt;b&gt;Latitude&lt;/b&gt;&lt;/td&gt;&lt;td&gt;-0.706412°&lt;/td&gt;&lt;/tr&gt;
+        &lt;tr&gt;&lt;td&gt;&lt;b&gt;Longitude&lt;/b&gt;&lt;/td&gt;&lt;td&gt;22.901150°&lt;/td&gt;&lt;/tr&gt;
+        &lt;tr&gt;&lt;td&gt;&lt;b&gt;Observations&lt;/b&gt;&lt;/td&gt;&lt;td&gt;18.0&lt;/td&gt;&lt;/tr&gt;
+        &lt;tr&gt;&lt;td&gt;&lt;b&gt;Probable Area&lt;/b&gt;&lt;/td&gt;&lt;td&gt;3.14 km²&lt;/td&gt;&lt;/tr&gt;
+        &lt;/table&gt;
+        </description>
+        <styleUrl>#S-BandPointStyle</styleUrl>
+        <Point>
+          <coordinates>22.90115,-0.706412,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Emitter 6.0</name>
+        <description>
+        &lt;h3&gt;Emitter 6.0 Details&lt;/h3&gt;
+        &lt;table border=&quot;1&quot;&gt;
+        &lt;tr&gt;&lt;td&gt;&lt;b&gt;Frequency Band&lt;/b&gt;&lt;/td&gt;&lt;td&gt;S-Band&lt;/td&gt;&lt;/tr&gt;
+        &lt;tr&gt;&lt;td&gt;&lt;b&gt;Frequency&lt;/b&gt;&lt;/td&gt;&lt;td&gt;3072.5 MHz&lt;/td&gt;&lt;/tr&gt;
+        &lt;tr&gt;&lt;td&gt;&lt;b&gt;Pulse Width&lt;/b&gt;&lt;/td&gt;&lt;td&gt;12.842 μs&lt;/td&gt;&lt;/tr&gt;
+        &lt;tr&gt;&lt;td&gt;&lt;b&gt;Latitude&lt;/b&gt;&lt;/td&gt;&lt;td&gt;0.405763°&lt;/td&gt;&lt;/tr&gt;
+        &lt;tr&gt;&lt;td&gt;&lt;b&gt;Longitude&lt;/b&gt;&lt;/td&gt;&lt;td&gt;20.404373°&lt;/td&gt;&lt;/tr&gt;
+        &lt;tr&gt;&lt;td&gt;&lt;b&gt;Observations&lt;/b&gt;&lt;/td&gt;&lt;td&gt;12.0&lt;/td&gt;&lt;/tr&gt;
+        &lt;tr&gt;&lt;td&gt;&lt;b&gt;Probable Area&lt;/b&gt;&lt;/td&gt;&lt;td&gt;3.14 km²&lt;/td&gt;&lt;/tr&gt;
+        &lt;/table&gt;
+        </description>
+        <styleUrl>#S-BandPointStyle</styleUrl>
+        <Point>
+          <coordinates>20.404373,0.405763,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Emitter 7.0</name>
+        <description>
+        &lt;h3&gt;Emitter 7.0 Details&lt;/h3&gt;
+        &lt;table border=&quot;1&quot;&gt;
+        &lt;tr&gt;&lt;td&gt;&lt;b&gt;Frequency Band&lt;/b&gt;&lt;/td&gt;&lt;td&gt;S-Band&lt;/td&gt;&lt;/tr&gt;
+        &lt;tr&gt;&lt;td&gt;&lt;b&gt;Frequency&lt;/b&gt;&lt;/td&gt;&lt;td&gt;3133.7 MHz&lt;/td&gt;&lt;/tr&gt;
+        &lt;tr&gt;&lt;td&gt;&lt;b&gt;Pulse Width&lt;/b&gt;&lt;/td&gt;&lt;td&gt;15.555 μs&lt;/td&gt;&lt;/tr&gt;
+        &lt;tr&gt;&lt;td&gt;&lt;b&gt;Latitude&lt;/b&gt;&lt;/td&gt;&lt;td&gt;-1.073089°&lt;/td&gt;&lt;/tr&gt;
+        &lt;tr&gt;&lt;td&gt;&lt;b&gt;Longitude&lt;/b&gt;&lt;/td&gt;&lt;td&gt;20.956145°&lt;/td&gt;&lt;/tr&gt;
+        &lt;tr&gt;&lt;td&gt;&lt;b&gt;Observations&lt;/b&gt;&lt;/td&gt;&lt;td&gt;44.0&lt;/td&gt;&lt;/tr&gt;
+        &lt;tr&gt;&lt;td&gt;&lt;b&gt;Probable Area&lt;/b&gt;&lt;/td&gt;&lt;td&gt;3.14 km²&lt;/td&gt;&lt;/tr&gt;
+        &lt;/table&gt;
+        </description>
+        <styleUrl>#S-BandPointStyle</styleUrl>
+        <Point>
+          <coordinates>20.956145,-1.073089,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Emitter 8.0</name>
+        <description>
+        &lt;h3&gt;Emitter 8.0 Details&lt;/h3&gt;
+        &lt;table border=&quot;1&quot;&gt;
+        &lt;tr&gt;&lt;td&gt;&lt;b&gt;Frequency Band&lt;/b&gt;&lt;/td&gt;&lt;td&gt;S-Band&lt;/td&gt;&lt;/tr&gt;
+        &lt;tr&gt;&lt;td&gt;&lt;b&gt;Frequency&lt;/b&gt;&lt;/td&gt;&lt;td&gt;3020.7 MHz&lt;/td&gt;&lt;/tr&gt;
+        &lt;tr&gt;&lt;td&gt;&lt;b&gt;Pulse Width&lt;/b&gt;&lt;/td&gt;&lt;td&gt;16.238 μs&lt;/td&gt;&lt;/tr&gt;
+        &lt;tr&gt;&lt;td&gt;&lt;b&gt;Latitude&lt;/b&gt;&lt;/td&gt;&lt;td&gt;-1.574089°&lt;/td&gt;&lt;/tr&gt;
+        &lt;tr&gt;&lt;td&gt;&lt;b&gt;Longitude&lt;/b&gt;&lt;/td&gt;&lt;td&gt;21.182774°&lt;/td&gt;&lt;/tr&gt;
+        &lt;tr&gt;&lt;td&gt;&lt;b&gt;Observations&lt;/b&gt;&lt;/td&gt;&lt;td&gt;13.0&lt;/td&gt;&lt;/tr&gt;
+        &lt;tr&gt;&lt;td&gt;&lt;b&gt;Probable Area&lt;/b&gt;&lt;/td&gt;&lt;td&gt;3.14 km²&lt;/td&gt;&lt;/tr&gt;
+        &lt;/table&gt;
+        </description>
+        <styleUrl>#S-BandPointStyle</styleUrl>
+        <Point>
+          <coordinates>21.182774,-1.574089,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Emitter 9.0</name>
+        <description>
+        &lt;h3&gt;Emitter 9.0 Details&lt;/h3&gt;
+        &lt;table border=&quot;1&quot;&gt;
+        &lt;tr&gt;&lt;td&gt;&lt;b&gt;Frequency Band&lt;/b&gt;&lt;/td&gt;&lt;td&gt;S-Band&lt;/td&gt;&lt;/tr&gt;
+        &lt;tr&gt;&lt;td&gt;&lt;b&gt;Frequency&lt;/b&gt;&lt;/td&gt;&lt;td&gt;3145.2 MHz&lt;/td&gt;&lt;/tr&gt;
+        &lt;tr&gt;&lt;td&gt;&lt;b&gt;Pulse Width&lt;/b&gt;&lt;/td&gt;&lt;td&gt;14.552 μs&lt;/td&gt;&lt;/tr&gt;
+        &lt;tr&gt;&lt;td&gt;&lt;b&gt;Latitude&lt;/b&gt;&lt;/td&gt;&lt;td&gt;-1.567613°&lt;/td&gt;&lt;/tr&gt;
+        &lt;tr&gt;&lt;td&gt;&lt;b&gt;Longitude&lt;/b&gt;&lt;/td&gt;&lt;td&gt;16.954696°&lt;/td&gt;&lt;/tr&gt;
+        &lt;tr&gt;&lt;td&gt;&lt;b&gt;Observations&lt;/b&gt;&lt;/td&gt;&lt;td&gt;27.0&lt;/td&gt;&lt;/tr&gt;
+        &lt;tr&gt;&lt;td&gt;&lt;b&gt;Probable Area&lt;/b&gt;&lt;/td&gt;&lt;td&gt;3.14 km²&lt;/td&gt;&lt;/tr&gt;
+        &lt;/table&gt;
+        </description>
+        <styleUrl>#S-BandPointStyle</styleUrl>
+        <Point>
+          <coordinates>16.954696,-1.567613,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Emitter 10.0</name>
+        <description>
+        &lt;h3&gt;Emitter 10.0 Details&lt;/h3&gt;
+        &lt;table border=&quot;1&quot;&gt;
+        &lt;tr&gt;&lt;td&gt;&lt;b&gt;Frequency Band&lt;/b&gt;&lt;/td&gt;&lt;td&gt;S-Band&lt;/td&gt;&lt;/tr&gt;
+        &lt;tr&gt;&lt;td&gt;&lt;b&gt;Frequency&lt;/b&gt;&lt;/td&gt;&lt;td&gt;3030.4 MHz&lt;/td&gt;&lt;/tr&gt;
+        &lt;tr&gt;&lt;td&gt;&lt;b&gt;Pulse Width&lt;/b&gt;&lt;/td&gt;&lt;td&gt;11.940 μs&lt;/td&gt;&lt;/tr&gt;
+        &lt;tr&gt;&lt;td&gt;&lt;b&gt;Latitude&lt;/b&gt;&lt;/td&gt;&lt;td&gt;-1.470508°&lt;/td&gt;&lt;/tr&gt;
+        &lt;tr&gt;&lt;td&gt;&lt;b&gt;Longitude&lt;/b&gt;&lt;/td&gt;&lt;td&gt;19.931882°&lt;/td&gt;&lt;/tr&gt;
+        &lt;tr&gt;&lt;td&gt;&lt;b&gt;Observations&lt;/b&gt;&lt;/td&gt;&lt;td&gt;15.0&lt;/td&gt;&lt;/tr&gt;
+        &lt;tr&gt;&lt;td&gt;&lt;b&gt;Probable Area&lt;/b&gt;&lt;/td&gt;&lt;td&gt;3.14 km²&lt;/td&gt;&lt;/tr&gt;
+        &lt;/table&gt;
+        </description>
+        <styleUrl>#S-BandPointStyle</styleUrl>
+        <Point>
+          <coordinates>19.931882,-1.470508,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Emitter 11.0</name>
+        <description>
+        &lt;h3&gt;Emitter 11.0 Details&lt;/h3&gt;
+        &lt;table border=&quot;1&quot;&gt;
+        &lt;tr&gt;&lt;td&gt;&lt;b&gt;Frequency Band&lt;/b&gt;&lt;/td&gt;&lt;td&gt;S-Band&lt;/td&gt;&lt;/tr&gt;
+        &lt;tr&gt;&lt;td&gt;&lt;b&gt;Frequency&lt;/b&gt;&lt;/td&gt;&lt;td&gt;3042.2 MHz&lt;/td&gt;&lt;/tr&gt;
+        &lt;tr&gt;&lt;td&gt;&lt;b&gt;Pulse Width&lt;/b&gt;&lt;/td&gt;&lt;td&gt;14.944 μs&lt;/td&gt;&lt;/tr&gt;
+        &lt;tr&gt;&lt;td&gt;&lt;b&gt;Latitude&lt;/b&gt;&lt;/td&gt;&lt;td&gt;0.319875°&lt;/td&gt;&lt;/tr&gt;
+        &lt;tr&gt;&lt;td&gt;&lt;b&gt;Longitude&lt;/b&gt;&lt;/td&gt;&lt;td&gt;19.439394°&lt;/td&gt;&lt;/tr&gt;
+        &lt;tr&gt;&lt;td&gt;&lt;b&gt;Observations&lt;/b&gt;&lt;/td&gt;&lt;td&gt;27.0&lt;/td&gt;&lt;/tr&gt;
+        &lt;tr&gt;&lt;td&gt;&lt;b&gt;Probable Area&lt;/b&gt;&lt;/td&gt;&lt;td&gt;3.14 km²&lt;/td&gt;&lt;/tr&gt;
+        &lt;/table&gt;
+        </description>
+        <styleUrl>#S-BandPointStyle</styleUrl>
+        <Point>
+          <coordinates>19.439394,0.319875,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Emitter 12.0</name>
+        <description>
+        &lt;h3&gt;Emitter 12.0 Details&lt;/h3&gt;
+        &lt;table border=&quot;1&quot;&gt;
+        &lt;tr&gt;&lt;td&gt;&lt;b&gt;Frequency Band&lt;/b&gt;&lt;/td&gt;&lt;td&gt;S-Band&lt;/td&gt;&lt;/tr&gt;
+        &lt;tr&gt;&lt;td&gt;&lt;b&gt;Frequency&lt;/b&gt;&lt;/td&gt;&lt;td&gt;3046.2 MHz&lt;/td&gt;&lt;/tr&gt;
+        &lt;tr&gt;&lt;td&gt;&lt;b&gt;Pulse Width&lt;/b&gt;&lt;/td&gt;&lt;td&gt;13.983 μs&lt;/td&gt;&lt;/tr&gt;
+        &lt;tr&gt;&lt;td&gt;&lt;b&gt;Latitude&lt;/b&gt;&lt;/td&gt;&lt;td&gt;0.795775°&lt;/td&gt;&lt;/tr&gt;
+        &lt;tr&gt;&lt;td&gt;&lt;b&gt;Longitude&lt;/b&gt;&lt;/td&gt;&lt;td&gt;15.150791°&lt;/td&gt;&lt;/tr&gt;
+        &lt;tr&gt;&lt;td&gt;&lt;b&gt;Observations&lt;/b&gt;&lt;/td&gt;&lt;td&gt;18.0&lt;/td&gt;&lt;/tr&gt;
+        &lt;tr&gt;&lt;td&gt;&lt;b&gt;Probable Area&lt;/b&gt;&lt;/td&gt;&lt;td&gt;3.14 km²&lt;/td&gt;&lt;/tr&gt;
+        &lt;/table&gt;
+        </description>
+        <styleUrl>#S-BandPointStyle</styleUrl>
+        <Point>
+          <coordinates>15.150791,0.795775,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Emitter 13.0</name>
+        <description>
+        &lt;h3&gt;Emitter 13.0 Details&lt;/h3&gt;
+        &lt;table border=&quot;1&quot;&gt;
+        &lt;tr&gt;&lt;td&gt;&lt;b&gt;Frequency Band&lt;/b&gt;&lt;/td&gt;&lt;td&gt;S-Band&lt;/td&gt;&lt;/tr&gt;
+        &lt;tr&gt;&lt;td&gt;&lt;b&gt;Frequency&lt;/b&gt;&lt;/td&gt;&lt;td&gt;3149.9 MHz&lt;/td&gt;&lt;/tr&gt;
+        &lt;tr&gt;&lt;td&gt;&lt;b&gt;Pulse Width&lt;/b&gt;&lt;/td&gt;&lt;td&gt;15.429 μs&lt;/td&gt;&lt;/tr&gt;
+        &lt;tr&gt;&lt;td&gt;&lt;b&gt;Latitude&lt;/b&gt;&lt;/td&gt;&lt;td&gt;-3.933780°&lt;/td&gt;&lt;/tr&gt;
+        &lt;tr&gt;&lt;td&gt;&lt;b&gt;Longitude&lt;/b&gt;&lt;/td&gt;&lt;td&gt;21.555203°&lt;/td&gt;&lt;/tr&gt;
+        &lt;tr&gt;&lt;td&gt;&lt;b&gt;Observations&lt;/b&gt;&lt;/td&gt;&lt;td&gt;14.0&lt;/td&gt;&lt;/tr&gt;
+        &lt;tr&gt;&lt;td&gt;&lt;b&gt;Probable Area&lt;/b&gt;&lt;/td&gt;&lt;td&gt;3.14 km²&lt;/td&gt;&lt;/tr&gt;
+        &lt;/table&gt;
+        </description>
+        <styleUrl>#S-BandPointStyle</styleUrl>
+        <Point>
+          <coordinates>21.555203,-3.93378,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Emitter 14.0</name>
+        <description>
+        &lt;h3&gt;Emitter 14.0 Details&lt;/h3&gt;
+        &lt;table border=&quot;1&quot;&gt;
+        &lt;tr&gt;&lt;td&gt;&lt;b&gt;Frequency Band&lt;/b&gt;&lt;/td&gt;&lt;td&gt;S-Band&lt;/td&gt;&lt;/tr&gt;
+        &lt;tr&gt;&lt;td&gt;&lt;b&gt;Frequency&lt;/b&gt;&lt;/td&gt;&lt;td&gt;3162.3 MHz&lt;/td&gt;&lt;/tr&gt;
+        &lt;tr&gt;&lt;td&gt;&lt;b&gt;Pulse Width&lt;/b&gt;&lt;/td&gt;&lt;td&gt;13.231 μs&lt;/td&gt;&lt;/tr&gt;
+        &lt;tr&gt;&lt;td&gt;&lt;b&gt;Latitude&lt;/b&gt;&lt;/td&gt;&lt;td&gt;-0.988353°&lt;/td&gt;&lt;/tr&gt;
+        &lt;tr&gt;&lt;td&gt;&lt;b&gt;Longitude&lt;/b&gt;&lt;/td&gt;&lt;td&gt;21.456975°&lt;/td&gt;&lt;/tr&gt;
+        &lt;tr&gt;&lt;td&gt;&lt;b&gt;Observations&lt;/b&gt;&lt;/td&gt;&lt;td&gt;13.0&lt;/td&gt;&lt;/tr&gt;
+        &lt;tr&gt;&lt;td&gt;&lt;b&gt;Probable Area&lt;/b&gt;&lt;/td&gt;&lt;td&gt;3.14 km²&lt;/td&gt;&lt;/tr&gt;
+        &lt;/table&gt;
+        </description>
+        <styleUrl>#S-BandPointStyle</styleUrl>
+        <Point>
+          <coordinates>21.456975,-0.988353,0</coordinates>
+        </Point>
+      </Placemark>
+    </Folder>
+    <Folder>
+      <name>Probable Areas</name>
+      <Placemark>
+        <name>Probable Area 1.0</name>
+        <description>
+        &lt;h3&gt;Probable Area 1.0&lt;/h3&gt;
+        &lt;p&gt;&lt;b&gt;Center:&lt;/b&gt; -3.825388°, 19.908685°&lt;/p&gt;
+        &lt;p&gt;&lt;b&gt;Radius:&lt;/b&gt; 1.0 km&lt;/p&gt;
+        &lt;p&gt;&lt;b&gt;Area:&lt;/b&gt; 3.14 km²&lt;/p&gt;
+        &lt;p&gt;&lt;b&gt;Confidence:&lt;/b&gt; 95%&lt;/p&gt;
+        </description>
+        <styleUrl>#L-BandPolyStyle</styleUrl>
+        <Polygon>
+          <extrude>1</extrude>
+          <outerBoundaryIs>
+            <LinearRing>
+              <coordinates>19.908685,-3.8163947839408126,0 19.910250142711593,-3.816531411100398,0 19.911767729353897,-3.816937141232048,0 19.913191648824718,-3.8175996464310216,0 19.914478636051474,-3.818498796812091,0 19.915589586578527,-3.81960727214592,0 19.916490744736283,-3.820891391970406,0 19.91715472929012,-3.822312138954478,0 19.917561365405373,-3.823826344419957,0 19.917698297649437,-3.825388,0 19.917561365405373,-3.8269496555800426,0 19.91715472929012,-3.8284638610455217,0 19.916490744736283,-3.8298846080295936,0 19.915589586578527,-3.8311687278540796,0 19.914478636051474,-3.8322772031879087,0 19.913191648824718,-3.833176353568978,0 19.911767729353897,-3.8338388587679515,0 19.910250142711593,-3.8342445888996015,0 19.908685,-3.834381216059187,0 19.907119857288404,-3.8342445888996015,0 19.9056022706461,-3.8338388587679515,0 19.90417835117528,-3.833176353568978,0 19.902891363948523,-3.8322772031879087,0 19.90178041342147,-3.8311687278540796,0 19.900879255263714,-3.8298846080295936,0 19.900215270709875,-3.8284638610455217,0 19.899808634594624,-3.8269496555800426,0 19.89967170235056,-3.825388,0 19.899808634594624,-3.823826344419957,0 19.900215270709875,-3.822312138954478,0 19.900879255263714,-3.820891391970406,0 19.90178041342147,-3.81960727214592,0 19.902891363948523,-3.818498796812091,0 19.90417835117528,-3.8175996464310216,0 19.9056022706461,-3.816937141232048,0 19.907119857288404,-3.816531411100398,0 19.908685,-3.8163947839408126,0</coordinates>
+            </LinearRing>
+          </outerBoundaryIs>
+        </Polygon>
+      </Placemark>
+      <Placemark>
+        <name>Probable Area 2.0</name>
+        <description>
+        &lt;h3&gt;Probable Area 2.0&lt;/h3&gt;
+        &lt;p&gt;&lt;b&gt;Center:&lt;/b&gt; -1.293230°, 20.052359°&lt;/p&gt;
+        &lt;p&gt;&lt;b&gt;Radius:&lt;/b&gt; 1.0 km&lt;/p&gt;
+        &lt;p&gt;&lt;b&gt;Area:&lt;/b&gt; 3.14 km²&lt;/p&gt;
+        &lt;p&gt;&lt;b&gt;Confidence:&lt;/b&gt; 95%&lt;/p&gt;
+        </description>
+        <styleUrl>#S-BandPolyStyle</styleUrl>
+        <Polygon>
+          <extrude>1</extrude>
+          <outerBoundaryIs>
+            <LinearRing>
+              <coordinates>20.052359,-1.2842367839408129,0 20.053921053461533,-1.2843734111003986,0 20.055435644719076,-1.2847791412320484,0 20.056856753683686,-1.2854416464310217,0 20.05814120067859,-1.2863407968120912,0 20.05924995843181,-1.2874492721459205,0 20.060149337900075,-1.2887333919704065,0 20.060812011893344,-1.2901541389544782,0 20.061217845397668,-1.2916683444199573,0 20.061354507367373,-1.29323,0 20.061217845397668,-1.294791655580043,0 20.060812011893344,-1.296305861045522,0 20.060149337900075,-1.2977266080295937,0 20.05924995843181,-1.2990107278540797,0 20.05814120067859,-1.300119203187909,0 20.056856753683686,-1.3010183535689785,0 20.055435644719076,-1.3016808587679518,0 20.053921053461533,-1.3020865888996016,0 20.052359,-1.3022232160591873,0 20.050796946538465,-1.3020865888996016,0 20.049282355280923,-1.3016808587679518,0 20.047861246316312,-1.3010183535689785,0 20.046576799321407,-1.300119203187909,0 20.04546804156819,-1.2990107278540797,0 20.044568662099923,-1.2977266080295937,0 20.043905988106655,-1.296305861045522,0 20.04350015460233,-1.294791655580043,0 20.043363492632626,-1.29323,0 20.04350015460233,-1.2916683444199573,0 20.043905988106655,-1.2901541389544782,0 20.044568662099923,-1.2887333919704065,0 20.04546804156819,-1.2874492721459205,0 20.046576799321407,-1.2863407968120912,0 20.047861246316312,-1.2854416464310217,0 20.049282355280923,-1.2847791412320484,0 20.050796946538465,-1.2843734111003986,0 20.052359,-1.2842367839408129,0</coordinates>
+            </LinearRing>
+          </outerBoundaryIs>
+        </Polygon>
+      </Placemark>
+      <Placemark>
+        <name>Probable Area 3.0</name>
+        <description>
+        &lt;h3&gt;Probable Area 3.0&lt;/h3&gt;
+        &lt;p&gt;&lt;b&gt;Center:&lt;/b&gt; -2.364426°, 20.127548°&lt;/p&gt;
+        &lt;p&gt;&lt;b&gt;Radius:&lt;/b&gt; 1.0 km&lt;/p&gt;
+        &lt;p&gt;&lt;b&gt;Area:&lt;/b&gt; 3.14 km²&lt;/p&gt;
+        &lt;p&gt;&lt;b&gt;Confidence:&lt;/b&gt; 95%&lt;/p&gt;
+        </description>
+        <styleUrl>#S-BandPolyStyle</styleUrl>
+        <Polygon>
+          <extrude>1</extrude>
+          <outerBoundaryIs>
+            <LinearRing>
+              <coordinates>20.127548,-2.3554327839408127,0 20.12911098624805,-2.355569411100398,0 20.130626481949864,-2.355975141232048,0 20.13204843953542,-2.3566376464310217,0 20.133333653543023,-2.357536796812091,0 20.134443073395403,-2.35864527214592,0 20.135342989931736,-2.359929391970406,0 20.136006059643453,-2.361350138954478,0 20.136412135492886,-2.362864344419957,0 20.136548879070837,-2.364426,0 20.136412135492886,-2.3659876555800428,0 20.136006059643453,-2.367501861045522,0 20.135342989931736,-2.3689226080295938,0 20.134443073395403,-2.3702067278540797,0 20.133333653543023,-2.371315203187909,0 20.13204843953542,-2.372214353568978,0 20.130626481949864,-2.3728768587679516,0 20.12911098624805,-2.3732825888996016,0 20.127548,-2.373419216059187,0 20.12598501375195,-2.3732825888996016,0 20.124469518050137,-2.3728768587679516,0 20.12304756046458,-2.372214353568978,0 20.12176234645698,-2.371315203187909,0 20.1206529266046,-2.3702067278540797,0 20.119753010068266,-2.3689226080295938,0 20.11908994035655,-2.367501861045522,0 20.118683864507116,-2.3659876555800428,0 20.118547120929165,-2.364426,0 20.118683864507116,-2.362864344419957,0 20.11908994035655,-2.361350138954478,0 20.119753010068266,-2.359929391970406,0 20.1206529266046,-2.35864527214592,0 20.12176234645698,-2.357536796812091,0 20.12304756046458,-2.3566376464310217,0 20.124469518050137,-2.355975141232048,0 20.12598501375195,-2.355569411100398,0 20.127548,-2.3554327839408127,0</coordinates>
+            </LinearRing>
+          </outerBoundaryIs>
+        </Polygon>
+      </Placemark>
+      <Placemark>
+        <name>Probable Area 4.0</name>
+        <description>
+        &lt;h3&gt;Probable Area 4.0&lt;/h3&gt;
+        &lt;p&gt;&lt;b&gt;Center:&lt;/b&gt; -0.849390°, 20.462988°&lt;/p&gt;
+        &lt;p&gt;&lt;b&gt;Radius:&lt;/b&gt; 1.0 km&lt;/p&gt;
+        &lt;p&gt;&lt;b&gt;Area:&lt;/b&gt; 3.14 km²&lt;/p&gt;
+        &lt;p&gt;&lt;b&gt;Confidence:&lt;/b&gt; 95%&lt;/p&gt;
+        </description>
+        <styleUrl>#S-BandPolyStyle</styleUrl>
+        <Polygon>
+          <extrude>1</extrude>
+          <outerBoundaryIs>
+            <LinearRing>
+              <coordinates>20.462988,-0.8403967839408126,0 20.464549827198525,-0.8405334111003985,0 20.466064199067944,-0.8409391412320484,0 20.467485102185314,-0.8416016464310216,0 20.46876936312843,-0.8425007968120912,0 20.4698779602784,-0.8436092721459204,0 20.470777209471795,-0.8448933919704064,0 20.47143978747692,-0.846314138954478,0 20.471845562196375,-0.8478283444199571,0 20.471982204370633,-0.84939,0 20.471845562196375,-0.8509516555800428,0 20.47143978747692,-0.8524658610455219,0 20.470777209471795,-0.8538866080295936,0 20.4698779602784,-0.8551707278540795,0 20.46876936312843,-0.8562792031879087,0 20.467485102185314,-0.8571783535689783,0 20.466064199067944,-0.8578408587679516,0 20.464549827198525,-0.8582465888996015,0 20.462988,-0.8583832160591873,0 20.461426172801474,-0.8582465888996015,0 20.459911800932055,-0.8578408587679516,0 20.458490897814684,-0.8571783535689783,0 20.457206636871568,-0.8562792031879087,0 20.4560980397216,-0.8551707278540795,0 20.455198790528204,-0.8538866080295936,0 20.454536212523077,-0.8524658610455219,0 20.454130437803624,-0.8509516555800428,0 20.453993795629366,-0.84939,0 20.454130437803624,-0.8478283444199571,0 20.454536212523077,-0.846314138954478,0 20.455198790528204,-0.8448933919704064,0 20.4560980397216,-0.8436092721459204,0 20.457206636871568,-0.8425007968120912,0 20.458490897814684,-0.8416016464310216,0 20.459911800932055,-0.8409391412320484,0 20.461426172801474,-0.8405334111003985,0 20.462988,-0.8403967839408126,0</coordinates>
+            </LinearRing>
+          </outerBoundaryIs>
+        </Polygon>
+      </Placemark>
+      <Placemark>
+        <name>Probable Area 5.0</name>
+        <description>
+        &lt;h3&gt;Probable Area 5.0&lt;/h3&gt;
+        &lt;p&gt;&lt;b&gt;Center:&lt;/b&gt; -0.706412°, 22.901150°&lt;/p&gt;
+        &lt;p&gt;&lt;b&gt;Radius:&lt;/b&gt; 1.0 km&lt;/p&gt;
+        &lt;p&gt;&lt;b&gt;Area:&lt;/b&gt; 3.14 km²&lt;/p&gt;
+        &lt;p&gt;&lt;b&gt;Confidence:&lt;/b&gt; 95%&lt;/p&gt;
+        </description>
+        <styleUrl>#S-BandPolyStyle</styleUrl>
+        <Polygon>
+          <extrude>1</extrude>
+          <outerBoundaryIs>
+            <LinearRing>
+              <coordinates>22.90115,-0.6974187839408127,0 22.902711774280842,-0.6975554111003985,0 22.904226094840457,-0.6979611412320484,0 22.905646949814923,-0.6986236464310217,0 22.906931167244828,-0.6995227968120913,0 22.90803972683341,-0.7006312721459205,0 22.908938945558532,-0.7019153919704064,0 22.909601501114253,-0.7033361389544781,0 22.910007262085283,-0.7048503444199572,0 22.910143899629844,-0.706412,0 22.910007262085283,-0.7079736555800429,0 22.909601501114253,-0.709487861045522,0 22.908938945558532,-0.7109086080295937,0 22.90803972683341,-0.7121927278540796,0 22.906931167244828,-0.7133012031879088,0 22.905646949814923,-0.7142003535689784,0 22.904226094840457,-0.7148628587679516,0 22.902711774280842,-0.7152685888996015,0 22.90115,-0.7154052160591874,0 22.89958822571916,-0.7152685888996015,0 22.898073905159546,-0.7148628587679516,0 22.89665305018508,-0.7142003535689784,0 22.895368832755175,-0.7133012031879088,0 22.89426027316659,-0.7121927278540796,0 22.89336105444147,-0.7109086080295937,0 22.89269849888575,-0.709487861045522,0 22.89229273791472,-0.7079736555800429,0 22.89215610037016,-0.706412,0 22.89229273791472,-0.7048503444199572,0 22.89269849888575,-0.7033361389544781,0 22.89336105444147,-0.7019153919704064,0 22.89426027316659,-0.7006312721459205,0 22.895368832755175,-0.6995227968120913,0 22.89665305018508,-0.6986236464310217,0 22.898073905159546,-0.6979611412320484,0 22.89958822571916,-0.6975554111003985,0 22.90115,-0.6974187839408127,0</coordinates>
+            </LinearRing>
+          </outerBoundaryIs>
+        </Polygon>
+      </Placemark>
+      <Placemark>
+        <name>Probable Area 6.0</name>
+        <description>
+        &lt;h3&gt;Probable Area 6.0&lt;/h3&gt;
+        &lt;p&gt;&lt;b&gt;Center:&lt;/b&gt; 0.405763°, 20.404373°&lt;/p&gt;
+        &lt;p&gt;&lt;b&gt;Radius:&lt;/b&gt; 1.0 km&lt;/p&gt;
+        &lt;p&gt;&lt;b&gt;Area:&lt;/b&gt; 3.14 km²&lt;/p&gt;
+        &lt;p&gt;&lt;b&gt;Confidence:&lt;/b&gt; 95%&lt;/p&gt;
+        </description>
+        <styleUrl>#S-BandPolyStyle</styleUrl>
+        <Polygon>
+          <extrude>1</extrude>
+          <outerBoundaryIs>
+            <LinearRing>
+              <coordinates>20.404373,0.4147562160591873,0 20.405934694741962,0.41461958889960154,0 20.407448938179442,0.41421385876795164,0 20.40886972079184,0.4135513535689784,0 20.410153872818434,0.4126522031879088,0 20.411262375949697,0.4115437278540796,0 20.412161548878924,0.41025960802959366,0 20.41282407069166,0.4088388610455219,0 20.413229810997876,0.4073246555800428,0 20.413366441583687,0.405763,0 20.413229810997876,0.40420134441995714,0 20.41282407069166,0.40268713895447805,0 20.412161548878924,0.4012663919704063,0 20.411262375949697,0.39998227214592036,0 20.410153872818434,0.3988737968120912,0 20.40886972079184,0.3979746464310216,0 20.407448938179442,0.39731214123204833,0 20.405934694741962,0.3969064111003984,0 20.404373,0.3967697839408127,0 20.402811305258037,0.3969064111003984,0 20.401297061820557,0.39731214123204833,0 20.399876279208158,0.3979746464310216,0 20.398592127181566,0.3988737968120912,0 20.397483624050302,0.39998227214592036,0 20.396584451121075,0.4012663919704063,0 20.39592192930834,0.40268713895447805,0 20.395516189002123,0.40420134441995714,0 20.395379558416312,0.405763,0 20.395516189002123,0.4073246555800428,0 20.39592192930834,0.4088388610455219,0 20.396584451121075,0.4102596080295936,0 20.397483624050302,0.4115437278540796,0 20.398592127181566,0.4126522031879088,0 20.399876279208158,0.4135513535689784,0 20.401297061820557,0.41421385876795164,0 20.402811305258037,0.41461958889960154,0 20.404373,0.4147562160591873,0</coordinates>
+            </LinearRing>
+          </outerBoundaryIs>
+        </Polygon>
+      </Placemark>
+      <Placemark>
+        <name>Probable Area 7.0</name>
+        <description>
+        &lt;h3&gt;Probable Area 7.0&lt;/h3&gt;
+        &lt;p&gt;&lt;b&gt;Center:&lt;/b&gt; -1.073089°, 20.956145°&lt;/p&gt;
+        &lt;p&gt;&lt;b&gt;Radius:&lt;/b&gt; 1.0 km&lt;/p&gt;
+        &lt;p&gt;&lt;b&gt;Area:&lt;/b&gt; 3.14 km²&lt;/p&gt;
+        &lt;p&gt;&lt;b&gt;Confidence:&lt;/b&gt; 95%&lt;/p&gt;
+        </description>
+        <styleUrl>#S-BandPolyStyle</styleUrl>
+        <Polygon>
+          <extrude>1</extrude>
+          <outerBoundaryIs>
+            <LinearRing>
+              <coordinates>20.956145,-1.0640957839408127,0 20.957706929513424,-1.0642324111003985,0 20.959221400588962,-1.0646381412320483,0 20.960642396789336,-1.0653006464310215,0 20.96192674186406,-1.066199796812091,0 20.963035411637943,-1.0673082721459204,0 20.963934719740926,-1.0685923919704063,0 20.964597341151368,-1.070013138954478,0 20.965003142453018,-1.0715273444199571,0 20.965139793578672,-1.073089,0 20.965003142453018,-1.0746506555800428,0 20.964597341151368,-1.076164861045522,0 20.963934719740926,-1.0775856080295936,0 20.963035411637943,-1.0788697278540795,0 20.96192674186406,-1.0799782031879088,0 20.960642396789336,-1.0808773535689784,0 20.959221400588962,-1.0815398587679517,0 20.957706929513424,-1.0819455888996015,0 20.956145,-1.0820822160591872,0 20.954583070486574,-1.0819455888996015,0 20.953068599411036,-1.0815398587679517,0 20.951647603210663,-1.0808773535689784,0 20.95036325813594,-1.0799782031879088,0 20.949254588362056,-1.0788697278540795,0 20.948355280259072,-1.0775856080295936,0 20.94769265884863,-1.076164861045522,0 20.94728685754698,-1.0746506555800428,0 20.947150206421327,-1.073089,0 20.94728685754698,-1.0715273444199571,0 20.94769265884863,-1.070013138954478,0 20.948355280259072,-1.0685923919704063,0 20.949254588362056,-1.0673082721459204,0 20.95036325813594,-1.066199796812091,0 20.951647603210663,-1.0653006464310215,0 20.953068599411036,-1.0646381412320483,0 20.954583070486574,-1.0642324111003985,0 20.956145,-1.0640957839408127,0</coordinates>
+            </LinearRing>
+          </outerBoundaryIs>
+        </Polygon>
+      </Placemark>
+      <Placemark>
+        <name>Probable Area 8.0</name>
+        <description>
+        &lt;h3&gt;Probable Area 8.0&lt;/h3&gt;
+        &lt;p&gt;&lt;b&gt;Center:&lt;/b&gt; -1.574089°, 21.182774°&lt;/p&gt;
+        &lt;p&gt;&lt;b&gt;Radius:&lt;/b&gt; 1.0 km&lt;/p&gt;
+        &lt;p&gt;&lt;b&gt;Area:&lt;/b&gt; 3.14 km²&lt;/p&gt;
+        &lt;p&gt;&lt;b&gt;Confidence:&lt;/b&gt; 95%&lt;/p&gt;
+        </description>
+        <styleUrl>#S-BandPolyStyle</styleUrl>
+        <Polygon>
+          <extrude>1</extrude>
+          <outerBoundaryIs>
+            <LinearRing>
+              <coordinates>21.182774,-1.5650957839408128,0 21.18433624510903,-1.5652324111003986,0 21.185851022190956,-1.5656381412320484,0 21.18727230551066,-1.5663006464310216,0 21.188556910093673,-1.5671997968120912,0 21.189665803879787,-1.5683082721459205,0 21.190565293692433,-1.5695923919704065,0 21.19122804898882,-1.5710131389544781,0 21.191633932284635,-1.5725273444199572,0 21.191770611021322,-1.574089,0 21.191633932284635,-1.575650655580043,0 21.19122804898882,-1.577164861045522,0 21.190565293692433,-1.5785856080295937,0 21.189665803879787,-1.5798697278540796,0 21.188556910093673,-1.580978203187909,0 21.18727230551066,-1.5818773535689785,0 21.185851022190956,-1.5825398587679518,0 21.18433624510903,-1.5829455888996016,0 21.182774,-1.5830822160591873,0 21.181211754890967,-1.5829455888996016,0 21.17969697780904,-1.5825398587679518,0 21.178275694489336,-1.5818773535689785,0 21.176991089906323,-1.580978203187909,0 21.17588219612021,-1.5798697278540796,0 21.174982706307564,-1.5785856080295937,0 21.174319951011178,-1.577164861045522,0 21.173914067715362,-1.575650655580043,0 21.173777388978674,-1.574089,0 21.173914067715362,-1.5725273444199572,0 21.174319951011178,-1.5710131389544781,0 21.174982706307564,-1.5695923919704065,0 21.17588219612021,-1.5683082721459205,0 21.176991089906323,-1.5671997968120912,0 21.178275694489336,-1.5663006464310216,0 21.17969697780904,-1.5656381412320484,0 21.181211754890967,-1.5652324111003986,0 21.182774,-1.5650957839408128,0</coordinates>
+            </LinearRing>
+          </outerBoundaryIs>
+        </Polygon>
+      </Placemark>
+      <Placemark>
+        <name>Probable Area 9.0</name>
+        <description>
+        &lt;h3&gt;Probable Area 9.0&lt;/h3&gt;
+        &lt;p&gt;&lt;b&gt;Center:&lt;/b&gt; -1.567613°, 16.954696°&lt;/p&gt;
+        &lt;p&gt;&lt;b&gt;Radius:&lt;/b&gt; 1.0 km&lt;/p&gt;
+        &lt;p&gt;&lt;b&gt;Area:&lt;/b&gt; 3.14 km²&lt;/p&gt;
+        &lt;p&gt;&lt;b&gt;Confidence:&lt;/b&gt; 95%&lt;/p&gt;
+        </description>
+        <styleUrl>#S-BandPolyStyle</styleUrl>
+        <Polygon>
+          <extrude>1</extrude>
+          <outerBoundaryIs>
+            <LinearRing>
+              <coordinates>16.954696,-1.5586197839408127,0 16.956258240266706,-1.5587564111003984,0 16.95777301265344,-1.5591621412320482,0 16.95919429156774,-1.5598246464310215,0 16.960478892169004,-1.560723796812091,0 16.961587782518,-1.5618322721459204,0 16.96248726954259,-1.5631163919704063,0 16.963150022784703,-1.564537138954478,0 16.963555904822446,-1.566051344419957,0 16.963692583135487,-1.567613,0 16.963555904822446,-1.5691746555800428,0 16.963150022784703,-1.5706888610455219,0 16.96248726954259,-1.5721096080295935,0 16.961587782518,-1.5733937278540795,0 16.960478892169004,-1.5745022031879088,0 16.95919429156774,-1.5754013535689784,0 16.95777301265344,-1.5760638587679516,0 16.956258240266706,-1.5764695888996014,0 16.954696,-1.5766062160591872,0 16.95313375973329,-1.5764695888996014,0 16.951618987346556,-1.5760638587679516,0 16.950197708432256,-1.5754013535689784,0 16.948913107830993,-1.5745022031879088,0 16.947804217482,-1.5733937278540795,0 16.94690473045741,-1.5721096080295935,0 16.946241977215294,-1.5706888610455219,0 16.94583609517755,-1.5691746555800428,0 16.94569941686451,-1.567613,0 16.94583609517755,-1.566051344419957,0 16.946241977215294,-1.564537138954478,0 16.94690473045741,-1.5631163919704063,0 16.947804217482,-1.5618322721459204,0 16.948913107830993,-1.560723796812091,0 16.950197708432256,-1.5598246464310215,0 16.951618987346556,-1.5591621412320482,0 16.95313375973329,-1.5587564111003984,0 16.954696,-1.5586197839408127,0</coordinates>
+            </LinearRing>
+          </outerBoundaryIs>
+        </Polygon>
+      </Placemark>
+      <Placemark>
+        <name>Probable Area 10.0</name>
+        <description>
+        &lt;h3&gt;Probable Area 10.0&lt;/h3&gt;
+        &lt;p&gt;&lt;b&gt;Center:&lt;/b&gt; -1.470508°, 19.931882°&lt;/p&gt;
+        &lt;p&gt;&lt;b&gt;Radius:&lt;/b&gt; 1.0 km&lt;/p&gt;
+        &lt;p&gt;&lt;b&gt;Area:&lt;/b&gt; 3.14 km²&lt;/p&gt;
+        &lt;p&gt;&lt;b&gt;Confidence:&lt;/b&gt; 95%&lt;/p&gt;
+        </description>
+        <styleUrl>#S-BandPolyStyle</styleUrl>
+        <Polygon>
+          <extrude>1</extrude>
+          <outerBoundaryIs>
+            <LinearRing>
+              <coordinates>19.931882,-1.4615147839408127,0 19.93344417005471,-1.4616514111003984,0 19.9349588743628,-1.4620571412320482,0 19.93638008940035,-1.4627196464310215,0 19.937664632267612,-1.463618796812091,0 19.938773472779577,-1.4647272721459204,0 19.93967291937839,-1.4660113919704063,0 19.940335642834285,-1.467432138954478,0 19.94074150663041,-1.468946344419957,0 19.940878178800695,-1.470508,0 19.94074150663041,-1.4720696555800428,0 19.940335642834285,-1.4735838610455219,0 19.93967291937839,-1.4750046080295935,0 19.938773472779577,-1.4762887278540795,0 19.937664632267612,-1.4773972031879088,0 19.93638008940035,-1.4782963535689784,0 19.9349588743628,-1.4789588587679516,0 19.93344417005471,-1.4793645888996014,0 19.931882,-1.4795012160591872,0 19.930319829945294,-1.4793645888996014,0 19.928805125637204,-1.4789588587679516,0 19.927383910599655,-1.4782963535689784,0 19.92609936773239,-1.4773972031879088,0 19.924990527220427,-1.4762887278540795,0 19.924091080621615,-1.4750046080295935,0 19.92342835716572,-1.4735838610455219,0 19.923022493369594,-1.4720696555800428,0 19.92288582119931,-1.470508,0 19.923022493369594,-1.468946344419957,0 19.92342835716572,-1.467432138954478,0 19.924091080621615,-1.4660113919704063,0 19.924990527220427,-1.4647272721459204,0 19.92609936773239,-1.463618796812091,0 19.927383910599655,-1.4627196464310215,0 19.928805125637204,-1.4620571412320482,0 19.930319829945294,-1.4616514111003984,0 19.931882,-1.4615147839408127,0</coordinates>
+            </LinearRing>
+          </outerBoundaryIs>
+        </Polygon>
+      </Placemark>
+      <Placemark>
+        <name>Probable Area 11.0</name>
+        <description>
+        &lt;h3&gt;Probable Area 11.0&lt;/h3&gt;
+        &lt;p&gt;&lt;b&gt;Center:&lt;/b&gt; 0.319875°, 19.439394°&lt;/p&gt;
+        &lt;p&gt;&lt;b&gt;Radius:&lt;/b&gt; 1.0 km&lt;/p&gt;
+        &lt;p&gt;&lt;b&gt;Area:&lt;/b&gt; 3.14 km²&lt;/p&gt;
+        &lt;p&gt;&lt;b&gt;Confidence:&lt;/b&gt; 95%&lt;/p&gt;
+        </description>
+        <styleUrl>#S-BandPolyStyle</styleUrl>
+        <Polygon>
+          <extrude>1</extrude>
+          <outerBoundaryIs>
+            <LinearRing>
+              <coordinates>19.439394,0.3288682160591873,0 19.440955679917558,0.3287315888996016,0 19.44246990898107,0.3283258587679517,0 19.443890678106676,0.3276633535689784,0 19.44517481794344,0.32676420318790883,0 19.44628331055223,0.32565572785407965,0 19.447182474946043,0.3243716080295937,0 19.447844990469786,0.32295086104552195,0 19.44825072692451,0.32143665558004286,0 19.448387356213352,0.319875,0 19.44825072692451,0.3183133444199572,0 19.447844990469786,0.3167991389544781,0 19.447182474946043,0.31537839197040635,0 19.44628331055223,0.3140942721459204,0 19.44517481794344,0.3129857968120912,0 19.443890678106676,0.31208664643102163,0 19.44246990898107,0.31142414123204837,0 19.440955679917558,0.31101841110039846,0 19.439394,0.31088178394081273,0 19.437832320082443,0.31101841110039846,0 19.43631809101893,0.31142414123204837,0 19.434897321893324,0.31208664643102163,0 19.43361318205656,0.3129857968120912,0 19.43250468944777,0.3140942721459204,0 19.431605525053957,0.31537839197040635,0 19.430943009530214,0.3167991389544781,0 19.43053727307549,0.3183133444199572,0 19.430400643786648,0.319875,0 19.43053727307549,0.32143665558004286,0 19.430943009530214,0.32295086104552195,0 19.431605525053957,0.32437160802959364,0 19.43250468944777,0.32565572785407965,0 19.43361318205656,0.32676420318790883,0 19.434897321893324,0.3276633535689784,0 19.43631809101893,0.3283258587679517,0 19.437832320082443,0.3287315888996016,0 19.439394,0.3288682160591873,0</coordinates>
+            </LinearRing>
+          </outerBoundaryIs>
+        </Polygon>
+      </Placemark>
+      <Placemark>
+        <name>Probable Area 12.0</name>
+        <description>
+        &lt;h3&gt;Probable Area 12.0&lt;/h3&gt;
+        &lt;p&gt;&lt;b&gt;Center:&lt;/b&gt; 0.795775°, 15.150791°&lt;/p&gt;
+        &lt;p&gt;&lt;b&gt;Radius:&lt;/b&gt; 1.0 km&lt;/p&gt;
+        &lt;p&gt;&lt;b&gt;Area:&lt;/b&gt; 3.14 km²&lt;/p&gt;
+        &lt;p&gt;&lt;b&gt;Confidence:&lt;/b&gt; 95%&lt;/p&gt;
+        </description>
+        <styleUrl>#S-BandPolyStyle</styleUrl>
+        <Polygon>
+          <extrude>1</extrude>
+          <outerBoundaryIs>
+            <LinearRing>
+              <coordinates>15.150791,0.8047682160591874,0 15.152352806214903,0.8046315888996015,0 15.153867157738278,0.8042258587679516,0 15.155288041765386,0.8035633535689783,0 15.156572285454066,0.8026642031879088,0 15.157680867709695,0.8015557278540796,0 15.158580104821407,0.8002716080295936,0 15.159242673924597,0.7988508610455219,0 15.159648443192342,0.7973366555800429,0 15.159785083530771,0.795775,0 15.159648443192342,0.7942133444199572,0 15.159242673924597,0.7926991389544781,0 15.158580104821407,0.7912783919704064,0 15.157680867709695,0.7899942721459204,0 15.156572285454066,0.7888857968120913,0 15.155288041765386,0.7879866464310217,0 15.153867157738278,0.7873241412320484,0 15.152352806214903,0.7869184111003985,0 15.150791,0.7867817839408127,0 15.149229193785096,0.7869184111003985,0 15.147714842261722,0.7873241412320484,0 15.146293958234613,0.7879866464310217,0 15.145009714545933,0.7888857968120913,0 15.143901132290305,0.7899942721459204,0 15.143001895178593,0.7912783919704064,0 15.142339326075403,0.7926991389544781,0 15.141933556807658,0.7942133444199572,0 15.141796916469229,0.795775,0 15.141933556807658,0.7973366555800429,0 15.142339326075403,0.7988508610455219,0 15.143001895178593,0.8002716080295936,0 15.143901132290305,0.8015557278540796,0 15.145009714545933,0.8026642031879088,0 15.146293958234613,0.8035633535689783,0 15.147714842261722,0.8042258587679516,0 15.149229193785096,0.8046315888996015,0 15.150791,0.8047682160591874,0</coordinates>
+            </LinearRing>
+          </outerBoundaryIs>
+        </Polygon>
+      </Placemark>
+      <Placemark>
+        <name>Probable Area 13.0</name>
+        <description>
+        &lt;h3&gt;Probable Area 13.0&lt;/h3&gt;
+        &lt;p&gt;&lt;b&gt;Center:&lt;/b&gt; -3.933780°, 21.555203°&lt;/p&gt;
+        &lt;p&gt;&lt;b&gt;Radius:&lt;/b&gt; 1.0 km&lt;/p&gt;
+        &lt;p&gt;&lt;b&gt;Area:&lt;/b&gt; 3.14 km²&lt;/p&gt;
+        &lt;p&gt;&lt;b&gt;Confidence:&lt;/b&gt; 95%&lt;/p&gt;
+        </description>
+        <styleUrl>#S-BandPolyStyle</styleUrl>
+        <Polygon>
+          <extrude>1</extrude>
+          <outerBoundaryIs>
+            <LinearRing>
+              <coordinates>21.555203,-3.924786783940813,0 21.55676834352074,-3.9249234111003983,0 21.55828612487071,-3.9253291412320483,0 21.559710227031616,-3.925991646431022,0 21.56099737937993,-3.926890796812091,0 21.562108472442887,-3.9279992721459203,0 21.563009746220004,-3.929283391970406,0 21.56367381596363,-3.930704138954478,0 21.56408050425064,-3.932218344419957,0 21.56421745406323,-3.93378,0 21.56408050425064,-3.935341655580043,0 21.56367381596363,-3.936855861045522,0 21.563009746220004,-3.938276608029594,0 21.562108472442887,-3.93956072785408,0 21.56099737937993,-3.940669203187909,0 21.559710227031616,-3.9415683535689783,0 21.55828612487071,-3.9422308587679518,0 21.55676834352074,-3.942636588899602,0 21.555203,-3.9427732160591873,0 21.553637656479257,-3.942636588899602,0 21.55211987512929,-3.9422308587679518,0 21.550695772968382,-3.9415683535689783,0 21.549408620620067,-3.940669203187909,0 21.54829752755711,-3.93956072785408,0 21.547396253779993,-3.938276608029594,0 21.54673218403637,-3.936855861045522,0 21.546325495749358,-3.935341655580043,0 21.54618854593677,-3.93378,0 21.546325495749358,-3.932218344419957,0 21.54673218403637,-3.930704138954478,0 21.547396253779993,-3.929283391970406,0 21.54829752755711,-3.9279992721459203,0 21.549408620620067,-3.926890796812091,0 21.550695772968382,-3.925991646431022,0 21.55211987512929,-3.9253291412320483,0 21.553637656479257,-3.9249234111003983,0 21.555203,-3.924786783940813,0</coordinates>
+            </LinearRing>
+          </outerBoundaryIs>
+        </Polygon>
+      </Placemark>
+      <Placemark>
+        <name>Probable Area 14.0</name>
+        <description>
+        &lt;h3&gt;Probable Area 14.0&lt;/h3&gt;
+        &lt;p&gt;&lt;b&gt;Center:&lt;/b&gt; -0.988353°, 21.456975°&lt;/p&gt;
+        &lt;p&gt;&lt;b&gt;Radius:&lt;/b&gt; 1.0 km&lt;/p&gt;
+        &lt;p&gt;&lt;b&gt;Area:&lt;/b&gt; 3.14 km²&lt;/p&gt;
+        &lt;p&gt;&lt;b&gt;Confidence:&lt;/b&gt; 95%&lt;/p&gt;
+        </description>
+        <styleUrl>#S-BandPolyStyle</styleUrl>
+        <Polygon>
+          <extrude>1</extrude>
+          <outerBoundaryIs>
+            <LinearRing>
+              <coordinates>21.456975,-0.9793597839408127,0 21.4585368879543,-0.9794964111003985,0 21.460051318733463,-0.9799021412320484,0 21.461472277124603,-0.9805646464310217,0 21.462756588026043,-0.9814637968120913,0 21.463865228300936,-0.9825722721459205,0 21.46476451247553,-0.9838563919704064,0 21.465427116255235,-0.9852771389544781,0 21.465832906759506,-0.9867913444199572,0 21.465969554249202,-0.988353,0 21.465832906759506,-0.9899146555800429,0 21.465427116255235,-0.991428861045522,0 21.46476451247553,-0.9928496080295937,0 21.463865228300936,-0.9941337278540796,0 21.462756588026043,-0.9952422031879088,0 21.461472277124603,-0.9961413535689784,0 21.460051318733463,-0.9968038587679516,0 21.4585368879543,-0.9972095888996015,0 21.456975,-0.9973462160591874,0 21.4554131120457,-0.9972095888996015,0 21.453898681266537,-0.9968038587679516,0 21.452477722875397,-0.9961413535689784,0 21.451193411973957,-0.9952422031879088,0 21.450084771699064,-0.9941337278540796,0 21.44918548752447,-0.9928496080295937,0 21.448522883744765,-0.991428861045522,0 21.448117093240494,-0.9899146555800429,0 21.447980445750797,-0.988353,0 21.448117093240494,-0.9867913444199572,0 21.448522883744765,-0.9852771389544781,0 21.44918548752447,-0.9838563919704064,0 21.450084771699064,-0.9825722721459205,0 21.451193411973957,-0.9814637968120913,0 21.452477722875397,-0.9805646464310217,0 21.453898681266537,-0.9799021412320484,0 21.4554131120457,-0.9794964111003985,0 21.456975,-0.9793597839408127,0</coordinates>
+            </LinearRing>
+          </outerBoundaryIs>
+        </Polygon>
+      </Placemark>
+    </Folder>
+  </Document>
+</kml>

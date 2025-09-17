@@ -1,0 +1,69 @@
+# Solution Docker Image
+# Production-ready emitter location enhancement system
+FROM python:3.12-slim
+
+# Metadata
+LABEL maintainer="Emitter Location Enhancement Team"
+LABEL version="1.0.0"
+LABEL description="Complete ML pipeline for electromagnetic emitter detection and triangulation"
+
+# Set working directory
+WORKDIR /solution
+
+# Set environment variables for production
+ENV PYTHONUNBUFFERED=1
+ENV PYTHONDONTWRITEBYTECODE=1
+ENV PYTHONPATH=/solution
+
+# Install system dependencies
+RUN apt-get update && apt-get install -y \
+    gcc \
+    g++ \
+    libxml2-dev \
+    libxslt1-dev \
+    libgdal-dev \
+    proj-bin \
+    libproj-dev \
+    git \
+    && rm -rf /var/lib/apt/lists/* \
+    && apt-get clean
+
+# Copy requirements and install Python dependencies
+COPY requirements.txt .
+RUN pip install --no-cache-dir --upgrade pip && \
+    pip install --no-cache-dir -r requirements.txt
+
+# Copy all source code and configuration
+COPY src/ ./src/
+COPY data/ ./data/
+COPY config.ini .
+COPY *.md ./
+
+# Copy submission files
+COPY probable_area.kml .
+COPY results.xlsx .
+
+# Create outputs directory with proper permissions
+RUN mkdir -p outputs && chmod 755 outputs
+
+# Create submission directory
+RUN mkdir -p submission
+
+# Copy submission files to organized structure
+RUN cp probable_area.kml submission/ && \
+    cp results.xlsx submission/
+
+# Expose ports for web interface
+EXPOSE 8080 5000
+
+# Health check
+HEALTHCHECK --interval=30s --timeout=30s --start-period=60s --retries=3 \
+    CMD python -c "import sys; sys.exit(0)" || exit 1
+
+# Default command runs the complete pipeline
+CMD ["python", "src/run_pipeline.py"]
+
+# Alternative entry points:
+# docker run solution python src/visualization/create_enhanced_ui.py
+# docker run solution python src/visualization/create_emitter_kml.py  
+# docker run solution python src/validation/comprehensive_validation.py
