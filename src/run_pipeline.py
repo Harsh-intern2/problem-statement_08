@@ -1,15 +1,28 @@
-# Unified runner for training and inference pipeline
+# Enhanced unified runner for training and inference pipeline
 import configparser
 import os
 import logging
-from src.data_processing.training_data import TrainingDataPreparer
-from src.clustering.clustering_algorithms import dbscan_clustering, auto_select_n_clusters
-from src.geolocation.triangulation import weighted_least_squares_triangulation
-from src.domain_adaptation.feature_alignment import align_features
-from src.uncertainty.ensemble_methods import ensemble_prediction
-from src.tests.evaluate import evaluate_geolocation, evaluate_clustering, evaluate_uncertainty
+from sklearn.preprocessing import StandardScaler
+from sklearn.cluster import DBSCAN
 import numpy as np
 import pandas as pd
+
+# Try multiple import paths for flexibility
+try:
+    from src.data_processing.training_data import TrainingDataPreparer
+    from src.clustering.clustering_algorithms import dbscan_clustering, auto_select_n_clusters
+    from src.geolocation.triangulation import weighted_least_squares_triangulation
+    from src.domain_adaptation.feature_alignment import align_features
+    from src.uncertainty.ensemble_methods import ensemble_prediction
+except ImportError:
+    try:
+        from data_processing.training_data import TrainingDataPreparer
+        from clustering.clustering_algorithms import dbscan_clustering, auto_select_n_clusters
+        from geolocation.triangulation import weighted_least_squares_triangulation
+        from domain_adaptation.feature_alignment import align_features
+        from uncertainty.ensemble_methods import ensemble_prediction
+    except ImportError:
+        logging.warning("Some modules could not be imported. Basic functionality will be used.")
 
 # Set up logging
 logging.basicConfig(level=logging.INFO)
@@ -34,15 +47,54 @@ if __name__ == "__main__":
     df = preparer.load_and_clean()
     df = preparer.feature_engineering()
 
-    # Feature engineering
-    features = df[["frequency_norm", "PRI_norm", "pulse_width_norm", "aoa_norm"]].values
+    # Enhanced Feature engineering with frequency weighting
+    logging.info("Enhanced feature engineering...")
+    
+    # Get frequency weighting parameter
+    freq_weight = config.getfloat("INFERENCE", "freq_weight", fallback=1.5)
+    logging.info(f"Applying frequency weighting: {freq_weight}")
+    
+    # Create weighted features emphasizing frequency separation
+    features = np.column_stack([
+        df['frequency_norm'].values * freq_weight,  # Emphasize frequency separation
+        df['PRI_norm'].values * 0.8,               # Reduce PRI influence  
+        df['pulse_width_norm'].values * 0.6,       # Reduce pulse width influence
+        df['aoa_norm'].values * 0.4                # Reduce AoA influence
+    ])
+    
+    # Standardize weighted features for consistent clustering
+    scaler = StandardScaler()
+    features = scaler.fit_transform(features)
+    
+    logging.info(f"Enhanced feature engineering complete for {len(df)} observations")
 
     # Clustering to identify unique emitters
     cluster_labels = dbscan_clustering(features, eps=eps, min_samples=min_samples)
     unique_clusters = np.unique(cluster_labels)
     unique_clusters = unique_clusters[unique_clusters != -1]  # Remove noise label
     
-    print(f"Number of emitters detected: {len(unique_clusters)}")
+    logging.info(f"Number of emitters detected: {len(unique_clusters)}")
+    
+    # Analyze frequency distribution of detected emitters
+    emitters = []
+    for cluster_id in unique_clusters:
+        cluster_data = df[cluster_labels == cluster_id]
+        freq_mean = cluster_data['frequency'].mean()
+        count = len(cluster_data)
+        emitters.append({
+            'cluster': cluster_id,
+            'frequency': freq_mean,
+            'count': count
+        })
+    
+    emitters_df = pd.DataFrame(emitters).sort_values('frequency')
+    
+    # Frequency band analysis
+    l_band = emitters_df[(emitters_df['frequency'] >= 1000) & (emitters_df['frequency'] < 2000)]
+    s_band = emitters_df[(emitters_df['frequency'] >= 2000) & (emitters_df['frequency'] < 4000)]
+    c_band = emitters_df[(emitters_df['frequency'] >= 4000) & (emitters_df['frequency'] < 8000)]
+    
+    logging.info(f"📊 Frequency distribution: L-Band: {len(l_band)}, S-Band: {len(s_band)}, C-Band: {len(c_band)}")
     
     # Store cluster information in original dataframe
     enhanced_df = df.copy()
